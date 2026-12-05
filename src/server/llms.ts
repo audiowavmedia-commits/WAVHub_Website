@@ -40,6 +40,8 @@ function header(): string[] {
 		`- Email: ${business.email}`,
 		`- Website: ${SITE_URL}/`,
 		`- Market: ${business.serviceArea}`,
+		`- Founded: ${business.founded} (WAV software in development since ${business.softwareSince})`,
+		`- Business hours: ${business.hours.display} (Philippine time)`,
 		"- Pricing: WAVDesk pricing depends on environment, daypart and flight length; the rate card is in the media kit, on request.",
 		"",
 		"## Products",

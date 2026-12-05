@@ -7,7 +7,7 @@
   },
   "business": {
     "name": "WAVHub™",
-    "founded": "2024",
+    "founded": "2015",
     "email": "inquire@wav.global",
     "website": "https://wavhub.global",
     "addressStreet": "118 Brgy. Ulat, Silang, Cavite 4118, Philippines",
@@ -18,13 +18,8 @@
     "hours": [
       {
         "id": "h1",
-        "days": "Monday",
-        "hours": "10:00 AM – 12:00 AM"
-      },
-      {
-        "id": "h2",
-        "days": "Tuesday – Friday",
-        "hours": "10:00 AM – 5:00 PM"
+        "days": "Monday – Friday",
+        "hours": "9:00 AM – 6:00 PM"
       }
     ],
     "markets": [

@@ -27,6 +27,10 @@ export const business = {
     display: '118 Brgy. Ulat, Silang, Cavite 4118, Philippines',
   },
   serviceArea: 'Philippines',
+  /** Confirmed by the owner, 2026-12-06. */
+  founded: '2015',
+  softwareSince: '2010',
+  hours: { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], open: '09:00', close: '18:00', display: 'Monday to Friday, 9:00 AM to 6:00 PM' },
   sameAs: [
     'https://www.facebook.com/150185871789719',
     'https://www.instagram.com/wavhub.global/',
@@ -87,6 +91,10 @@ export function organizationNode(): Record<string, unknown> {
       postalCode: business.address.postalCode,
       addressCountry: business.address.country,
     },
+    foundingDate: business.founded,
+    openingHoursSpecification: [
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: business.hours.days, opens: business.hours.open, closes: business.hours.close },
+    ],
     areaServed: { '@type': 'Country', name: 'Philippines' },
     contactPoint: {
       '@type': 'ContactPoint',
