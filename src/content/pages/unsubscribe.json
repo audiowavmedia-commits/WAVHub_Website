@@ -1,0 +1,20 @@
+{
+  "hero": {
+    "headline": "Unsubscribe",
+    "subheadline": "Managing your WAVHub Insights subscription"
+  },
+  "states": {
+    "loading": "Processing your request…",
+    "success_headline": "You've been unsubscribed",
+    "success_body": "You won't receive any more emails from WAVHub Insights.",
+    "already_headline": "Already unsubscribed",
+    "already_body": "This email address is no longer on our list.",
+    "error_headline": "Something went wrong",
+    "error_body": "We couldn't process your request. Please try again or contact us.",
+    "missing_headline": "Invalid link",
+    "missing_body": "This unsubscribe link is invalid or has expired."
+  },
+  "cta": {
+    "backLabel": "Back to WAVHub"
+  }
+}

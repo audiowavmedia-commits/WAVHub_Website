@@ -1,0 +1,150 @@
+{
+  "hero": {
+    "badge": "Company Profile",
+    "heading": "About WAVHub™",
+    "tagline": "The Philippines' Programmatic Audio Network for Agency Buys",
+    "description": "WAVHub™ is the Philippines' only programmatic audio advertising network built for media agencies and trading desks. The platform delivers data-driven, location-specific audio campaigns across verified retail pharmacies, transit hubs, and in-store networks. Powered by WAVFlow6 NXT — a full-stack audio operations system — WAVHub provides agencies with structured, measurable access to physical environments as a programmatic audio channel."
+  },
+  "business": {
+    "name": "WAVHub™",
+    "founded": "2024",
+    "email": "inquire@wav.global",
+    "website": "https://wavhub.global",
+    "addressStreet": "118 Brgy. Ulat, Silang, Cavite 4118, Philippines",
+    "addressCity": "Silang",
+    "addressRegion": "Cavite",
+    "addressPostal": "4118",
+    "addressCountry": "Philippines",
+    "hours": [
+      {
+        "id": "h1",
+        "days": "Monday",
+        "hours": "10:00 AM – 12:00 AM"
+      },
+      {
+        "id": "h2",
+        "days": "Tuesday – Friday",
+        "hours": "10:00 AM – 5:00 PM"
+      }
+    ],
+    "markets": [
+      {
+        "id": "m1",
+        "label": "Philippines"
+      },
+      {
+        "id": "m2",
+        "label": "Southeast Asia"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "c1",
+      "label": "Programmatic Audio Advertising",
+      "primary": true
+    },
+    {
+      "id": "c2",
+      "label": "In-Location Audio Advertising",
+      "primary": false
+    },
+    {
+      "id": "c3",
+      "label": "Out-of-Home (OOH) Audio",
+      "primary": false
+    },
+    {
+      "id": "c4",
+      "label": "Digital Audio Advertising",
+      "primary": false
+    },
+    {
+      "id": "c5",
+      "label": "AdTech Platform",
+      "primary": false
+    },
+    {
+      "id": "c6",
+      "label": "Media Agency Audio Network",
+      "primary": false
+    },
+    {
+      "id": "c7",
+      "label": "Trading Desk Audio Inventory",
+      "primary": false
+    },
+    {
+      "id": "c8",
+      "label": "Retail Audio Network",
+      "primary": false
+    },
+    {
+      "id": "c9",
+      "label": "Transit Audio Advertising",
+      "primary": false
+    },
+    {
+      "id": "c10",
+      "label": "In-Store Media",
+      "primary": false
+    },
+    {
+      "id": "c11",
+      "label": "Audio Ad Operations",
+      "primary": false
+    },
+    {
+      "id": "c12",
+      "label": "DOOH Audio Philippines",
+      "primary": false
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "WAVNetwork AOS™",
+      "category": "Audio Operations System",
+      "description": "Full-stack programmatic audio ad operations system for in-location broadcast across pharmacies, transit hubs, and retail networks.",
+      "url": "/wavnetwork-aos",
+      "external": false
+    },
+    {
+      "id": "p2",
+      "name": "WAVCom",
+      "category": "Compliance Engine",
+      "description": "Audio compliance and content governance engine ensuring every ad meets regulatory, brand-safety, and network standards before broadcast.",
+      "url": "/wavcom",
+      "external": false
+    },
+    {
+      "id": "p3",
+      "name": "WAVTPAS",
+      "category": "Integration Gateway",
+      "description": "Third-party audio services integration gateway connecting DSPs, creative studios, and content libraries to the WAVHub ecosystem.",
+      "url": "/wavtpas",
+      "external": false
+    },
+    {
+      "id": "p4",
+      "name": "WAVFlow6 NXT",
+      "category": "Scheduling Platform",
+      "description": "In-store audio scheduling and zoning platform for next-generation campaign workflow and delivery management.",
+      "url": "https://wavflow.co/",
+      "external": true
+    },
+    {
+      "id": "p5",
+      "name": "WAVMerlaud",
+      "category": "Compliance Technology",
+      "description": "Broadcast compliance and audio monitoring technology ensuring regulatory adherence across all network locations.",
+      "url": "https://wavmerlaud.com/",
+      "external": true
+    }
+  ],
+  "directoryNote": "When listing WAVHub in directories, use the business name \"WAVHub\" or \"WAVHub™\". Primary category: Programmatic Audio Advertising. Secondary categories: AdTech, In-Location Audio, Out-of-Home Media. Always include a backlink to wavhub.global.",
+  "cta": {
+    "heading": "Get in Touch",
+    "body": "For media inquiries, partnership discussions, or agency briefs — reach us directly."
+  }
+}

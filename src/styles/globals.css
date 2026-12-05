@@ -1,0 +1,498 @@
+@import "./reposition-overrides.css";
+/* font-display:swap is set via the display=swap query param on the Google Fonts URL.
+   We also add a @font-face override block below to guarantee swap behaviour in all
+   browsers even when the stylesheet is served from cache without the param. */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap');
+
+/* Guarantee font-display:swap even when the Google Fonts stylesheet is
+   served from cache without the display=swap query param */
+@font-face {
+  font-family: 'Montserrat';
+  font-display: swap;
+  src: local('Montserrat');
+}
+@font-face {
+  font-family: 'Inter';
+  font-display: swap;
+  src: local('Inter');
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* ── Depth-layered charcoal palette ─────────────────────────────────────
+       Layer 0 (pit)   : #1a1a1a  — deepest background, hero base
+       Layer 1 (base)  : #222222  — page background
+       Layer 2 (raised): #2c2c2c  — section surfaces, slightly lifted
+       Layer 3 (card)  : #363636  — cards, panels, inputs
+       Layer 4 (float) : #424242  — hover states, tooltips, top-most elements
+       Layer 5 (high)  : #4e4e4e  — topmost interactive surfaces
+       ──────────────────────────────────────────────────────────────────── */
+    --background: 0 0% 13.3%;         /* #222222 — page base */
+    --foreground: 0 0% 96%;
+    --card: 0 0% 21.2%;               /* #363636 — card surface */
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 21.2%;
+    --popover-foreground: 0 0% 96%;
+    --primary: 47 92% 53%;
+    --primary-foreground: 0 0% 8%;
+    --secondary: 77 92% 53%;
+    --secondary-foreground: 0 0% 8%;
+    --muted: 0 0% 17.3%;              /* #2c2c2c — muted bg */
+    --muted-foreground: 0 0% 78%;
+    --accent: 227 92% 53%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 28%;               /* #474747 — visible but subtle */
+    --input: 0 0% 24%;
+    --ring: 47 92% 53%;
+
+    /* Depth surface tokens — use these in inline styles */
+    --surface-pit:   #1a1a1a;
+    --surface-base:  #222222;
+    --surface-raise: #2c2c2c;
+    --surface-card:  #363636;
+    --surface-float: #424242;
+    --surface-high:  #4e4e4e;
+
+    /* ── Reusable alpha tokens (avoid repeating rgba literals) ── */
+    --icon-bg-gold:   rgba(245,197,24,0.1);
+    --gold-glow-hero: 43 91% 53% / 0.07;
+    --gold-glow-success: 43 91% 53% / 0.12;
+    --gold-glow-success-ring: 43 91% 53% / 0.2;
+    --gold-glow-btn: 43 91% 53% / 0.4;
+    --gold-glow-btn-hover: 43 91% 53% / 0.6;
+    --gold-border-focus: 43 91% 53% / 0.5;
+    --gold-border-hover: 43 91% 53% / 0.3;
+    --gold-border-accent: 43 91% 53% / 0.33;
+    --form-input-border: 0 0% 100% / 0.1;
+    --form-input-border-card: 0 0% 100% / 0.09;
+    --text-hero: 0 0% 100% / 0.82;
+    --text-label: 0 0% 100% / 0.68;
+    --text-subheading: 0 0% 100% / 0.75;
+    --text-success: 0 0% 100% / 0.78;
+    --text-placeholder: 0 0% 100% / 0.45;
+    --select-bg: #1e1e1e;
+    --error-text: 0 91% 71%;
+    --error-bg: 0 91% 71% / 0.08;
+    --error-border: 0 91% 71% / 0.2;
+    --btn-text: 0 0% 7%;
+    --targeting-badge-bg:     rgba(245,197,24,0.1);
+    --targeting-badge-border: rgba(245,197,24,0.25);
+    --targeting-chip-bg:      rgba(255,255,255,0.05);
+    --targeting-chip-border:  rgba(255,255,255,0.06);
+    --targeting-chip-color:   rgba(255,255,255,0.55);
+    --text-body-dim:          rgba(255,255,255,0.68);
+    --divider-subtle:         rgba(255,255,255,0.06);
+    --icon-glow-gold: 0 0 12px 0 rgba(245,197,24,0.15);
+    --card-border:    rgba(255,255,255,0.08);
+    --text-dim:       rgba(255,255,255,0.65);
+    --text-soft:      rgba(255,255,255,0.8);
+    --text-faint:     rgba(255,255,255,0.5);
+    --nav-text:            rgba(255,255,255,0.95);
+    --nav-text-hover:      rgba(255,255,255,1);
+    --nav-text-shadow:     0 1px 8px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.7);
+
+    /* ── Hero text shadows ── */
+    --hero-shadow-eyebrow: 0 1px 10px rgba(0,0,0,0.95), 0 0 30px rgba(0,0,0,0.8);
+    --hero-shadow-h1:      0 2px 16px rgba(0,0,0,0.95), 0 4px 40px rgba(0,0,0,0.75), 0 0 60px rgba(0,0,0,0.5);
+    --hero-shadow-body:    0 1px 12px rgba(0,0,0,0.95), 0 2px 30px rgba(0,0,0,0.8);
+    --hero-shadow-cta:     0 4px 24px rgba(0,0,0,0.6), 0 2px 8px rgba(0,0,0,0.5);
+    --hero-text-body:      rgba(255,255,255,0.95);
+
+    /* ── Grid / badge patterns ── */
+    --grid-line-gold: rgba(245,197,24,0.04);
+    --badge-bg-gold:  rgba(245,197,24,0.08);
+    --badge-border-gold: rgba(245,197,24,0.2);
+    --icon-bg-green:  rgba(182,245,24,0.08);
+    --icon-glow-green: 0 0 12px 0 rgba(182,245,24,0.12);
+
+    /* Extended Colors */
+    --chart-1: 47 91% 83%;
+    --chart-2: 47 92% 68%;
+    --chart-3: 47 92% 53%;
+    --chart-4: 47 92% 38%;
+    --chart-5: 47 91% 23%;
+
+    /* Sidebar Colors */
+    --sidebar: 0 0% 11%;
+    --sidebar-foreground: 0 0% 96%;
+    --sidebar-primary: 47 92% 53%;
+    --sidebar-primary-foreground: 0 0% 8%;
+    --sidebar-accent: 227 92% 53%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 0 0% 28%;
+    --sidebar-ring: 47 92% 53%;
+
+    /* Typography */
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-heading: "Montserrat", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-serif: ui-serif, Georgia, "Times New Roman", serif;
+    --font-mono: ui-monospace, "SF Mono", Monaco, "Cascadia Code", "Roboto Mono", Consolas, "Courier New", monospace;
+
+    /* Border Radius */
+    --radius: 0.5rem;
+    --radius-button: calc(var(--radius) - 2px);
+
+    /* ── Deep shadow system ───────────────────────────────────────────────────
+       On a near-black background, shadows need high opacity to read.
+       Each level adds spread + blur to simulate real Z-height.
+       Gold-tinted glow variants for interactive/featured elements.
+       ──────────────────────────────────────────────────────────────────── */
+    --shadow-2xs: 0 1px 2px 0 rgba(0,0,0,0.3);
+    --shadow-xs:  0 1px 4px 0 rgba(0,0,0,0.35);
+    --shadow-sm:  0 2px 6px 0 rgba(0,0,0,0.4), 0 1px 2px 0 rgba(0,0,0,0.3);
+    --shadow:     0 4px 12px 0 rgba(0,0,0,0.45), 0 1px 3px 0 rgba(0,0,0,0.3);
+    --shadow-md:  0 6px 20px 0 rgba(0,0,0,0.5), 0 2px 6px 0 rgba(0,0,0,0.35);
+    --shadow-lg:  0 10px 32px 0 rgba(0,0,0,0.55), 0 4px 10px 0 rgba(0,0,0,0.4);
+    --shadow-xl:  0 18px 48px 0 rgba(0,0,0,0.6), 0 6px 16px 0 rgba(0,0,0,0.45);
+    --shadow-2xl: 0 28px 64px 0 rgba(0,0,0,0.65), 0 8px 24px 0 rgba(0,0,0,0.5);
+
+    /* Gold-glow shadow — for featured cards, CTAs, active states */
+    --shadow-gold-sm: 0 4px 16px 0 rgba(245,197,24,0.15), 0 1px 4px 0 rgba(0,0,0,0.35);
+    --shadow-gold:    0 6px 28px 0 rgba(245,197,24,0.22), 0 2px 8px 0 rgba(0,0,0,0.4);
+    --shadow-gold-lg: 0 12px 48px 0 rgba(245,197,24,0.28), 0 4px 16px 0 rgba(0,0,0,0.45);
+
+    /* Inset top-edge highlight — simulates light catching the top of a raised surface */
+    --inset-highlight: inset 0 1px 0 rgba(255,255,255,0.10);
+    --inset-raise: inset 0 1px 0 rgba(255,255,255,0.06);
+    --primary-dim: rgba(245,197,24,0.5);
+
+    /* ── Glass / gloss system ────────────────────────────────────────────────
+       Frosted-glass panels with backdrop blur, translucent borders, and
+       a top-edge light catch — inspired by premium dark-UI design.
+       ──────────────────────────────────────────────────────────────────── */
+    --glass-bg:           rgba(255,255,255,0.04);
+    --glass-bg-hover:     rgba(255,255,255,0.07);
+    --glass-bg-active:    rgba(255,255,255,0.09);
+    --glass-border:       rgba(255,255,255,0.10);
+    --glass-border-hover: rgba(255,255,255,0.18);
+    --glass-border-gold:  rgba(245,197,24,0.22);
+    --glass-border-gold-hover: rgba(245,197,24,0.40);
+    --glass-inset:        inset 0 1px 0 rgba(255,255,255,0.12), inset 0 -1px 0 rgba(0,0,0,0.18);
+    --glass-inset-gold:   inset 0 1px 0 rgba(245,197,24,0.20), inset 0 -1px 0 rgba(0,0,0,0.22);
+    --glass-shadow:       0 8px 32px rgba(0,0,0,0.45), 0 2px 8px rgba(0,0,0,0.30);
+    --glass-shadow-gold:  0 8px 40px rgba(245,197,24,0.18), 0 2px 12px rgba(0,0,0,0.40);
+    --glass-shadow-xl:    0 20px 60px rgba(0,0,0,0.55), 0 6px 20px rgba(0,0,0,0.35);
+
+    /* Radial glow — top-center light source on cards */
+    --card-glow-top:      radial-gradient(ellipse 80% 40% at 50% 0%, rgba(255,255,255,0.06) 0%, transparent 70%);
+    --card-glow-gold-top: radial-gradient(ellipse 80% 40% at 50% 0%, rgba(245,197,24,0.10) 0%, transparent 70%);
+
+    /* Glossy surface — solid card with top-light sheen */
+    --gloss-bg:           linear-gradient(160deg, rgba(255,255,255,0.07) 0%, rgba(255,255,255,0.02) 40%, rgba(0,0,0,0.08) 100%);
+    --gloss-bg-gold:      linear-gradient(160deg, rgba(245,197,24,0.10) 0%, rgba(245,197,24,0.03) 40%, rgba(0,0,0,0.10) 100%);
+
+    /* Section ambient glow — subtle radial behind key sections */
+    --section-glow-gold:  radial-gradient(ellipse 60% 50% at 50% 0%, rgba(245,197,24,0.06) 0%, transparent 70%);
+    --section-glow-blue:  radial-gradient(ellipse 60% 50% at 50% 0%, rgba(24,72,245,0.05) 0%, transparent 70%);
+
+    /* Icon badge — gold gloss pill */
+    --icon-badge-gold-bg:     linear-gradient(135deg, rgba(245,197,24,0.18) 0%, rgba(245,197,24,0.06) 100%);
+    --icon-badge-gold-border: rgba(245,197,24,0.30);
+    --icon-badge-gold-shadow: 0 0 20px 0 rgba(245,197,24,0.20), inset 0 1px 0 rgba(245,197,24,0.25);
+
+    /* Footer — deepest charcoal base with gold accent border */
+    --footer-bg:          #111111;          /* one step below surface-pit   */
+    --footer-accent-bar:  #f5c518;          /* gold — matches logo primary  */
+    --footer-text:        0 0% 85%;         /* primary link / address text  */
+    --footer-subtle:      0 0% 60%;         /* social icons                 */
+    --footer-dim:         0 0% 40%;         /* labels, copyright, legal     */
+    --footer-divider:     0 0% 14%;         /* horizontal rule              */
+    --inset-highlight-gold: inset 0 1px 0 rgba(245,197,24,0.18);
+
+    /* ── Filipino Christmas — parol palette (gold + red) ── */
+    --xmas-gold: #f5c518;
+    --xmas-red:  #c0392b;
+    --xmas-footer-shimmer: linear-gradient(90deg, #f5c518 0%, #c0392b 25%, #f5c518 50%, #c0392b 75%, #f5c518 100%);
+    --xmas-text-gradient:  linear-gradient(90deg, #f5c518, #c0392b, #f5c518);
+    --gold-bg-subtle:   43 91% 53% / 0.10;
+    --gold-border-dim:  43 91% 53% / 0.25;
+    --gold-glow-dim:    43 91% 53% / 0.15;
+    --white-divider:    0 0% 100% / 0.07;
+    --white-muted:      0 0% 100% / 0.45;
+    --white-body:       0 0% 100% / 0.72;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading) !important;
+  }
+}
+
+/* Custom utility classes */
+@layer utilities {
+  .animate-in {
+    animation-duration: 0.2s;
+    animation-fill-mode: both;
+  }
+
+  .fade-in {
+    animation-name: fadeIn;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+
+  /* ── Depth surface helpers ──────────────────────────────────────────────── */
+  .surface-pit   { background: var(--surface-pit); }
+  .surface-base  { background: var(--surface-base); }
+  .surface-raise { background: var(--surface-raise); }
+  .surface-card  { background: var(--surface-card); }
+  .surface-float { background: var(--surface-float); }
+  .surface-high  { background: var(--surface-high); }
+
+  /* ── Shadow helpers ─────────────────────────────────────────────────────── */
+  .shadow-depth-sm  { box-shadow: var(--shadow-sm),  var(--inset-highlight); }
+  .shadow-depth     { box-shadow: var(--shadow),     var(--inset-highlight); }
+  .shadow-depth-md  { box-shadow: var(--shadow-md),  var(--inset-highlight); }
+  .shadow-depth-lg  { box-shadow: var(--shadow-lg),  var(--inset-highlight); }
+  .shadow-depth-xl  { box-shadow: var(--shadow-xl),  var(--inset-highlight); }
+  .shadow-depth-2xl { box-shadow: var(--shadow-2xl), var(--inset-highlight); }
+
+  .shadow-gold-sm { box-shadow: var(--shadow-gold-sm), var(--inset-highlight-gold); }
+  .shadow-gold    { box-shadow: var(--shadow-gold),    var(--inset-highlight-gold); }
+  .shadow-gold-lg { box-shadow: var(--shadow-gold-lg), var(--inset-highlight-gold); }
+
+  /* ── Glass / gloss card helpers ────────────────────────────────────────── */
+  .glass-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow), var(--glass-inset);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    position: relative;
+    overflow: hidden;
+  }
+  .glass-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--card-glow-top);
+    pointer-events: none;
+    border-radius: inherit;
+  }
+  .glass-card:hover {
+    background: var(--glass-bg-hover);
+    border-color: var(--glass-border-hover);
+    box-shadow: var(--glass-shadow-xl), var(--glass-inset);
+  }
+  .glass-card-gold {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border-gold);
+    box-shadow: var(--glass-shadow-gold), var(--glass-inset-gold);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    position: relative;
+    overflow: hidden;
+  }
+  .glass-card-gold::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--card-glow-gold-top);
+    pointer-events: none;
+    border-radius: inherit;
+  }
+  .gloss-surface {
+    background: var(--gloss-bg);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow), var(--glass-inset);
+    position: relative;
+    overflow: hidden;
+  }
+  .gloss-surface::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--card-glow-top);
+    pointer-events: none;
+    border-radius: inherit;
+  }
+
+  /* ── Filipino Christmas utilities ─────────────────────────────────────────── */
+  .xmas-footer-border {
+    border-top: 2px solid transparent;
+    background-image: linear-gradient(var(--footer-bg), var(--footer-bg)), var(--xmas-footer-shimmer);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    background-size: 100% 100%, 300% 100%;
+    animation: xmasFooterShimmer 8s ease infinite;
+  }
+  .xmas-text-shimmer {
+    background: var(--xmas-text-gradient);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: xmasFooterShimmer 6s ease infinite;
+    opacity: 0.7;
+  }
+
+  /* ── Image depth treatment ──────────────────────────────────────────────── */
+  .img-depth {
+    box-shadow: var(--shadow-xl), var(--inset-highlight);
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+  .img-depth-gold {
+    box-shadow: var(--shadow-gold-lg);
+    border: 1px solid rgba(245,197,24,0.18);
+  }
+}
+
+/* ── Filipino Christmas — subtle parol sparkle ──────────────────────────────── */
+@keyframes xmasFloat {
+  0%   { transform: translateY(-10px) translateX(0px) rotate(0deg);   opacity: 0; }
+  8%   { opacity: 1; }
+  90%  { opacity: 0.6; }
+  100% { transform: translateY(100vh) translateX(var(--xmas-drift)) rotate(var(--xmas-spin)); opacity: 0; }
+}
+@keyframes xmasFooterShimmer {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ── Hero keyframe animations ───────────────────────────────────────────────── */
+@keyframes heroZoom {
+  0%   { transform: scale(1.0); }
+  100% { transform: scale(1.05); }
+}
+@keyframes ctaGlowPulse {
+  0%   { box-shadow: 0 0 0px 0px rgba(245,197,24,0); }
+  40%  { box-shadow: 0 0 28px 8px rgba(245,197,24,0.72), 0 0 60px 16px rgba(245,197,24,0.28); }
+  100% { box-shadow: 0 0 14px 4px rgba(245,197,24,0.38), 0 0 28px 8px rgba(245,197,24,0.14); }
+}
+@keyframes ctaGlowSteady {
+  0%   { box-shadow: 0 0 10px 3px rgba(245,197,24,0.30), 0 0 22px 6px rgba(245,197,24,0.12); }
+  100% { box-shadow: 0 0 18px 6px rgba(245,197,24,0.48), 0 0 36px 10px rgba(245,197,24,0.20); }
+}
+
+/* Unless told otherwise, keep it for smooth scrolling */
+html {
+  scroll-behavior: smooth;
+  /* Prevent horizontal overflow on mobile */
+  overflow-x: hidden;
+}
+
+/* Eliminate 300ms tap delay on all interactive elements */
+a, button, [role="button"], input[type="submit"], input[type="button"], label {
+  touch-action: manipulation;
+}
+
+/* Improve text rendering on mobile */
+body {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* RUBICON-755: blog long-form type scale (.rich-text) */
+@layer components {
+.rich-text {
+    color: hsl(var(--muted-foreground));
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+.rich-text h1 {
+    font-size: clamp(1.5rem, 1.5vw + 1rem, 1.875rem);
+    font-weight: 700;
+    line-height: 1.3;
+    color: hsl(var(--foreground));
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+  }
+.rich-text h2 {
+    font-size: clamp(1.5rem, 1.5vw + 1rem, 1.875rem);
+    font-weight: 700;
+    line-height: 1.3;
+    color: hsl(var(--foreground));
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+  }
+.rich-text h3 {
+    font-size: clamp(1.25rem, 1vw + 0.9rem, 1.5rem);
+    font-weight: 700;
+    color: hsl(var(--foreground));
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+  }
+.rich-text h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: hsl(var(--foreground));
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+.rich-text p {
+    margin-bottom: 1.25rem;
+  }
+.rich-text a {
+    color: hsl(var(--primary));
+    text-decoration: underline;
+  }
+.rich-text ul,
+  .rich-text ol {
+    margin: 1.25rem 0;
+    padding-left: 1.5rem;
+  }
+.rich-text ul { list-style: disc; }
+.rich-text ol { list-style: decimal; }
+.rich-text li { margin-bottom: 0.5rem; }
+.rich-text blockquote {
+    border-left: 3px solid hsl(var(--primary));
+    padding-left: 1rem;
+    font-style: italic;
+    margin: 1.5rem 0;
+    color: hsl(var(--foreground));
+  }
+.rich-text code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    background: hsl(var(--muted));
+    padding: 0.15rem 0.35rem;
+    border-radius: 0.25rem;
+  }
+.rich-text pre {
+    background: hsl(var(--muted));
+    padding: 1rem;
+    border-radius: 0.5rem;
+    overflow-x: auto;
+    margin: 1.5rem 0;
+  }
+.rich-text pre code {
+    background: transparent;
+    padding: 0;
+  }
+.rich-text img {
+    border-radius: 0.5rem;
+    margin: 1.5rem 0;
+    max-width: 100%;
+    height: auto;
+  }
+.rich-text table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+  }
+.rich-text th,
+  .rich-text td {
+    border: 1px solid hsl(var(--border));
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+  }
+}

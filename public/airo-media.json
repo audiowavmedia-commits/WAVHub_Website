@@ -1,0 +1,354 @@
+{
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/7b1c826857f192d3294129a20435701d.jpg"
+  },
+  "pages/home/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-hero-bg-76a0c0e4.jpg",
+    "requestedSize": {
+      "width": 1920,
+      "height": 900,
+      "fit": "cover"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/9fe117dee9a6a92b5f0873ae526870f3.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-home-hero-bg-76a0c0e4.jpg",
+      "sourceBytes": 408600,
+      "requestedSize": {
+        "width": 1920,
+        "height": 900,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/home/physical-locations": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-physical-locations-c8e6206d.jpg",
+    "requestedSize": {
+      "width": 700,
+      "height": 525,
+      "fit": "cover"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/f62d98fab17b66fd663c6665c9291a87.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-home-physical-locations-c8e6206d.jpg",
+      "sourceBytes": 161542,
+      "requestedSize": {
+        "width": 700,
+        "height": 525,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/home/cta-band": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-cta-band-5c91e387.jpg",
+    "requestedSize": {
+      "width": 1920,
+      "height": 700,
+      "fit": "cover"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/c30be8a68faf36755c05ec61442eb052.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-home-cta-band-5c91e387.jpg",
+      "sourceBytes": 238548,
+      "requestedSize": {
+        "width": 1920,
+        "height": 700,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/wavnetwork/platform-dashboard": {
+    "mediaType": "generated",
+    "currentUrl": "/airo-assets/uploads/photorealistic-cinematic-photo-of-a-youn-2uaGhd.png",
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/7c2791293656c5555c4d2340041de9aa.png",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/photorealistic-cinematic-photo-of-a-youn-2uaGhd.png",
+      "sourceBytes": 1530601,
+      "requestedSize": {
+        "width": 900,
+        "height": 600,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/wavnetwork/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1990924842",
+    "requestedSize": {
+      "width": 1920,
+      "height": 900,
+      "fit": "cover"
+    }
+  },
+  "pages/wavnetwork/retail-environment": {
+    "mediaType": "generated",
+    "currentUrl": "/airo-assets/uploads/photorealistic-image-of-a-happy-young-as-nS6LKy.png",
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/98728c483ee67588fd1b7a6278f9d42f.png",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/photorealistic-image-of-a-happy-young-as-nS6LKy.png",
+      "sourceBytes": 1420646,
+      "requestedSize": {
+        "width": 800,
+        "height": 600,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/advertisers/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-advertisers-hero-bg-28bd6e2b.jpg",
+    "requestedSize": {
+      "width": 1920,
+      "height": 1080,
+      "fit": "cover"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/826cc58ac1bc27b0aeb47462068340da.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-advertisers-hero-bg-28bd6e2b.jpg",
+      "sourceBytes": 383384,
+      "requestedSize": {
+        "width": 1920,
+        "height": 1080,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/advertisers/brand-reach": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-advertisers-brand-reach-24caea11.png",
+    "requestedSize": {
+      "width": 900,
+      "height": 700,
+      "fit": "cover"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/a22c1b9f0890e669b8b23a9a515ad5d5.png",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-advertisers-brand-reach-24caea11.png",
+      "sourceBytes": 2446796,
+      "requestedSize": {
+        "width": 900,
+        "height": 700,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/advertisers/pharmacy-aisle": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2203972882",
+    "requestedSize": {
+      "width": 1200,
+      "height": 800,
+      "fit": "cover"
+    }
+  },
+  "pages/our-story/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/904288674",
+    "requestedSize": {
+      "width": 1920,
+      "height": 900,
+      "fit": "cover"
+    }
+  },
+  "pages/our-story/founder-portrait": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/photorealistic-cinematic-photo-of-a-youn-2uaGhd.png",
+    "requestedSize": {
+      "width": 560,
+      "height": 700,
+      "fit": "cover"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/f964e334d5df8a70b5d2f4934e0a2cb3.png",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/photorealistic-cinematic-photo-of-a-youn-2uaGhd.png",
+      "sourceBytes": 1530601,
+      "requestedSize": {
+        "width": 560,
+        "height": 700,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/our-story/audio-wave": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2205718030",
+    "requestedSize": {
+      "width": 900,
+      "height": 500,
+      "fit": "cover"
+    }
+  },
+  "pages/wavhub-records/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1490436487",
+    "requestedSize": {
+      "width": 1920,
+      "height": 900,
+      "fit": "cover"
+    }
+  },
+  "pages/wavhub-records/artist-performance": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2178742684",
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    }
+  },
+  "pages/wavhub-records/studio-session": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2153711283",
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    }
+  },
+  "pages/wavmerlaud/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2226869841",
+    "requestedSize": {
+      "width": 1920,
+      "height": 900,
+      "fit": "cover"
+    }
+  },
+  "pages/wavmerlaud/compliance-tech": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1467832613",
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    }
+  },
+  "pages/blogs-insights/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/167890572",
+    "requestedSize": {
+      "width": 1440,
+      "height": 600,
+      "fit": "cover"
+    }
+  },
+  "pages/blogs-insights/featured-article": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1328885514",
+    "requestedSize": {
+      "width": 1200,
+      "height": 600,
+      "fit": "cover"
+    }
+  },
+  "pages/wavtpas/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1455925032",
+    "requestedSize": {
+      "width": 1920,
+      "height": 900,
+      "fit": "cover"
+    }
+  },
+  "pages/wavtpas/integration-diagram": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2267044205",
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    }
+  },
+  "pages/our-story/audio-waveform-the-technology-behind-wav": {
+    "mediaType": "image",
+    "currentUrl": "https://media.gettyimages.com/id/2245529990/photo/happy-asian-businesswoman-working-on-a-laptop-outdoors-smiling-and-enjoying-remote-work.jpg?b=1&s=2048x2048&w=0&k=20&c=YXT6hIZ4UixYSh8nt5N4RGUs2lIXxMVxJzHTftKMWT8="
+  },
+  "uploads/hero-u85e50lwik-1785146988495-file-3nmzjybl7m": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-u85e50lwik-1785146988495-file-3nmzjybl7m-6fb54002.jpg"
+  },
+  "logo/favicon": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/logo-favicon-8f915b50.png",
+    "naturalOrientation": "square"
+  },
+  "logo/primary": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-favicon-8f915b50.png",
+    "naturalOrientation": "square"
+  },
+  "layouts/header/wavhub": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/layouts-header-wavhub-b131558d.png"
+  },
+  "pages/wavmerlaud/logo": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-wavmerlaud-logo-e4913b21.png"
+  },
+  "imported/image-1791563498022": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1925707303"
+  },
+  "pages/advertisers/wavdesk-logo": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-advertisers-wavdesk-logo-5791f41a.png"
+  },
+  "blog/wavdesk-three-layers": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2168769189",
+    "requestedSize": {
+      "width": 1200,
+      "height": 630,
+      "fit": "cover"
+    }
+  },
+  "imported/image-1792079274758": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1287065554"
+  },
+  "imported/image-1792079646675": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2217323330"
+  },
+  "imported/image-1792079772246": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2258882873"
+  },
+  "pages/advertisers/targeting-specs": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-advertisers-targeting-specs-bd28115c.jpg"
+  },
+  "imported/image-1792133395289": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-u85e50lwik-1785146988495-file-3nmzjybl7m-ec347718.png"
+  },
+  "imported/image-1792134104830": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-advertisers-hero-bg-b1bc8d95.png"
+  },
+  "pages/nav/wavflow6-nxt-logo": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-nav-wavflow6-nxt-logo-f580fae5.png"
+  },
+  "pages/nav/wavdesk-logo": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-nav-wavdesk-logo-5791f41a.png"
+  },
+  "pages/partners/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-partners-hero-bg-39a91fd4.jpg"
+  }
+}

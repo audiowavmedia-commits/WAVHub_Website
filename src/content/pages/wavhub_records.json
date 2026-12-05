@@ -1,0 +1,166 @@
+{
+  "hero": {
+    "eyebrow": "WAVHub™ Records",
+    "headline": "Where the network meets the artist.",
+    "subhead": "WAVHub™ Records is the music publishing and artist development arm of WAVHub — placing original music and emerging talent directly into the environments our network reaches every day.",
+    "cta_primary": "Submit your music",
+    "cta_secondary": "Learn about licensing"
+  },
+  "intro": {
+    "eyebrow": "What we do",
+    "heading": "A record label built inside a Programmatic Audio network.",
+    "body1": "Most record labels fight for playlist placement and streaming algorithms. WAVHub™ Records has something different: a direct pipeline into Enterprise-scale Network — pharmacies, transit hubs, and retail floors — where music plays to real audiences every single day.",
+    "body2": "We sign, develop, and license music that works in the real world. Not just on headphones. In rooms. In spaces. At the moments that matter.",
+    "body3": "For artists, that means guaranteed placement and a new kind of audience. For brands, it means access to a curated catalogue of original, licensed music built specifically for in-location audio."
+  },
+  "pillars": {
+    "eyebrow": "What we offer",
+    "heading": "Three ways we work with music.",
+    "items": [
+      {
+        "id": "pillar-1",
+        "number": "01",
+        "heading": "Artist development",
+        "body": "We work with emerging artists to develop original music for in-location environments. From production support to placement strategy, we build careers alongside the network."
+      },
+      {
+        "id": "pillar-2",
+        "number": "02",
+        "heading": "Music licensing",
+        "body": "Brands and agencies running campaigns on WAVNetwork AOS™ can license music directly from the WAVHub™ Records catalogue — original, cleared, and purpose-built for retail and transit audio."
+      },
+      {
+        "id": "pillar-3",
+        "number": "03",
+        "heading": "Catalogue publishing",
+        "body": "We manage publishing rights for artists in our roster, ensuring fair royalty distribution across every play, every location, and every campaign that uses their work."
+      },
+      {
+        "id": "pillar-4",
+        "number": "04",
+        "heading": "Custom composition",
+        "body": "Need music made for a specific brand, campaign, or environment? Our production network creates bespoke compositions — from ambient retail soundscapes to branded audio identities."
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Why WAVHub™ Records",
+    "heading": "The only label with a built-in distribution network.",
+    "stats": [
+      {
+        "id": "stat-1",
+        "value": "",
+        "label": "Active locations"
+      },
+      {
+        "id": "stat-2",
+        "value": "",
+        "label": ""
+      },
+      {
+        "id": "stat-3",
+        "value": "",
+        "label": "Guaranteed placement"
+      }
+    ],
+    "body": "When you sign with WAVHub™ Records, your music doesn't wait for a streaming algorithm to pick it up. It goes straight into the network — played in real environments, heard by real people, every day."
+  },
+  "genres": {
+    "eyebrow": "Our catalogue",
+    "heading": "Music built for environments, not just ears.",
+    "body": "We work across a range of genres and moods — from ambient and lo-fi to upbeat retail pop and cinematic instrumental. Every track in the catalogue is cleared for commercial use and optimised for in-location playback.",
+    "items": [
+      {
+        "id": "genre-1",
+        "label": "Ambient & Atmospheric"
+      },
+      {
+        "id": "genre-2",
+        "label": "Lo-fi & Chill"
+      },
+      {
+        "id": "genre-3",
+        "label": "Upbeat Retail"
+      },
+      {
+        "id": "genre-4",
+        "label": "Cinematic Instrumental"
+      },
+      {
+        "id": "genre-5",
+        "label": "Jazz & Soul"
+      },
+      {
+        "id": "genre-6",
+        "label": "Electronic & Future Bass"
+      },
+      {
+        "id": "genre-7",
+        "label": "Acoustic & Organic"
+      },
+      {
+        "id": "genre-8",
+        "label": "Branded Audio Identity"
+      },
+      {
+        "id": "genre-9",
+        "label": "OPM"
+      },
+      {
+        "id": "genre-10",
+        "label": "K-Pop"
+      },
+      {
+        "id": "genre-11",
+        "label": "Filipino Alternative"
+      },
+      {
+        "id": "genre-12",
+        "label": "P-Pop"
+      },
+      {
+        "id": "genre-13",
+        "label": "Classical"
+      },
+      {
+        "id": "genre-14",
+        "label": "American Pop"
+      },
+      {
+        "id": "genre-15",
+        "label": "R&B"
+      }
+    ]
+  },
+  "submit": {
+    "eyebrow": "For artists",
+    "heading": "Ready to get your music into the network?",
+    "body": "We're always looking for original music that works in physical environments. If you're an artist, producer, or composer with a catalogue to share, we want to hear it.",
+    "steps": [
+      {
+        "id": "step-1",
+        "number": "1",
+        "heading": "Submit your demo",
+        "body": "Send us a link to your best work — SoundCloud, Bandcamp, or a private streaming link. We review every submission."
+      },
+      {
+        "id": "step-2",
+        "number": "2",
+        "heading": "We review & respond",
+        "body": "Our A&R team listens and responds within 14 days. If your music fits the catalogue, we'll set up a call to discuss next steps."
+      },
+      {
+        "id": "step-3",
+        "number": "3",
+        "heading": "Placement & royalties",
+        "body": "Approved tracks enter the WAVHub™ Records catalogue and begin placement across the network. Royalties are tracked and paid per play."
+      }
+    ]
+  },
+  "cta_band": {
+    "heading": "Your music belongs in the room where decisions are made.",
+    "body": "Submit your music for consideration or get in touch to discuss licensing and custom composition.",
+    "cta_primary": "Submit your music",
+    "cta_secondary": "Contact our team"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "hero": {
+    "eyebrow": "Agency resources",
+    "headline": "Built for planners who need answers fast",
+    "subheadline": "Case studies, format guides, and planning tools for media agencies and trading desks working programmatic audio into the plan."
+  },
+  "case_studies": [
+    {
+      "id": "cs-001",
+      "category": "FMCG",
+      "headline": "How a leading FMCG brand reached 2.4M commuters across Metro Manila transit corridors",
+      "summary": "A top-five personal care brand needed incremental reach beyond TV and digital display. WAVHub placed 30-second audio spots across PITX, Ayala Malls, and SM transit hubs during peak commute windows — delivering verified impressions at a CPM competitive with premium digital.",
+      "results": [
+        {
+          "id": "r-001",
+          "metric": "2.4M",
+          "label": "verified impressions"
+        },
+        {
+          "id": "r-002",
+          "metric": "₱180",
+          "label": "blended CPM"
+        },
+        {
+          "id": "r-003",
+          "metric": "6 weeks",
+          "label": "flight duration"
+        }
+      ],
+      "tags": [
+        "FMCG",
+        "Transit",
+        "Metro Manila"
+      ],
+      "featured": true
+    },
+    {
+      "id": "cs-002",
+      "category": "QSR",
+      "headline": "QSR chain drives lunch-hour footfall with daypart-targeted audio in mall food courts",
+      "summary": "A quick-service restaurant group activated WAVHub's daypart scheduling to run 15-second audio spots exclusively between 11AM and 2PM in SM and Robinsons food courts. The campaign ran for four weeks ahead of a new menu launch, targeting captive audiences at the point of purchase decision.",
+      "results": [
+        {
+          "id": "r-004",
+          "metric": "11AM–2PM",
+          "label": "daypart precision"
+        },
+        {
+          "id": "r-005",
+          "metric": "18 venues",
+          "label": "food court locations"
+        },
+        {
+          "id": "r-006",
+          "metric": "4 weeks",
+          "label": "campaign flight"
+        }
+      ],
+      "tags": [
+        "QSR",
+        "Retail",
+        "Daypart"
+      ],
+      "featured": true
+    },
+    {
+      "id": "cs-003",
+      "category": "Financial Services",
+      "headline": "Digital bank builds brand awareness among urban professionals in premium transit environments",
+      "summary": "A challenger digital bank needed to establish brand presence among the 25–40 ABC1 segment without the cost of OOH. WAVHub placed 30-second brand spots in PITX and premium mall atriums, reaching professionals during high-dwell-time moments with a brand-safe, non-skippable format.",
+      "results": [
+        {
+          "id": "r-007",
+          "metric": "ABC1",
+          "label": "audience segment"
+        },
+        {
+          "id": "r-008",
+          "metric": "Non-skip",
+          "label": "format guarantee"
+        },
+        {
+          "id": "r-009",
+          "metric": "3 markets",
+          "label": "NCR coverage"
+        }
+      ],
+      "tags": [
+        "Fintech",
+        "Brand Awareness",
+        "Premium Environments"
+      ],
+      "featured": false
+    },
+    {
+      "id": "cs-004",
+      "category": "Retail",
+      "headline": "Fashion retailer activates in-store audio to support a national sale campaign",
+      "summary": "A national fashion chain used WAVHub's in-store audio network to run promotional spots timed to a 72-hour sale event. Spots ran every 15 minutes across 40 store locations, reinforcing the sale message at the exact moment shoppers were browsing the floor.",
+      "results": [
+        {
+          "id": "r-010",
+          "metric": "40 stores",
+          "label": "simultaneous locations"
+        },
+        {
+          "id": "r-011",
+          "metric": "72 hours",
+          "label": "burst campaign"
+        },
+        {
+          "id": "r-012",
+          "metric": "Every 15 min",
+          "label": "spot frequency"
+        }
+      ],
+      "tags": [
+        "Retail",
+        "In-store",
+        "Promotional"
+      ],
+      "featured": false
+    }
+  ],
+  "resources": [
+    {
+      "id": "res-001",
+      "type": "Guide",
+      "title": "Programmatic Audio 101 for Media Planners",
+      "description": "A plain-language primer on how programmatic audio works, how it differs from streaming audio, and how to position it in a media mix. Includes a glossary of terms your client may ask about.",
+      "cta": "Request guide"
+    },
+    {
+      "id": "res-002",
+      "type": "Format guide",
+      "title": "WAVHub Ad Format Specifications",
+      "description": "Technical specs for all supported audio formats: 15-second, 30-second, and 60-second spots. Includes file format requirements, loudness standards (LUFS), and production checklist.",
+      "cta": "Request specs"
+    },
+    {
+      "id": "res-003",
+      "type": "Planning tool",
+      "title": "Audience & Venue Selector",
+      "description": "A venue-by-venue breakdown of WAVHub's network: location type, daily footfall estimates, audience profile, and available dayparts. Use it to build a shortlist before submitting a brief.",
+      "cta": "Request access"
+    },
+    {
+      "id": "res-004",
+      "type": "Rate card",
+      "title": "2026 Media Rate Card",
+      "description": "Indicative CPM ranges by venue type, format length, and daypart. Includes package options for burst campaigns, always-on buys, and multi-market activations.",
+      "cta": "Request rate card"
+    },
+    {
+      "id": "res-005",
+      "type": "Deck",
+      "title": "WAVHub Agency Credentials Deck",
+      "description": "A 12-slide credentials presentation covering the WAVHub network, audience data, campaign workflow, and case study highlights. Ready to share with your client or planning team.",
+      "cta": "Request deck"
+    },
+    {
+      "id": "res-006",
+      "type": "Checklist",
+      "title": "Campaign Launch Checklist",
+      "description": "A step-by-step checklist covering everything from brief submission to creative trafficking to post-campaign reporting. Designed for agency producers and campaign managers.",
+      "cta": "Request checklist"
+    }
+  ],
+  "cta": {
+    "headline": "Ready to put audio on the plan?",
+    "subheadline": "Submit a brief and our trading desk will respond with a structured media plan within 48 hours.",
+    "primary_label": "Submit a brief",
+    "secondary_label": "View media kit"
+  }
+}

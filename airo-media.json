@@ -1,0 +1,1089 @@
+{
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/7b1c826857f192d3294129a20435701d.jpg",
+    "searchQuery": "Rebuild source logo (favicon)",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-07-21T15:06:40.123Z",
+    "lastUpdated": "2026-07-21T15:06:40.123Z"
+  },
+  "pages/home/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-hero-bg-76a0c0e4.jpg",
+    "searchQuery": "crowded airport terminal with green network lights",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2258378750",
+      "https://img1.wsimg.com/isteam/getty/2184289892",
+      "https://img1.wsimg.com/isteam/getty/1397610323",
+      "https://img1.wsimg.com/isteam/getty/695437634",
+      "https://img1.wsimg.com/isteam/getty/2266143190"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-21T15:07:45.463Z",
+    "lastUpdated": "2026-10-08T21:44:44.050Z",
+    "alternativeGettyIds": [
+      "2258378750",
+      "2184289892",
+      "1397610323",
+      "695437634",
+      "2266143190"
+    ],
+    "requestedSize": {
+      "width": 1920,
+      "height": 900,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot,copy_space",
+    "moods": "bold,cool",
+    "numberOfPeople": "two",
+    "minimumSize": "x_large",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-hero-bg-76a0c0e4.jpg": "fbbdc52c77af4111ced358a9c2981f80.png"
+    },
+    "uploadContentHash": "1fe925c25d5236df7eac82d2d3135b35a98b59ea96b9e856e7c515d2deeac4dc",
+    "caption": "crowded airport terminal with green network lights",
+    "resizedUrl": "/airo-assets/uploads/variants/9fe117dee9a6a92b5f0873ae526870f3.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-home-hero-bg-76a0c0e4.jpg",
+      "sourceBytes": 408600,
+      "requestedSize": {
+        "width": 1920,
+        "height": 900,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/home/physical-locations": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-physical-locations-c8e6206d.jpg",
+    "searchQuery": "woman analyzing marketing analytics dashboard laptop",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2232142616",
+      "https://img1.wsimg.com/isteam/getty/2234708705",
+      "https://img1.wsimg.com/isteam/getty/2241752211",
+      "https://img1.wsimg.com/isteam/getty/2199968359",
+      "https://img1.wsimg.com/isteam/getty/2194436590"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-21T15:07:48.928Z",
+    "lastUpdated": "2026-10-08T21:44:44.050Z",
+    "alternativeGettyIds": [
+      "2232142616",
+      "2234708705",
+      "2241752211",
+      "2199968359",
+      "2194436590"
+    ],
+    "requestedSize": {
+      "width": 700,
+      "height": 525,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "medium_shot,waist_up",
+    "moods": "bold,natural",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "one",
+    "ethnicity": "east_asian,southeast_asian",
+    "ageOfPeople": "young_adult,adult",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-physical-locations-c8e6206d.jpg": "193ee9269d6b4228032f45de2ee0c328.png"
+    },
+    "uploadContentHash": "0d2bc531d9d2c2f8a3122f7e4cc2c5127f13f0214bc14acaf5d2285fc6d8dec1",
+    "caption": "woman analyzing marketing analytics dashboard laptop",
+    "resizedUrl": "/airo-assets/uploads/variants/f62d98fab17b66fd663c6665c9291a87.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-home-physical-locations-c8e6206d.jpg",
+      "sourceBytes": 161542,
+      "requestedSize": {
+        "width": 700,
+        "height": 525,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/home/cta-band": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-cta-band-5c91e387.jpg",
+    "searchQuery": "large crowd queuing at terminal exchange",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2249799098",
+      "https://img1.wsimg.com/isteam/getty/1457298134",
+      "https://img1.wsimg.com/isteam/getty/2236557159",
+      "https://img1.wsimg.com/isteam/getty/2259739359",
+      "https://img1.wsimg.com/isteam/getty/638722096"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-21T15:07:49.810Z",
+    "lastUpdated": "2026-10-08T21:44:44.050Z",
+    "alternativeGettyIds": [
+      "2249799098",
+      "1457298134",
+      "2236557159",
+      "2259739359",
+      "638722096"
+    ],
+    "requestedSize": {
+      "width": 1920,
+      "height": 700,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot",
+    "moods": "bold,dramatic",
+    "numberOfPeople": "group",
+    "minimumSize": "large",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-cta-band-5c91e387.jpg": "510ffd2be61aa9883bc470eb5341e3b3.jpeg"
+    },
+    "uploadContentHash": "cbbd9e80303ecb3ce301c8ced61d186ea80bbde363e8251dd0048d7e1cff723e",
+    "caption": "large crowd queuing at terminal exchange",
+    "resizedUrl": "/airo-assets/uploads/variants/c30be8a68faf36755c05ec61442eb052.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-home-cta-band-5c91e387.jpg",
+      "sourceBytes": 238548,
+      "requestedSize": {
+        "width": 1920,
+        "height": 700,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/wavnetwork/platform-dashboard": {
+    "mediaType": "generated",
+    "currentUrl": "/airo-assets/uploads/photorealistic-cinematic-photo-of-a-youn-2uaGhd.png",
+    "searchQuery": "asian woman reading holographic audio data",
+    "alternatives": [
+      "/airo-assets/uploads/photorealistic-cinematic-photo-of-a-happ-BybgPF.png",
+      "/airo-assets/uploads/pages-wavnetwork-platform-dashboard-a7a28b25.png",
+      "https://img1.wsimg.com/isteam/getty/2275788178",
+      "https://img1.wsimg.com/isteam/getty/1456147420",
+      "https://img1.wsimg.com/isteam/getty/2225723010",
+      "https://img1.wsimg.com/isteam/getty/1408909590",
+      "https://img1.wsimg.com/isteam/getty/2238537581"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-24T17:12:44.480Z",
+    "lastUpdated": "2026-10-08T21:44:44.050Z",
+    "alternativeGettyIds": [
+      "",
+      "",
+      "2275788178",
+      "1456147420",
+      "2225723010",
+      "1408909590",
+      "2238537581"
+    ],
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot",
+    "moods": "bold,cool",
+    "numberOfPeople": "none",
+    "minimumSize": "large",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-wavnetwork-platform-dashboard-a7a28b25.png": "u85e50lwik_1785129117021_file_dzBYTKRYPZ.png"
+    },
+    "uploadContentHash": "b8caa5f269a14e1d1b953d30ef22e88b928c3ddae7c13a8568b65e7282d149a0",
+    "caption": "asian woman reading holographic audio data",
+    "aiGeneratedUrls": [
+      "/airo-assets/uploads/photorealistic-cinematic-photo-of-a-youn-2uaGhd.png",
+      "/airo-assets/uploads/photorealistic-cinematic-photo-of-a-happ-BybgPF.png"
+    ],
+    "resizedUrl": "/airo-assets/uploads/variants/7c2791293656c5555c4d2340041de9aa.png",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/photorealistic-cinematic-photo-of-a-youn-2uaGhd.png",
+      "sourceBytes": 1530601,
+      "requestedSize": {
+        "width": 900,
+        "height": 600,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/wavnetwork/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1990924842",
+    "searchQuery": "audio technology network digital infrastructure dark cinematic",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2204318092",
+      "https://img1.wsimg.com/isteam/getty/2153132543",
+      "https://img1.wsimg.com/isteam/getty/2195372679",
+      "https://img1.wsimg.com/isteam/getty/1752905583",
+      "https://img1.wsimg.com/isteam/getty/1990924842"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-24T17:12:45.363Z",
+    "lastUpdated": "2026-07-27T08:05:31.412Z",
+    "gettyId": "1990924842",
+    "alternativeGettyIds": [
+      "2204318092",
+      "2153132543",
+      "2195372679",
+      "1752905583",
+      "1990924842"
+    ],
+    "requestedSize": {
+      "width": 1920,
+      "height": 900,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot,copy_space",
+    "moods": "bold,dramatic",
+    "numberOfPeople": "none",
+    "minimumSize": "x_large"
+  },
+  "pages/wavnetwork/retail-environment": {
+    "mediaType": "generated",
+    "currentUrl": "/airo-assets/uploads/photorealistic-image-of-a-happy-young-as-nS6LKy.png",
+    "searchQuery": "asian woman shopping with holographic audio waves",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1129019222",
+      "https://img1.wsimg.com/isteam/getty/2275330876",
+      "https://img1.wsimg.com/isteam/getty/1440474596",
+      "https://img1.wsimg.com/isteam/getty/2267020876",
+      "https://img1.wsimg.com/isteam/getty/2159369071",
+      "https://img1.wsimg.com/isteam/getty/2257922021"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-24T17:12:46.398Z",
+    "lastUpdated": "2026-10-08T21:44:44.050Z",
+    "alternativeGettyIds": [
+      "1129019222",
+      "2275330876",
+      "1440474596",
+      "2267020876",
+      "2159369071",
+      "2257922021"
+    ],
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot",
+    "moods": "bold",
+    "minimumSize": "large",
+    "caption": "asian woman shopping with holographic audio waves",
+    "aiGeneratedUrls": [
+      "/airo-assets/uploads/photorealistic-image-of-a-happy-young-as-nS6LKy.png"
+    ],
+    "resizedUrl": "/airo-assets/uploads/variants/98728c483ee67588fd1b7a6278f9d42f.png",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/photorealistic-image-of-a-happy-young-as-nS6LKy.png",
+      "sourceBytes": 1420646,
+      "requestedSize": {
+        "width": 800,
+        "height": 600,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/advertisers/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-advertisers-hero-bg-28bd6e2b.jpg",
+    "searchQuery": "crowded transit station with neon tracking visualization",
+    "alternatives": [
+      "/airo-assets/uploads/pages-advertisers-hero-bg-b1bc8d95.png",
+      "https://img1.wsimg.com/isteam/getty/2188524231",
+      "https://img1.wsimg.com/isteam/getty/2275330876",
+      "https://img1.wsimg.com/isteam/getty/2285948022",
+      "https://img1.wsimg.com/isteam/getty/1431438381",
+      "https://img1.wsimg.com/isteam/getty/1312575398"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-24T17:16:22.543Z",
+    "lastUpdated": "2026-10-16T07:01:44.024Z",
+    "alternativeGettyIds": [
+      "",
+      "2188524231",
+      "2275330876",
+      "2285948022",
+      "1431438381",
+      "1312575398"
+    ],
+    "requestedSize": {
+      "width": 1920,
+      "height": 1080,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot",
+    "numberOfPeople": "one",
+    "ethnicity": "southeast_asian",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-advertisers-hero-bg-b1bc8d95.png": "u85e50lwik_1785388512954_file_8BQYyxb22K.png",
+      "/airo-assets/uploads/pages-advertisers-hero-bg-28bd6e2b.jpg": "u85e50lwik_1792134090453_file_RHKxl9e9fo.jpeg"
+    },
+    "uploadContentHash": "91d67a4886710e0f35776a32c9b03770934d280492443d6bca831f29353d84b3",
+    "resizedUrl": "/airo-assets/uploads/variants/826cc58ac1bc27b0aeb47462068340da.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-advertisers-hero-bg-28bd6e2b.jpg",
+      "sourceBytes": 383384,
+      "requestedSize": {
+        "width": 1920,
+        "height": 1080,
+        "fit": "cover"
+      }
+    },
+    "caption": "crowded transit station with neon tracking visualization"
+  },
+  "pages/advertisers/brand-reach": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-advertisers-brand-reach-24caea11.png",
+    "searchQuery": "woman reading product label pharmacy shelf",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2100670670",
+      "/airo-assets/uploads/pages-advertisers-brand-reach-074dc585.png",
+      "https://img1.wsimg.com/isteam/getty/1453862935",
+      "https://img1.wsimg.com/isteam/getty/1272724752",
+      "https://img1.wsimg.com/isteam/getty/1188846692",
+      "https://img1.wsimg.com/isteam/getty/1079757094"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-24T17:16:25.140Z",
+    "lastUpdated": "2026-10-08T21:44:44.050Z",
+    "alternativeGettyIds": [
+      "2100670670",
+      "",
+      "1453862935",
+      "1272724752",
+      "1188846692",
+      "1079757094"
+    ],
+    "requestedSize": {
+      "width": 900,
+      "height": 700,
+      "fit": "cover"
+    },
+    "orientations": "horizontal,vertical",
+    "moods": "warm,vivid",
+    "numberOfPeople": "one,two",
+    "ethnicity": "southeast_asian",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-advertisers-brand-reach-074dc585.png": "u85e50lwik_1785129236131_file_Fu0UIayZ8o.png",
+      "/airo-assets/uploads/pages-advertisers-brand-reach-24caea11.png": "u85e50lwik_1785388035787_file__MC1csMU4U.png"
+    },
+    "uploadContentHash": "d68fff3c9921007b5449a5bf0dac627b8ee9e90ada9e4ff9872fec4364f3c070",
+    "caption": "woman reading product label pharmacy shelf",
+    "resizedUrl": "/airo-assets/uploads/variants/a22c1b9f0890e669b8b23a9a515ad5d5.png",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-advertisers-brand-reach-24caea11.png",
+      "sourceBytes": 2446796,
+      "requestedSize": {
+        "width": 900,
+        "height": 700,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/advertisers/pharmacy-aisle": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2203972882",
+    "searchQuery": "Asian woman shopping in pharmacy drugstore aisle smiling retail store",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2285948022",
+      "https://img1.wsimg.com/isteam/getty/2275330876",
+      "https://img1.wsimg.com/isteam/getty/2188524231",
+      "https://img1.wsimg.com/isteam/getty/1431438381",
+      "https://img1.wsimg.com/isteam/getty/2257922021"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-24T17:16:25.957Z",
+    "lastUpdated": "2026-07-27T07:20:12.982Z",
+    "gettyId": "2203972882",
+    "alternativeGettyIds": [
+      "2285948022",
+      "2275330876",
+      "2188524231",
+      "1431438381",
+      "2257922021"
+    ],
+    "requestedSize": {
+      "width": 1200,
+      "height": 800,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot",
+    "numberOfPeople": "one,two",
+    "ethnicity": "southeast_asian"
+  },
+  "pages/our-story/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/904288674",
+    "searchQuery": "city skyline aerial night lights urban dark cinematic",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2247341655",
+      "https://img1.wsimg.com/isteam/getty/959713416",
+      "https://img1.wsimg.com/isteam/getty/2269803941",
+      "https://img1.wsimg.com/isteam/getty/1413285460",
+      "https://img1.wsimg.com/isteam/getty/887372858"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-24T17:19:20.581Z",
+    "lastUpdated": "2026-07-27T07:57:58.681Z",
+    "gettyId": "904288674",
+    "alternativeGettyIds": [
+      "2247341655",
+      "959713416",
+      "2269803941",
+      "1413285460",
+      "887372858"
+    ],
+    "requestedSize": {
+      "width": 1920,
+      "height": 900,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot,copy_space",
+    "moods": "dramatic,bold",
+    "numberOfPeople": "none",
+    "minimumSize": "x_large"
+  },
+  "pages/our-story/founder-portrait": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/photorealistic-cinematic-photo-of-a-youn-2uaGhd.png",
+    "searchQuery": "",
+    "alternatives": [
+      "/airo-assets/uploads/photorealistic-image-of-a-happy-young-as-nS6LKy.png",
+      "https://img1.wsimg.com/isteam/getty/1925707303",
+      "https://img1.wsimg.com/isteam/getty/2181063328",
+      "https://img1.wsimg.com/isteam/getty/874876510",
+      "https://img1.wsimg.com/isteam/getty/2185770952",
+      "https://img1.wsimg.com/isteam/getty/2163004472",
+      "https://img1.wsimg.com/isteam/getty/1298713265"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-24T17:19:22.610Z",
+    "lastUpdated": "2026-10-15T09:35:10.525Z",
+    "alternativeGettyIds": [
+      "",
+      "1925707303",
+      "2181063328",
+      "874876510",
+      "2185770952",
+      "2163004472",
+      "1298713265"
+    ],
+    "requestedSize": {
+      "width": 560,
+      "height": 700,
+      "fit": "cover"
+    },
+    "orientations": "vertical,square",
+    "compositions": "medium_shot,portrait",
+    "moods": "bold,natural",
+    "numberOfPeople": "one",
+    "minimumSize": "large",
+    "resizedUrl": "/airo-assets/uploads/variants/f964e334d5df8a70b5d2f4934e0a2cb3.png",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/photorealistic-cinematic-photo-of-a-youn-2uaGhd.png",
+      "sourceBytes": 1530601,
+      "requestedSize": {
+        "width": 560,
+        "height": 700,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/our-story/audio-wave": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2205718030",
+    "searchQuery": "healthcare worker using phone in hospital",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2258882873",
+      "https://img1.wsimg.com/isteam/getty/2217323330",
+      "https://img1.wsimg.com/isteam/getty/1328885514",
+      "https://img1.wsimg.com/isteam/getty/1287065554",
+      "https://img1.wsimg.com/isteam/getty/1393913620"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-24T17:19:24.409Z",
+    "lastUpdated": "2026-10-15T15:56:11.838Z",
+    "requestedSize": {
+      "width": 900,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot",
+    "moods": "bold,cool",
+    "numberOfPeople": "none",
+    "minimumSize": "large",
+    "alternativeGettyIds": [
+      "2258882873",
+      "2217323330",
+      "",
+      "1287065554",
+      "1393913620"
+    ],
+    "gettyId": "2205718030",
+    "caption": "healthcare worker using phone in hospital"
+  },
+  "pages/wavhub-records/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1490436487",
+    "searchQuery": "recording studio dark cinematic music production mixing desk professional",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2266569758",
+      "https://img1.wsimg.com/isteam/getty/2216719377",
+      "https://img1.wsimg.com/isteam/getty/2225784932",
+      "https://img1.wsimg.com/isteam/getty/2181666484"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-24T17:23:36.889Z",
+    "lastUpdated": "2026-07-24T17:23:36.889Z",
+    "gettyId": "1490436487",
+    "alternativeGettyIds": [
+      "2266569758",
+      "2216719377",
+      "2225784932",
+      "2181666484"
+    ],
+    "requestedSize": {
+      "width": 1920,
+      "height": 900,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot,copy_space",
+    "moods": "dramatic,bold",
+    "numberOfPeople": "none",
+    "minimumSize": "x_large"
+  },
+  "pages/wavhub-records/artist-performance": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2178742684",
+    "searchQuery": "musician artist performing live stage dark dramatic spotlight",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2279684661",
+      "https://img1.wsimg.com/isteam/getty/2282894247",
+      "https://img1.wsimg.com/isteam/getty/1278223982",
+      "https://img1.wsimg.com/isteam/getty/1555877247"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-24T17:23:39.660Z",
+    "lastUpdated": "2026-07-24T17:23:39.660Z",
+    "gettyId": "2178742684",
+    "alternativeGettyIds": [
+      "2279684661",
+      "2282894247",
+      "1278223982",
+      "1555877247"
+    ],
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot",
+    "moods": "dramatic,bold",
+    "numberOfPeople": "one",
+    "minimumSize": "large"
+  },
+  "pages/wavhub-records/studio-session": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2153711283",
+    "searchQuery": "music producer studio session headphones audio equipment dark moody",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1131590647",
+      "https://img1.wsimg.com/isteam/getty/1149070897"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-24T17:23:43.142Z",
+    "lastUpdated": "2026-07-27T07:21:53.021Z",
+    "gettyId": "2153711283",
+    "alternativeGettyIds": [
+      "1131590647",
+      "1149070897"
+    ],
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "medium_shot,close_up",
+    "moods": "dramatic,cool",
+    "minimumSize": "large"
+  },
+  "pages/wavmerlaud/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2226869841",
+    "searchQuery": "audio broadcast technology compliance dark cinematic",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1456147420",
+      "https://img1.wsimg.com/isteam/getty/2264154683",
+      "https://img1.wsimg.com/isteam/getty/2278418212",
+      "https://img1.wsimg.com/isteam/getty/2199117548",
+      "https://img1.wsimg.com/isteam/getty/1435780618"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-24T19:50:52.178Z",
+    "lastUpdated": "2026-07-27T08:13:23.547Z",
+    "gettyId": "2226869841",
+    "alternativeGettyIds": [
+      "1456147420",
+      "2264154683",
+      "2278418212",
+      "2199117548",
+      "1435780618"
+    ],
+    "requestedSize": {
+      "width": 1920,
+      "height": 900,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot",
+    "moods": "dramatic,bold",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "minimumSize": "x_large"
+  },
+  "pages/wavmerlaud/compliance-tech": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1467832613",
+    "searchQuery": "data compliance technology dashboard monitoring dark interface",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2278418212",
+      "https://img1.wsimg.com/isteam/getty/2238537581",
+      "https://img1.wsimg.com/isteam/getty/1456147420",
+      "https://img1.wsimg.com/isteam/getty/1455654640",
+      "https://img1.wsimg.com/isteam/getty/939609276"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-24T19:50:53.786Z",
+    "lastUpdated": "2026-07-27T08:14:34.985Z",
+    "gettyId": "1467832613",
+    "alternativeGettyIds": [
+      "2278418212",
+      "2238537581",
+      "1456147420",
+      "1455654640",
+      "939609276"
+    ],
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot",
+    "moods": "cool,bold",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "minimumSize": "large"
+  },
+  "pages/blogs-insights/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/167890572",
+    "searchQuery": "Asian Filipino young woman marketing professional working on laptop smiling office",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1079757094"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-24T19:54:03.481Z",
+    "lastUpdated": "2026-07-27T08:04:37.928Z",
+    "gettyId": "167890572",
+    "requestedSize": {
+      "width": 1440,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot,copy_space",
+    "moods": "warm,vivid",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "one",
+    "ethnicity": "southeast_asian",
+    "ageOfPeople": "young_adult,adult",
+    "minimumSize": "large",
+    "alternativeGettyIds": [
+      "1079757094"
+    ]
+  },
+  "pages/blogs-insights/featured-article": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1328885514",
+    "searchQuery": "Southeast Asia transit metro station commuters rush hour",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2281505477",
+      "https://img1.wsimg.com/isteam/getty/2240766118",
+      "https://img1.wsimg.com/isteam/getty/2210228571",
+      "https://img1.wsimg.com/isteam/getty/1317552840"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-24T19:54:05.132Z",
+    "lastUpdated": "2026-07-24T19:54:05.132Z",
+    "gettyId": "1328885514",
+    "alternativeGettyIds": [
+      "2281505477",
+      "2240766118",
+      "2210228571",
+      "1317552840"
+    ],
+    "requestedSize": {
+      "width": 1200,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot",
+    "moods": "bold,vivid",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "group",
+    "minimumSize": "large"
+  },
+  "pages/wavtpas/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1455925032",
+    "searchQuery": "audio technology network data connections digital infrastructure dark cinematic",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1456147420",
+      "https://img1.wsimg.com/isteam/getty/1408909590",
+      "https://img1.wsimg.com/isteam/getty/1328237010",
+      "https://img1.wsimg.com/isteam/getty/1746262903"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-25T02:37:41.184Z",
+    "lastUpdated": "2026-07-25T02:37:41.184Z",
+    "gettyId": "1455925032",
+    "alternativeGettyIds": [
+      "1456147420",
+      "1408909590",
+      "1328237010",
+      "1746262903"
+    ],
+    "requestedSize": {
+      "width": 1920,
+      "height": 900,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot",
+    "moods": "dramatic,bold",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "minimumSize": "x_large"
+  },
+  "pages/wavtpas/integration-diagram": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2267044205",
+    "searchQuery": "digital integration platform API connections technology abstract dark",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2211294680",
+      "https://img1.wsimg.com/isteam/getty/2153080547",
+      "https://img1.wsimg.com/isteam/getty/2249200488",
+      "https://img1.wsimg.com/isteam/getty/2255043691"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-25T02:37:41.849Z",
+    "lastUpdated": "2026-07-25T02:37:41.849Z",
+    "gettyId": "2267044205",
+    "alternativeGettyIds": [
+      "2211294680",
+      "2153080547",
+      "2249200488",
+      "2255043691"
+    ],
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot,abstract",
+    "moods": "dramatic,cool",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "minimumSize": "large"
+  },
+  "pages/our-story/audio-waveform-the-technology-behind-wav": {
+    "mediaType": "image",
+    "currentUrl": "https://media.gettyimages.com/id/2245529990/photo/happy-asian-businesswoman-working-on-a-laptop-outdoors-smiling-and-enjoying-remote-work.jpg?b=1&s=2048x2048&w=0&k=20&c=YXT6hIZ4UixYSh8nt5N4RGUs2lIXxMVxJzHTftKMWT8=",
+    "searchQuery": "",
+    "alternatives": [
+      "https://media.gettyimages.com/id/2245529990/photo/happy-asian-businesswoman-working-on-a-laptop-outdoors-smiling-and-enjoying-remote-work.jpg?b=1&s=2048x2048&w=0&k=20&c=YXT6hIZ4UixYSh8nt5N4RGUs2lIXxMVxJzHTftKMWT8="
+    ],
+    "userModified": false,
+    "sourceRef": "src/pages/our-story.tsx:226",
+    "createdAt": "2026-07-27T07:31:03.269Z",
+    "lastUpdated": "2026-07-27T07:31:03.269Z"
+  },
+  "uploads/hero-u85e50lwik-1785146988495-file-3nmzjybl7m": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-u85e50lwik-1785146988495-file-3nmzjybl7m-6fb54002.jpg",
+    "searchQuery": "hand selecting product pharmacy shelf",
+    "alternatives": [
+      "/airo-assets/uploads/uploads-hero-u85e50lwik-1785146988495-file-3nmzjybl7m-ec347718.png"
+    ],
+    "userModified": true,
+    "createdAt": "2026-07-27T10:10:42.984Z",
+    "lastUpdated": "2026-10-16T06:49:54.559Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-u85e50lwik-1785146988495-file-3nmzjybl7m-ec347718.png": "u85e50lwik_1785146988495_file_3nMZjyBL7M.png",
+      "/airo-assets/uploads/uploads-hero-u85e50lwik-1785146988495-file-3nmzjybl7m-6fb54002.jpg": "u85e50lwik_1792133389267_file_kI3uSLbe4a.jpeg"
+    },
+    "uploadContentHash": "c9d573a12022cb24a865a780c547fb56be615a2047028d83dd82a358b90a6a86",
+    "caption": "hand selecting product pharmacy shelf"
+  },
+  "logo/favicon": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/logo-favicon-8f915b50.png",
+    "searchQuery": "colorful letter w gradient design",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-07-30T06:02:40.762Z",
+    "lastUpdated": "2026-07-30T06:02:40.762Z",
+    "uploadSources": {
+      "/airo-assets/uploads/logo-favicon-8f915b50.png": "u85e50lwik_1785391287292_file_FrzN4UrOSW.png"
+    },
+    "uploadContentHash": "b131558ddec9a21e9ae5d5ac071f6e5fdc54e34c78004fc9ab8e0b50b68777a7",
+    "naturalOrientation": "square",
+    "caption": "colorful letter w gradient design"
+  },
+  "logo/primary": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-favicon-8f915b50.png",
+    "searchQuery": "",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-07-30T06:02:40.762Z",
+    "lastUpdated": "2026-07-30T06:02:40.762Z",
+    "naturalOrientation": "square",
+    "uploadSources": {
+      "/airo-assets/uploads/logo-favicon-8f915b50.png": "u85e50lwik_1785391287292_file_FrzN4UrOSW.png"
+    }
+  },
+  "layouts/header/wavhub": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/layouts-header-wavhub-b131558d.png",
+    "searchQuery": "",
+    "alternatives": [
+      "/airo-assets/uploads/layouts-header-wavhub-b131558d.png"
+    ],
+    "userModified": false,
+    "sourceRef": "src/layouts/parts/Header.tsx:50",
+    "createdAt": "2026-08-06T15:53:32.197Z",
+    "lastUpdated": "2026-08-06T15:53:32.197Z"
+  },
+  "pages/wavmerlaud/logo": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-wavmerlaud-logo-e4913b21.png",
+    "searchQuery": "colorful w letter merlaude logo design",
+    "alternatives": [
+      "/airo-assets/uploads/pages-wavmerlaud-logo-80c3540c.png"
+    ],
+    "userModified": true,
+    "createdAt": "2026-08-06T16:57:12.277Z",
+    "lastUpdated": "2026-10-20T23:51:53.523Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-wavmerlaud-logo-80c3540c.png": "u85e50lwik_1786035414817_file_g2nV0l7plB.png",
+      "/airo-assets/uploads/pages-wavmerlaud-logo-e4913b21.png": "u85e50lwik_1792540302121_file_4WUsSg3roT.png"
+    },
+    "uploadContentHash": "e4913b2194aeb30965373e8e70f6aa46b52c345aa38e217ab29581259c36cfdf",
+    "caption": "colorful w letter merlaude logo design"
+  },
+  "imported/image-1791563498022": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1925707303",
+    "searchQuery": "crowded convention center with bright lights",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1925707303"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/our-story/founder-portrait",
+    "createdAt": "2026-10-09T16:31:38.023Z",
+    "lastUpdated": "2026-10-09T16:31:38.023Z",
+    "caption": "crowded convention center with bright lights"
+  },
+  "pages/advertisers/wavdesk-logo": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-advertisers-wavdesk-logo-5791f41a.png",
+    "searchQuery": "colorful desk logo design wordmark",
+    "alternatives": [
+      "/airo-assets/uploads/pages-advertisers-wavdesk-logo-8f17dba5.png"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-15T09:42:48.900Z",
+    "lastUpdated": "2026-10-15T09:48:55.373Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-advertisers-wavdesk-logo-8f17dba5.png": "u85e50lwik_1792057301414_file_g-lNVeTX1y.png",
+      "/airo-assets/uploads/pages-advertisers-wavdesk-logo-5791f41a.png": "u85e50lwik_1792057706100_file_abiGM8YGsQ.png"
+    },
+    "uploadContentHash": "34b3eb5369d709772e82f2ac32f707c261ac21b676fa310afa0ba0347935b6c5",
+    "caption": "colorful desk logo design wordmark"
+  },
+  "blog/wavdesk-three-layers": {
+    "requestedSize": {
+      "width": 1200,
+      "height": 630,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2168769189",
+    "searchQuery": "Filipino commuter transit station digital advertising screen",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2244752056",
+      "https://img1.wsimg.com/isteam/getty/2278545660",
+      "https://img1.wsimg.com/isteam/getty/2205824129",
+      "https://img1.wsimg.com/isteam/getty/1863742050"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-15T10:10:37.439Z",
+    "lastUpdated": "2026-10-15T10:10:50.078Z",
+    "gettyId": "2168769189",
+    "alternativeGettyIds": [
+      "2244752056",
+      "2278545660",
+      "2205824129",
+      "1863742050"
+    ]
+  },
+  "imported/image-1792079274758": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1287065554",
+    "searchQuery": "glowing neon lines abstract digital background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1287065554"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/our-story/audio-wave",
+    "createdAt": "2026-10-15T15:47:54.758Z",
+    "lastUpdated": "2026-10-15T15:47:54.758Z",
+    "caption": "glowing neon lines abstract digital background"
+  },
+  "imported/image-1792079646675": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2217323330",
+    "searchQuery": "man checking phone in modern airport terminal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2217323330"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/our-story/audio-wave",
+    "createdAt": "2026-10-15T15:54:06.675Z",
+    "lastUpdated": "2026-10-15T15:54:06.675Z",
+    "caption": "man checking phone in modern airport terminal"
+  },
+  "imported/image-1792079772246": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2258882873",
+    "searchQuery": "woman on escalator holding smartphone",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2258882873"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/our-story/audio-wave",
+    "createdAt": "2026-10-15T15:56:12.247Z",
+    "lastUpdated": "2026-10-15T15:56:12.247Z",
+    "caption": "woman on escalator holding smartphone"
+  },
+  "pages/advertisers/targeting-specs": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-advertisers-targeting-specs-bd28115c.jpg",
+    "searchQuery": "audio advertising campaign specifications guide",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-10-16T04:54:27.003Z",
+    "lastUpdated": "2026-10-16T04:54:27.003Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-advertisers-targeting-specs-bd28115c.jpg": "u85e50lwik_1792126356172_file_chuNv9tooV.jpg"
+    },
+    "uploadContentHash": "8db878c54c277ecef6f60d0755bcd3649d73d41090a05418b16b14ceaba4fafa",
+    "caption": "audio advertising campaign specifications guide"
+  },
+  "imported/image-1792133395289": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-u85e50lwik-1785146988495-file-3nmzjybl7m-ec347718.png",
+    "searchQuery": "crowded shopping mall with motion blur",
+    "alternatives": [
+      "/airo-assets/uploads/uploads-hero-u85e50lwik-1785146988495-file-3nmzjybl7m-ec347718.png"
+    ],
+    "userModified": false,
+    "displacedFrom": "uploads/hero-u85e50lwik-1785146988495-file-3nmzjybl7m",
+    "createdAt": "2026-10-16T06:49:55.289Z",
+    "lastUpdated": "2026-10-16T06:49:55.289Z",
+    "caption": "crowded shopping mall with motion blur"
+  },
+  "imported/image-1792134104830": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-advertisers-hero-bg-b1bc8d95.png",
+    "searchQuery": "crowded pharmacy aisle shoppers browsing products",
+    "alternatives": [
+      "/airo-assets/uploads/pages-advertisers-hero-bg-b1bc8d95.png"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/advertisers/hero-bg",
+    "createdAt": "2026-10-16T07:01:44.830Z",
+    "lastUpdated": "2026-10-16T07:01:44.830Z",
+    "caption": "crowded pharmacy aisle shoppers browsing products"
+  },
+  "pages/nav/wavflow6-nxt-logo": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-nav-wavflow6-nxt-logo-f580fae5.png",
+    "searchQuery": "wflow6 nxt gaming logo colorful",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-10-20T16:03:21.127Z",
+    "lastUpdated": "2026-10-20T16:03:21.127Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-nav-wavflow6-nxt-logo-f580fae5.png": "u85e50lwik_1792512183762_file_yUh8ZGNu4G.png"
+    },
+    "uploadContentHash": "7757488e404d3e05878995c01bbbd4e7eca8034d13e8021cbbb201af4584aa71",
+    "caption": "wflow6 nxt gaming logo colorful"
+  },
+  "pages/nav/wavdesk-logo": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-nav-wavdesk-logo-5791f41a.png",
+    "searchQuery": "colorful desk logo design letters",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-10-20T16:08:01.602Z",
+    "lastUpdated": "2026-10-20T16:08:01.602Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-nav-wavdesk-logo-5791f41a.png": "u85e50lwik_1792512472449_file_BB_Wt3VBId.png"
+    },
+    "uploadContentHash": "34b3eb5369d709772e82f2ac32f707c261ac21b676fa310afa0ba0347935b6c5",
+    "caption": "colorful desk logo design letters"
+  },
+  "pages/partners/hero-bg": {
+    "orientations": "horizontal",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-partners-hero-bg-39a91fd4.jpg",
+    "searchQuery": "smiling businesswoman working laptop",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2215065669",
+      "https://img1.wsimg.com/isteam/getty/2246482233",
+      "https://img1.wsimg.com/isteam/getty/2278792699"
+    ],
+    "userModified": true,
+    "createdAt": "2026-11-15T10:40:18.431Z",
+    "lastUpdated": "2026-11-15T11:00:14.781Z",
+    "alternativeGettyIds": [
+      "2215065669",
+      "2246482233",
+      "2278792699"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-partners-hero-bg-39a91fd4.jpg": "u85e50lwik_1794740122033_file_fxpVlLsfKr.jpeg"
+    },
+    "uploadContentHash": "d6769235de50e74c987420d53f8498c6062404cb6ef5dafe3aa6b79c451e8242",
+    "caption": "smiling businesswoman working laptop"
+  }
+}

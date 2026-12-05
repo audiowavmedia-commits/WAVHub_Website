@@ -1,0 +1,85 @@
+{
+  "hero": {
+    "eyebrow": "Get in touch",
+    "headline": "Let's talk about your audio strategy",
+    "subheadline": "Whether you're an advertiser, a new agency, or network partner, — we'd love to hear from you."
+  },
+  "form": {
+    "heading": "Send us a message",
+    "subheading": "Fill in the form and a member of our team will get back to you within one business day.",
+    "namePlaceholder": "Your full name",
+    "emailPlaceholder": "Your email address",
+    "designationPlaceholder": "e.g. Media Planner, Brand Manager",
+    "companyPlaceholder": "Company, agency, or brand name",
+    "campaignPlaceholder": "e.g. Q4 pharmacy audio push, FMCG brand awareness",
+    "subjectOptions": [
+      "Advertising inquiry",
+      "Network partnership",
+      "WAVHub™ Records",
+      "General inquiry"
+    ],
+    "messagePlaceholder": "Tell us about your project or question…",
+    "submitLabel": "Send message"
+  },
+  "brief": {
+    "eyebrow": "Submit a brief",
+    "heading": "Send a brief. Get a plan in 48 hours.",
+    "body": "Tell us what you're launching and who you need to reach. We'll reply with locations, dayparts, formats and projected plays, plus the media kit.",
+    "workEmailPlaceholder": "Work email",
+    "agencyPlaceholder": "Agency or company",
+    "brandPlaceholder": "Brand or product",
+    "budgetOptions": [
+      "Under ₱100,000",
+      "₱100,000 – ₱500,000",
+      "₱500,000 – ₱1,000,000",
+      "₱1,000,000 – ₱5,000,000",
+      "₱5,000,000+"
+    ],
+    "flightDatesPlaceholder": "e.g. Dec 1 to Dec 31",
+    "environments": [
+      {
+        "id": "env-mercury",
+        "label": "Retail Drug Store"
+      },
+      {
+        "id": "env-mrt3",
+        "label": "Train"
+      },
+      {
+        "id": "env-pitx",
+        "label": "Landport Terminal"
+      },
+      {
+        "id": "env-web",
+        "label": "Open web and social"
+      },
+      {
+        "id": "env-funnel",
+        "label": "Full funnel"
+      }
+    ],
+    "objectivePlaceholder": "What are you launching, and who do you need to reach?",
+    "submitLabel": "Send brief"
+  },
+  "contact_details": {
+    "heading": "Other ways to reach us",
+    "email_label": "Email us",
+    "email": "inquire@wav.global",
+    "social_heading": "Follow us"
+  },
+  "offices": {
+    "heading": "Where we operate",
+    "locations": [
+      {
+        "id": "1",
+        "city": "",
+        "description": ""
+      },
+      {
+        "id": "2",
+        "city": "Manila",
+        "description": "Asia-Pacific hub — pharmacy and retail network expansion across Southeast Asia."
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "overrides": {
+    "90b1f6": {
+      "marks": {
+        "bold": false,
+        "color": "#ced7cf",
+        "italic": false
+      },
+      "target": {
+        "contentKey": "wavnetwork.hero.subhead",
+        "contentKeyTemplate": null,
+        "expressionHash": null,
+        "file": "src/pages/wavnetwork-aos.tsx",
+        "sourceKind": "content-key",
+        "tagName": "p"
+      },
+      "updatedAt": "2026-07-27T18:27:04.611Z"
+    }
+  },
+  "version": 1
+}

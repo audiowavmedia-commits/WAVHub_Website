@@ -1,0 +1,119 @@
+{
+  "hero": {
+    "eyebrow": "WAVNetwork AOS™",
+    "headline": "The operating system for in-location audio advertising.",
+    "subhead": "WAVNetwork Ad Operations System™ is the programmatic infrastructure that connects brands to physical environments — pharmacies, transit hubs, and retail floors — with precision, compliance, and scale.",
+    "cta_primary": "Request a demo",
+    "cta_secondary": "Contact our team"
+  },
+  "intro": {
+    "eyebrow": "What is WAVNetwork AOS™?",
+    "heading": "Not a playlist. Not background music. A Programmatic Audio Network.",
+    "body1": "WAVNetwork AOS™ is WAVHub's proprietary Ad Operations System — the full-stack infrastructure that powers how audio advertising is planned, scheduled, delivered, and reported across our physical location network.",
+    "body2": "Every campaign that runs on WAVHub flows through AOS™. It handles creative ingestion, compliance review, scheduling logic, playback verification, and post-campaign reporting — all in one managed system."
+  },
+  "capabilities": {
+    "eyebrow": "Core Capabilities",
+    "heading": "The complete platform for modern audio networks",
+    "items": [
+      {
+        "id": "cap-1",
+        "number": "01",
+        "heading": "Campaign Ingestion & Creative Management",
+        "body": "Structured intake for audio creatives with format validation, metadata tagging, and version control. Supports MP3, WAV, and broadcast-ready formats."
+      },
+      {
+        "id": "cap-2",
+        "number": "02",
+        "heading": "Compliance & Regulatory Review",
+        "body": "Automated and human-reviewed compliance checks for pharmaceutical, FMCG, and retail categories. Meets TGA, FDA, and local regulatory standards."
+      },
+      {
+        "id": "cap-3",
+        "number": "03",
+        "heading": "Precision Scheduling Engine",
+        "body": "Time-of-day, day-of-week, and location-specific scheduling. Campaigns play at the right moment — not just the next available slot."
+      },
+      {
+        "id": "cap-4",
+        "number": "04",
+        "heading": "Playback Verification & QA",
+        "body": "Real-time monitoring confirms correct playback across all active locations. Anomalies are flagged and resolved before they affect campaign delivery."
+      },
+      {
+        "id": "cap-5",
+        "number": "05",
+        "heading": "Impression Reporting & Analytics",
+        "body": "Post-campaign reports with exposure counts, location breakdowns, scheduling accuracy, and audience context — structured for brand and agency review."
+      },
+      {
+        "id": "cap-6",
+        "number": "06",
+        "heading": "Network Operations & Support",
+        "body": "Dedicated ops team managing day-to-day network health, location onboarding, hardware coordination, and escalation handling."
+      }
+    ]
+  },
+  "environments": {
+    "eyebrow": "Where AOS™ Runs",
+    "heading": "Physical environments, programmatic precision.",
+    "items": [
+      {
+        "id": "env-1",
+        "heading": "Pharmacy Networks",
+        "body": "OTC aisles, dispensary waiting areas, and front-of-store — high-dwell, high-intent environments where health and wellness brands perform best.",
+        "stat": "High-intent",
+        "stat_label": "purchase environment"
+      },
+      {
+        "id": "env-2",
+        "heading": "Transit Hubs",
+        "body": "Train stations, bus terminals, and commuter corridors — captive audiences with consistent daily exposure patterns and measurable dwell time.",
+        "stat": "Daily",
+        "stat_label": "repeat exposure"
+      },
+      {
+        "id": "env-3",
+        "heading": "Retail & FMCG Floors",
+        "body": "Supermarkets, convenience stores, and specialty retail — audio at the shelf level, where 70% of purchase decisions are made.",
+        "stat": "Point-of-decision",
+        "stat_label": "media placement"
+      }
+    ]
+  },
+  "how_it_works": {
+    "eyebrow": "How It Works",
+    "heading": "From brief to broadcast in four steps.",
+    "steps": [
+      {
+        "id": "step-1",
+        "number": "1",
+        "heading": "Brief & Planning",
+        "body": "You share your campaign objectives, target environments, and creative assets. Our team builds a delivery plan aligned to your goals."
+      },
+      {
+        "id": "step-2",
+        "number": "2",
+        "heading": "Creative Review & Compliance",
+        "body": "AOS™ runs your audio through format validation and regulatory compliance checks. Approved creatives are staged for scheduling."
+      },
+      {
+        "id": "step-3",
+        "number": "3",
+        "heading": "Scheduling & Deployment",
+        "body": "Campaigns are scheduled across selected locations with time-of-day and contextual logic applied. Deployment is confirmed before go-live."
+      },
+      {
+        "id": "step-4",
+        "number": "4",
+        "heading": "Reporting & Insights",
+        "body": "Post-campaign, you receive a structured report with impression data, location performance, and recommendations for future campaigns."
+      }
+    ]
+  },
+  "cta_band": {
+    "heading": "Ready to put your brand inside the environments where decisions are made?",
+    "body": "Talk to our team about running your first WAVNetwork AOS™ campaign.",
+    "cta": "Request a demo"
+  }
+}

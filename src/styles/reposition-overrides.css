@@ -1,0 +1,38 @@
+/* Auto-generated reposition overrides — do not edit manually */
+
+img[src$="/airo-assets/images/pages/our-story/founder-portrait?_v=1791563497163&_t=1791563498811"] {
+  object-fit: cover !important;
+  object-position: 50% 90% !important;
+  transform: scale(1.2000000000000002) !important;
+  transform-origin: 50% 90% !important;
+}
+
+:has(> img[src$="/airo-assets/images/pages/our-story/founder-portrait?_v=1791563497163&_t=1791563498811"]) {
+  overflow: hidden;
+}
+
+img[src$="/id/2217323330/photo/excited-asian-male-traveler-with-backpack-using-smartphone-in-airport-walkway-after-booking.jpg?b=1&s=2048x2048&w=0&k=20&c=ueMffcSTzp2mBAXYflmA7z76DdeQjbf_r7ZJZMtx80s="] {
+  object-fit: cover !important;
+  object-position: 50% 40% !important;
+}
+
+img[src$="/airo-assets/images/pages/our-story/audio-wave?_v=1792079274145&_t=1792079647557"] {
+  object-fit: cover !important;
+  object-position: 50% 90% !important;
+}
+
+img[src$="/airo-assets/images/pages/our-story/audio-wave?_v=1792079274145&_t=1792079772778"] {
+  object-fit: cover !important;
+  object-position: 50% 60% !important;
+}
+
+img[src$="/airo-assets/images/uploads/hero-u85e50lwik-1785146988495-file-3nmzjybl7m?_v=1792133394559&_t=1792133395839"] {
+  object-fit: cover !important;
+  object-position: 30% 90% !important;
+  transform: scale(1.10461) !important;
+  transform-origin: 30% 90% !important;
+}
+
+:has(> img[src$="/airo-assets/images/uploads/hero-u85e50lwik-1785146988495-file-3nmzjybl7m?_v=1792133394559&_t=1792133395839"]) {
+  overflow: hidden;
+}

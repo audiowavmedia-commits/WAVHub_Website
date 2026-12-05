@@ -1,0 +1,91 @@
+{
+  "hero": {
+    "eyebrow": "Our Story",
+    "headline": "We Built the Network Before We Built the Platform.",
+    "subhead": "WAVDesk is our programmatic platform. It links our exclusive transit and in-store audio with open web mobile, so one plan follows the shopper through the whole day. They hear you on the commute, see you on their phone, and buy you at the counter."
+  },
+  "origin": {
+    "eyebrow": "Where it started",
+    "heading": "Then we saw the gap.",
+    "body1": "Global DSPs reach phones, but they can’t reach the train ride or the store shelf. Physical media reaches people, but it can’t follow them afterward. Nobody connected the two.",
+    "body2": "So we built WAVDesk.\nWAVDesk is our programmatic platform. It links our exclusive transit and in-store audio with open web mobile, so one plan follows the shopper through the whole day. They hear you on the commute, see you on their phone, and buy you at the counter. Commute. Scroll. Buy.",
+    "body3": "We didn’t start as a tech company that went looking for inventory. We started with the network and built the technology to make it buyable. That is why WAVDesk can offer what other platforms can’t."
+  },
+  "mission": {
+    "eyebrow": "Our Mission",
+    "heading": "To make physical environments a first-class programmatic audio channel for top agencies and advertisers.",
+    "body": "WAVDesk exists to give advertisers access to the Philippines’ most valuable local media moments, in transit, on mobile, and at retail, with the planning, measurement, and reporting of a single campaign."
+  },
+  "values": {
+    "eyebrow": "What we stand for",
+    "heading": "The principles behind the platform.",
+    "items": [
+      {
+        "id": "val-1",
+        "number": "01",
+        "heading": "Precision over volume",
+        "body": "We'd rather deliver 1 million well-placed impressions than 10 million wasted ones. Every scheduling decision in WAVDesk is made with intent — and every impression we report is one that actually ran."
+      },
+      {
+        "id": "val-2",
+        "number": "02",
+        "heading": "Transparency as standard",
+        "body": "No black-box metrics. No inflated numbers. Every campaign report shows exactly what ran, where it ran, and when — structured for agency reporting and client accountability."
+      },
+      {
+        "id": "val-3",
+        "number": "03",
+        "heading": "Infrastructure before sales",
+        "body": "We built WAVDesk™ before we sold a single campaign. The technology had to be right before the business could scale. That order of operations still defines how we work — and why agencies trust our delivery."
+      },
+      {
+        "id": "val-4",
+        "number": "04",
+        "heading": "Compliance without compromise",
+        "body": "Regulated categories — pharmaceuticals, health, FMCG — deserve a media partner who understands the rules. We built compliance into the platform so your creative clears fast and your client never gets a call they didn't expect."
+      }
+    ]
+  },
+  "timeline": {
+    "eyebrow": "The journey",
+    "heading": "From idea to infrastructure.",
+    "items": [
+      {
+        "id": "tl-1",
+        "year": "2018",
+        "heading": "The insight",
+        "body": "Founders identify the gap in programmatic audio for physical retail and transit environments. Early research and network mapping begins."
+      },
+      {
+        "id": "tl-2",
+        "year": "2019",
+        "heading": "First network",
+        "body": "WAVHub signs its first pharmacy network partner. The earliest version of the scheduling and playback system is deployed across 12 locations in Metro Manila."
+      },
+      {
+        "id": "tl-3",
+        "year": "2021",
+        "heading": "WAVNetwork AOS™",
+        "body": "The Ad Operations System is formalised as a proprietary platform — handling ingestion, compliance, scheduling, verification, and reporting in one managed system built for agency workflows."
+      },
+      {
+        "id": "tl-4",
+        "year": "2023",
+        "heading": "Transit expansion",
+        "body": "WAVHub expands into transit hub environments, adding commuter corridors and station concourses to the network. Monthly impression volumes cross 1 million. First agency holding group partnerships established."
+      },
+      {
+        "id": "tl-5",
+        "year": "2025",
+        "heading": "The network at scale",
+        "body": "WAVHub operates 500+ active locations, serving top media agencies and brand advertisers across pharmaceutical, FMCG, finance, and retail categories."
+      }
+    ]
+  },
+  "cta_band": {
+    "heading": "The infrastructure is built. The inventory is live. Your next buy starts here.",
+    "body": "Whether you're a media agency, a trading desk, or a brand advertiser — talk to our team about what a WAVHub buy looks like for your next campaign.",
+    "cta_primary": "Talk to our trading desk",
+    "cta_secondary": "Explore the platform"
+  }
+}

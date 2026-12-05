@@ -1,0 +1,97 @@
+{
+  "partnerTypes": [
+    {
+      "title": "Media Agencies",
+      "description": "Full-service and specialist media agencies that plan and buy audio inventory on behalf of brand clients. WAVHub provides agency-ready rate cards, media kits, and a 48-hour brief response SLA.",
+      "benefits": [
+        "Agency-structured rate cards and media kits",
+        "48-hour brief response commitment",
+        "Verified delivery reporting for client billing",
+        "Compliance-cleared inventory — no brand safety risk"
+      ],
+      "id": "C0YpSSSWuO7xut3Crp10f"
+    },
+    {
+      "title": "Trading Desks",
+      "description": "Programmatic trading desks and agency trading units (ATUs) seeking structured access to in-location audio inventory in the Philippines. WAVHub is built for plan-level buying.",
+      "benefits": [
+        "Structured inventory access for plan-level buys",
+        "WAVNetwork AOS™ integration capability",
+        "WAVTPAS third-party gateway for DSP connectivity",
+        "Audience-verified location data"
+      ],
+      "id": "he_EFJn0Mbpgck5FFIoWB"
+    },
+    {
+      "title": "Retail & Pharmacy Networks",
+      "description": "Retail chains, pharmacy groups, and in-store network operators looking to monetise their audio environment through programmatic advertising. WAVHub handles ad operations end-to-end.",
+      "benefits": [
+        "Full ad operations management via WAVNetwork AOS™",
+        "WAVCom compliance screening on all ads",
+        "Revenue share model for network operators",
+        "WAVFlow6 NXT for in-store scheduling and zoning"
+      ],
+      "id": "XMzmOPBGpb8OSF1d02dPJ"
+    },
+    {
+      "title": "OOH & Transit Networks",
+      "description": "Out-of-home media owners and transit network operators seeking to add audio advertising to their existing inventory stack. WAVHub integrates with existing OOH infrastructure.",
+      "benefits": [
+        "Audio layer on top of existing OOH inventory",
+        "Transit hub and terminal audio ad operations",
+        "Compliance-cleared broadcast management",
+        "Audience measurement and verified delivery"
+      ],
+      "id": "4q5JBskA_2YBEAySMZSKi"
+    },
+    {
+      "title": "AdTech & DSP Platforms",
+      "description": "Demand-side platforms, ad servers, and AdTech vendors seeking to extend reach into Philippines in-location audio. WAVTPAS provides the integration gateway.",
+      "benefits": [
+        "WAVTPAS integration gateway for DSP connectivity",
+        "API-level access to WAVHub inventory",
+        "Philippines and Southeast Asia market access",
+        "Co-marketing and directory listing opportunities"
+      ],
+      "id": "MGpsgFxkSE2jo4SSKP3Jg"
+    },
+    {
+      "title": "Creative & Production Studios",
+      "description": "Audio production houses, creative agencies, and content studios that produce audio ad creative for brands running campaigns on the WAVHub network.",
+      "benefits": [
+        "WAVCom compliance specs and creative guidelines",
+        "Direct submission pathway for approved studios",
+        "Co-referral arrangement for new brand clients",
+        "Listed as approved creative partner"
+      ],
+      "id": "Eprnl0ReuwFFR6VUwGAPQ"
+    }
+  ],
+  "whyPartner": [
+    {
+      "stat": "48h",
+      "label": "Brief response SLA",
+      "detail": "Agency-ready turnaround on all media briefs and RFPs",
+      "id": "pirGYB2c6VHlNtdbPLJYk"
+    },
+    {
+      "stat": "#1",
+      "label": "In the Philippines",
+      "detail": "The only programmatic audio network built for agency buying in the Philippines",
+      "id": "3MLkwEpnAaTM4sGt95MXd"
+    },
+    {
+      "stat": "100%",
+      "label": "Ready & Scalable",
+      "detail": "Platform infrastructure fully operational and built to scale with your campaigns from day one",
+      "id": "Y5d0tkY6sASUADLPcJSKA"
+    }
+  ],
+  "integrationCapabilities": [
+    "WAVFlow6 NXT — in-store scheduling and zoning (wavflow.co)",
+    "API-level inventory access for DSP and AdTech partners",
+    "Verified delivery reporting for agency and client billing",
+    "Audience-verified location data across all network sites",
+    "Co-marketing and directory listing for approved partners"
+  ]
+}

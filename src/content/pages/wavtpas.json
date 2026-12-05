@@ -1,0 +1,129 @@
+{
+  "hero": {
+    "eyebrow": "WAVTPAS",
+    "headline": "The Integration Gateway for Third-Party Audio Services.",
+    "subhead": "WAVTPAS is WAVHub's Third-Party Audio Services layer — the upstream integration gateway that connects external DSPs, creative studios, content libraries, and network operators into the WAVHub ecosystem.",
+    "cta_primary": "Request Access",
+    "cta_secondary": "Talk to Our Team"
+  },
+  "intro": {
+    "eyebrow": "What is WAVTPAS?",
+    "heading": "Where external audio meets WAVHub infrastructure.",
+    "body1": "WAVTPAS sits upstream of WAVCom and WAVNetwork AOS™ — acting as the structured entry point for all third-party audio content and services. It normalises, validates, and routes external assets before they enter the compliance and broadcast pipeline.",
+    "body2": "Whether you're a DSP pushing programmatic buys, a creative studio delivering finished audio, or a content library supplying ambient programming, WAVTPAS is how you connect to WAVHub at scale."
+  },
+  "capabilities": {
+    "eyebrow": "Core Capabilities",
+    "heading": "Built for every integration scenario.",
+    "items": [
+      {
+        "id": "cap-1",
+        "number": "01",
+        "heading": "DSP Integration",
+        "body": "Structured API connections for demand-side platforms to push programmatic audio buys directly into the WAVHub network — with real-time bid response, creative delivery, and impression confirmation."
+      },
+      {
+        "id": "cap-2",
+        "number": "02",
+        "heading": "Content Ingestion",
+        "body": "Standardised intake pipelines for audio creatives from external studios and agencies. Supports MP3, WAV, and broadcast-ready formats with automated metadata tagging and version control."
+      },
+      {
+        "id": "cap-3",
+        "number": "03",
+        "heading": "Compliance Handoff",
+        "body": "Every asset ingested through WAVTPAS is automatically routed to WAVCom for pre-broadcast compliance screening — no manual handoff, no gaps in governance."
+      },
+      {
+        "id": "cap-4",
+        "number": "04",
+        "heading": "Unified Reporting",
+        "body": "Third-party partners receive consolidated delivery reports — impression counts, location breakdowns, scheduling accuracy, and compliance outcomes — through a single reporting interface."
+      },
+      {
+        "id": "cap-5",
+        "number": "05",
+        "heading": "Partner Credentialing",
+        "body": "Secure onboarding and credentialing for all third-party integrations. API keys, access scopes, and rate limits are managed centrally with full audit visibility."
+      },
+      {
+        "id": "cap-6",
+        "number": "06",
+        "heading": "Format Normalisation",
+        "body": "Incoming audio assets are automatically normalised to WAVHub broadcast standards — sample rate, bitrate, loudness, and metadata — before entering the scheduling pipeline."
+      }
+    ]
+  },
+  "who_uses": {
+    "eyebrow": "Who Uses WAVTPAS",
+    "heading": "Built for every partner type.",
+    "items": [
+      {
+        "id": "who-1",
+        "heading": "DSPs & Trading Desks",
+        "body": "Programmatic buyers connecting demand to WAVHub's physical location inventory via structured API integrations and real-time bid pipelines.",
+        "icon": "layers"
+      },
+      {
+        "id": "who-2",
+        "heading": "Creative Studios",
+        "body": "Audio production houses and agencies delivering finished creatives directly into the WAVHub pipeline — with format validation and compliance routing built in.",
+        "icon": "mic"
+      },
+      {
+        "id": "who-3",
+        "heading": "Content Libraries",
+        "body": "Ambient music and background audio providers supplying programming content to WAVHub network locations — normalised and scheduled through AOS™.",
+        "icon": "library"
+      },
+      {
+        "id": "who-4",
+        "heading": "Network Operators",
+        "body": "Third-party location network operators integrating their physical environments into the WAVHub ecosystem for managed audio ad delivery.",
+        "icon": "network"
+      }
+    ]
+  },
+  "how_it_works": {
+    "eyebrow": "How It Works",
+    "heading": "From partner onboarding to broadcast in four steps.",
+    "steps": [
+      {
+        "id": "step-1",
+        "number": "01",
+        "heading": "Partner Onboarding",
+        "body": "Your organisation is credentialed and issued API access. Integration scope, rate limits, and reporting preferences are configured during onboarding."
+      },
+      {
+        "id": "step-2",
+        "number": "02",
+        "heading": "Asset Delivery",
+        "body": "Audio creatives or programmatic bids are delivered via the WAVTPAS API. Assets are validated, normalised, and staged for compliance review."
+      },
+      {
+        "id": "step-3",
+        "number": "03",
+        "heading": "Compliance Screening",
+        "body": "All assets are automatically routed through WAVCom for pre-broadcast compliance checks. Approved assets proceed; flagged assets are quarantined with reason codes."
+      },
+      {
+        "id": "step-4",
+        "number": "04",
+        "heading": "Broadcast via WAVNetwork AOS™",
+        "body": "Approved assets enter the WAVNetwork AOS™ scheduling engine — delivered to the right locations, at the right time, with full impression reporting returned to the partner."
+      }
+    ]
+  },
+  "platform_stack": {
+    "eyebrow": "Platform Stack",
+    "heading": "WAVTPAS sits at the top of the WAVHub stack.",
+    "body": "Every third-party asset enters through WAVTPAS, passes through WAVCom for compliance, and is broadcast via WAVNetwork AOS™. The three layers work together as a single governed pipeline — no gaps, no manual handoffs.",
+    "cta_merlaud": "Explore WAVCom",
+    "cta_aos": "Explore WAVNetwork AOS™"
+  },
+  "cta_band": {
+    "heading": "Ready to integrate your platform with WAVHub?",
+    "body": "Talk to our partnerships team about connecting your DSP, studio, or content library to the WAVHub ecosystem via WAVTPAS.",
+    "cta": "Request Access"
+  }
+}

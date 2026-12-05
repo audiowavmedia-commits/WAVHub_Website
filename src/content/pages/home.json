@@ -1,0 +1,146 @@
+{
+  "hero": {
+    "eyebrow": "WAVDesk Real-World Programmatic",
+    "headline": "WAVDesk - Commute. Scroll. Buy.",
+    "subhead": "WAVDesk links exclusive transit audio, open web mobile, and in-store retail audio into a single programmatic funnel, so your message builds through the day and lands where the buying decision happens.",
+    "cta_primary": "Get started",
+    "cta_secondary": "Learn more"
+  },
+  "dayparts": {
+    "eyebrow": "One audience. Three moments.",
+    "heading": "Your brand follows them through the day.",
+    "inventory_eyebrow": "Inventory",
+    "inventory_heading": "Buy one environment or the whole day.",
+    "inventory_body": "Every placement below can run alone or in a single WAVDesk plan with one brief, one report and one invoice.",
+    "items": [
+      {
+        "id": "dp-1",
+        "time": "06:45",
+        "label": "Commute",
+        "context": "On the way to work",
+        "body": "Your spot plays at the landport and inside every train, the same commuters, every weekday. Exclusive to WAVDesk."
+      },
+      {
+        "id": "dp-2",
+        "time": "12:30",
+        "label": "Scroll",
+        "context": "On their phone at lunch",
+        "body": "The same audience sees you again on Philippine news sites GMA7, Inquirer, apps, Meta, TikTok, YouTube, Viber, GCash bought through the WAVDesk"
+      },
+      {
+        "id": "dp-3",
+        "time": "18:20",
+        "label": "Buy",
+        "context": "At the counter on the way home",
+        "body": "Your ad plays inside your drug store while they pick up medicine and essentials. The last message before they choose a brand."
+      }
+    ]
+  },
+  "channels": {
+    "heading": "One buy. Reach across more",
+    "rotating_words": [
+      "environments",
+      "networks",
+      "locations",
+      "moments"
+    ],
+    "items": [
+      {
+        "id": "ch-1",
+        "label": "Landport Terminal Audio"
+      },
+      {
+        "id": "ch-2",
+        "label": "Train Audio"
+      },
+      {
+        "id": "ch-3",
+        "label": "LED Walls"
+      },
+      {
+        "id": "ch-4",
+        "label": "Sampling Booth"
+      },
+      {
+        "id": "ch-5",
+        "label": "OpenWeb Mobile Ads"
+      },
+      {
+        "id": "ch-6",
+        "label": "Retail Pharmacy Audio"
+      }
+    ]
+  },
+  "platform": {
+    "eyebrow": "Pharmacy. Terminal. Train. Mobile. One WAVDesk buy.",
+    "heading": "Your DSP stops at the screen. WAVDesk keeps going.",
+    "cta": "Explore the platform",
+    "tabs": [
+      {
+        "id": "pt-1",
+        "label": "Inventory you can't buy elsewhere",
+        "heading": "Inventory you can't buy elsewhere",
+        "body": "Mercury Drug, MRT-3 and PITX audio are exclusive to WAVDesk. No other DSP or network can put your spot there."
+      },
+      {
+        "id": "pt-2",
+        "label": "Planned like any digital buy",
+        "heading": "Planned like any digital buy",
+        "body": "Choose stores, trains, dayparts, days of the week and frequency. You approve the plan before anything airs."
+      },
+      {
+        "id": "pt-3",
+        "label": "Proof for every spot",
+        "heading": "Proof for every spot",
+        "body": "Each play is logged with the location, date and time. You get the log, not just a summary."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Agency Services",
+    "heading": "Full-service ad operations. Zero surprises.",
+    "items": [
+      {
+        "id": "cap-1",
+        "number": "01",
+        "heading": "Media Planning & Brief Response",
+        "body": "Submit your brief and receive a structured media plan — locations, formats, scheduling logic, and projected impressions — within 48 hours."
+      },
+      {
+        "id": "cap-2",
+        "number": "02",
+        "heading": "Managed Campaign Execution",
+        "body": "WAVHub handles end-to-end delivery across the network. Your team approves the plan; we own the execution from trafficking to go-live."
+      },
+      {
+        "id": "cap-3",
+        "number": "03",
+        "heading": "Creative Compliance & Clearance",
+        "body": "Built-in compliance review for pharmaceutical, FMCG, and regulated categories. Clears creative against local regulatory standards before a single impression runs."
+      },
+      {
+        "id": "cap-4",
+        "number": "04",
+        "heading": "Live Campaign Monitoring",
+        "body": "Real-time delivery verification across all active locations. Issues are flagged and resolved without waiting for your post-campaign report."
+      },
+      {
+        "id": "cap-5",
+        "number": "05",
+        "heading": "Post-Campaign Reporting",
+        "body": "Verified delivery reports with impression counts, location-level breakdowns, and compliance confirmation — formatted for agency billing and client reporting."
+      }
+    ]
+  },
+  "news": {
+    "eyebrow": "Insights",
+    "heading": "Latest from WAVHub.",
+    "body": "Industry perspectives, platform updates, and programmatic audio intelligence for media agencies and trading desks.",
+    "cta": "View all insights"
+  },
+  "cta_band": {
+    "heading": "Ready for a full funnel programmatic campaign?",
+    "body": "Submit a brief and receive a structured media proposal — locations, formats, and projected impressions — within 48 hours.",
+    "cta": "Submit a brief"
+  }
+}

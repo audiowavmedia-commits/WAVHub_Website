@@ -1,0 +1,323 @@
+{
+  "hero": {
+    "eyebrow": "The Philippines' Real-World Programmatic Platform",
+    "headline": "WAVDesk - Commute. Scroll. Buy.",
+    "subhead": "Reach Filipinos on the train, on their phones, and at the pharmacy counter. WAVDesk puts exclusive transit and in-store audio in the same programmatic plan as your mobile and social buy.",
+    "cta_primary": "Request a media kit",
+    "cta_secondary": "Talk to our trading desk"
+  },
+  "value_props": {
+    "eyebrow": "Why Digital Advertisers buy WAVDesk",
+    "heading": "WAVDesk reaches all Four in one plan: the Philippine layer your DSP can't reach.",
+    "body": "All Four are live today: the commute at the landport terminal and on the train, the scroll on 272 Philippine phone apps and sites, and the buy at your local Drug Store.",
+    "items": [
+      {
+        "id": "vp-1",
+        "heading": "The commute — Landport and Train",
+        "body": "WAVDesk reaches Filipino commuters at the one moment they’re guaranteed to listen. Long dwell time. Low distraction. Inventory your DSP can’t touch."
+      },
+      {
+        "id": "vp-2",
+        "heading": "The scroll — 272 Philippine apps and sites",
+        "body": "272 Philippine apps and sites. Local inventory your global DSP can’t see. Publishers who know Filipino audiences, not just their cookies."
+      },
+      {
+        "id": "vp-3",
+        "heading": "The buy — Your local Drug Store",
+        "body": "WAVDesk is live the Philippines’ largest pharmacy chain, so your brand message plays in-store as consumers make purchase decisions. It’s in-aisle reach no other programmatic platform offers."
+      },
+      {
+        "id": "vp-4",
+        "heading": "One plan. Zero duplication.",
+        "body": "A Filipino consumer moves through three key moments each day: the commute, the scroll, and the store. WAVDesk plans across all three as a single campaign, with sequencing, frequency capping, and unified reporting, so you don’t need three vendors to manage or three reports to reconcile."
+      }
+    ]
+  },
+  "formats": {
+    "eyebrow": "Ad Formats",
+    "heading": "Six formats. One brief.",
+    "items": [
+      {
+        "id": "fmt-1",
+        "heading": "Landport Terminal Audio",
+        "body": "Audio throughout the country's main landport, plus the terminal LED wall. Long dwell times while travelers wait for buses to Cavite, Batangas and the provinces."
+      },
+      {
+        "id": "fmt-2",
+        "heading": "LED Walls",
+        "body": "Video and display ads across four large LED screens at Entrance 2, between Gates 1 to 4, and at the LRT-1 link. Maximum visual presence at the Philippines' busiest terminal."
+      },
+      {
+        "id": "fmt-3",
+        "heading": "Sampling Booth at the Landport Terminal",
+        "body": "A branded booth on the Landport terminal floor where your brand puts its product directly into the hands of travellers. The only WAVDesk format that turns a media buy into a physical brand experience."
+      },
+      {
+        "id": "fmt-4",
+        "heading": "Train Audio",
+        "body": "Audio inside every train on Metro Manila's EDSA line. Daily, repeat exposure to office workers and students during the morning and evening rush."
+      },
+      {
+        "id": "fmt-5",
+        "heading": "Retail Pharmacy Audio",
+        "body": "Audio in the aisles and at the counter of the country's largest drugstore chain. Shoppers are already in a buying mood for health, wellness and personal care. Your brand plays at the exact moment the buying decision is made."
+      },
+      {
+        "id": "fmt-6",
+        "heading": "Transit Interstitial",
+        "body": "Mobile display, video and audio on the Philippine sites and apps your audience reads, plus social video. It extends the reach of your transit and in-store spots."
+      }
+    ]
+  },
+  "targeting": {
+    "eyebrow": "Targeting",
+    "headline_number": "762",
+    "headline_suffix": "targeting options.",
+    "subhead": "Six targeting dimensions. Every option available at the line-item level.",
+    "cta": "Request targeting sheet",
+    "groups": [
+      {
+        "id": "tg-1",
+        "label": "Location",
+        "count": "180+"
+      },
+      {
+        "id": "tg-2",
+        "label": "Daypart",
+        "count": "48"
+      },
+      {
+        "id": "tg-3",
+        "label": "Day of week",
+        "count": "7"
+      },
+      {
+        "id": "tg-4",
+        "label": "Audience segment",
+        "count": "320+"
+      },
+      {
+        "id": "tg-5",
+        "label": "Device & OS",
+        "count": "120+"
+      },
+      {
+        "id": "tg-6",
+        "label": "Content category",
+        "count": "87+"
+      }
+    ]
+  },
+  "agency": {
+    "eyebrow": "Agency services & workflow",
+    "heading": "From brief to flight. Full-service, zero surprises.",
+    "subhead": "WAVDesk handles every step — planning, compliance, execution, and reporting — so your team approves the plan and we own the delivery.",
+    "steps": [
+      {
+        "id": "ag-1",
+        "number": "01",
+        "heading": "Media Planning & Brief Response",
+        "body": "Submit your brief and receive a structured media plan — locations, formats, scheduling logic, and projected impressions — within 48 hours."
+      },
+      {
+        "id": "ag-2",
+        "number": "02",
+        "heading": "Review and Approve the Plan",
+        "body": "Your team reviews location selection, scheduling logic, format mix, and compliance pathway before anything moves. No surprises, no hidden line items."
+      },
+      {
+        "id": "ag-3",
+        "number": "03",
+        "heading": "Creative Clearance & Go-Live",
+        "body": "Audio creative goes through WAVDesk compliance review — pre-cleared for pharmaceutical, FMCG, and regulated categories. Once cleared, campaigns are trafficked, deployed, and confirmed live with delivery verification from day one."
+      },
+      {
+        "id": "ag-4",
+        "number": "04",
+        "heading": "Live Monitoring & Verified Reporting",
+        "body": "Real-time delivery verification across all active locations. Post-campaign reports include verified impression counts, location-level breakdowns, and compliance confirmation — formatted for agency billing, client decks, and media reviews."
+      }
+    ]
+  },
+  "how_to_buy": {
+    "eyebrow": "How to buy",
+    "heading": "Three ways in. Pick the one your team already uses.",
+    "options": [
+      {
+        "id": "htb-1",
+        "audience": "For trading desks",
+        "heading": "Programmatic deal",
+        "body": "Buy WAVDesk inventory through our DSP partner with a deal ID. Set your own bids, pacing and caps alongside your other programmatic lines."
+      },
+      {
+        "id": "htb-2",
+        "audience": "For agency planners",
+        "heading": "Direct insertion order",
+        "body": "Send a brief and get a fixed plan with locations, dayparts and projected plays. Sign one IO for every environment."
+      },
+      {
+        "id": "htb-3",
+        "audience": "For brands",
+        "heading": "Managed campaign",
+        "body": "Our team plans, checks creative, trafficks and reports for you. Good for a first test or a single-store-network buy."
+      }
+    ],
+    "steps": [
+      {
+        "id": "htb-s1",
+        "step": "Step 1",
+        "heading": "Brief",
+        "body": "Objectives, budget, flight dates and environments."
+      },
+      {
+        "id": "htb-s2",
+        "step": "Step 2",
+        "heading": "Plan in 48h",
+        "body": "Locations, dayparts, formats and projected plays."
+      },
+      {
+        "id": "htb-s3",
+        "step": "Step 3",
+        "heading": "Creative check",
+        "body": "We review audio against FDA and Ad Standards Council requirements."
+      },
+      {
+        "id": "htb-s4",
+        "step": "Step 4",
+        "heading": "Live",
+        "body": "You get confirmation the day your campaign starts."
+      },
+      {
+        "id": "htb-s5",
+        "step": "Step 5",
+        "heading": "Report",
+        "body": "Play logs and delivery against plan, ready for your client deck."
+      }
+    ]
+  },
+  "targeting_specs": {
+    "targeting_eyebrow": "Targeting",
+    "targeting_heading": "What you can control",
+    "targeting_chips": [
+      {
+        "id": "tc-1",
+        "label": "Environment"
+      },
+      {
+        "id": "tc-2",
+        "label": "Store or station cluster"
+      },
+      {
+        "id": "tc-3",
+        "label": "Region"
+      },
+      {
+        "id": "tc-4",
+        "label": "Daypart"
+      },
+      {
+        "id": "tc-5",
+        "label": "Day of week"
+      },
+      {
+        "id": "tc-6",
+        "label": "Payday weeks"
+      },
+      {
+        "id": "tc-7",
+        "label": "Frequency cap"
+      },
+      {
+        "id": "tc-8",
+        "label": "Share of voice"
+      },
+      {
+        "id": "tc-9",
+        "label": "Competitor separation"
+      },
+      {
+        "id": "tc-10",
+        "label": "Category exclusions"
+      },
+      {
+        "id": "tc-11",
+        "label": "Mobile audience segments"
+      },
+      {
+        "id": "tc-12",
+        "label": "Geo-radius (mobile)"
+      }
+    ],
+    "specs_eyebrow": "Specs",
+    "specs_heading": "Audio creative",
+    "specs_rows": [
+      {
+        "id": "sp-1",
+        "label": "Lengths",
+        "value": "15 or 30 seconds"
+      },
+      {
+        "id": "sp-2",
+        "label": "File",
+        "value": "WAV or high-bitrate MP3"
+      },
+      {
+        "id": "sp-3",
+        "label": "Language",
+        "value": "English, Filipino or Taglish"
+      },
+      {
+        "id": "sp-4",
+        "label": "Regulated categories",
+        "value": "Include your FDA approval or ASC reference number"
+      },
+      {
+        "id": "sp-5",
+        "label": "Deadline",
+        "value": "Final audio 3 working days before launch"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "What planners ask first",
+    "heading": "Common questions",
+    "items": [
+      {
+        "id": "faq-1",
+        "question": "Can I buy just one environment?",
+        "answer": "Yes. Many brands start with Lanport, Drug Stores, or Train , then add the other touchpoints once they see the report."
+      },
+      {
+        "id": "faq-2",
+        "question": "What does it cost?",
+        "answer": "Pricing depends on environment, daypart and flight length. Request the media kit for the 2026 rate card, or send a brief with your budget and we'll plan to it."
+      },
+      {
+        "id": "faq-3",
+        "question": "How fast can a campaign go live?",
+        "answer": "You get a plan within 48 hours of your brief. Once you approve it and send final audio, most campaigns go live within a week."
+      },
+      {
+        "id": "faq-4",
+        "question": "Can you run pharmaceutical and health ads?",
+        "answer": "Yes. We check every spot against FDA and Ad Standards Council requirements before it airs, and ask for your approval reference number for regulated products."
+      },
+      {
+        "id": "faq-5",
+        "question": "How do I know my spot actually played?",
+        "answer": "Every play is logged with the location, date and time. The log is part of your report."
+      },
+      {
+        "id": "faq-6",
+        "question": "Where is the inventory?",
+        "answer": "Drug stores are nationwide. Trains and Landport are in Metro Manila. Open web and social can target the whole Philippines or specific areas."
+      }
+    ]
+  },
+  "cta_band": {
+    "heading": "Built for the last metre. Most programmatic ends at a click. WAVDesk ends inside the store, where the purchase happens.",
+    "body": "Request a media kit or talk to our WAVDesk. We'll show you the inventory, the data, and the case for adding programmatic audio to your next buy.",
+    "cta_primary": "Request a media kit",
+    "cta_secondary": "Talk to our trading desk"
+  }
+}

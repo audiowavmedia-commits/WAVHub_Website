@@ -1,0 +1,34 @@
+{
+  "nav": {
+    "overview": "Overview",
+    "posts": "Blog Posts",
+    "subscribers": "Subscribers",
+    "campaigns": "Campaigns",
+    "signOut": "Sign Out"
+  },
+  "overview": {
+    "headline": "Dashboard",
+    "totalPosts": "Total Posts",
+    "totalSubscribers": "Subscribers",
+    "totalCampaigns": "Campaigns Sent"
+  },
+  "posts": {
+    "headline": "Blog Posts",
+    "newPost": "New Post",
+    "editLabel": "Edit",
+    "deleteLabel": "Delete",
+    "publishLabel": "Publish",
+    "unpublishLabel": "Unpublish",
+    "emptyState": "No posts yet. Create your first post."
+  },
+  "subscribers": {
+    "headline": "Subscribers",
+    "exportLabel": "Export CSV",
+    "emptyState": "No subscribers yet."
+  },
+  "campaigns": {
+    "headline": "Campaigns",
+    "sendLabel": "Send Campaign",
+    "emptyState": "No campaigns sent yet."
+  }
+}

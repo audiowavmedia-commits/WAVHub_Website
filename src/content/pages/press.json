@@ -1,0 +1,52 @@
+{
+  "hero": {
+    "badge": "Press & Media",
+    "heading": "Media Kit &",
+    "headingGold": "Press Resources",
+    "body": "News on wavhub",
+    "ctaPrimary": "Media Inquiry",
+    "ctaSecondary": "Contact Form"
+  },
+  "news": {
+    "sectionLabel": "Latest News",
+    "heading": "Press Releases",
+    "items": [
+      {
+        "id": "n1",
+        "date": "21 October 2026",
+        "category": "Announcement",
+        "headline": "WAVHub and Merlaud partner on every WAVMerlaud installation",
+        "summary": "From today, every WAVMerlaud system in the Philippines is designed, verified, vetted and installed by certified Merlaud personnel.",
+        "location": "Silang, Cavite, Philippines",
+        "body": "Starting today, every WAVMerlaud installation is designed and delivered in close collaboration between WAVHub and Merlaud (Huayin/HY), the French public address and voice alarm manufacturer founded in 1923. Each project is now designed, verified, vetted and installed by certified Merlaud personnel, drawn from both the Merlaud factory team and WAVHub's own Merlaud-certified IP PA personnel. Philippine clients get the same engineering standard Merlaud brings to airports, metros and national railways in Singapore and France.",
+        "quote": "Our clients run airports, terminals, malls and factories where the PA system is also the evacuation system. Working directly with Merlaud's certified engineers means every building we hand over meets the same standard as Singapore's metro.",
+        "quoteAttribution": "Carlos Hinolan, CEO & CTO, WAVHub",
+        "sourceUrl": "https://wavmerlaud.com/news",
+        "sourceLabel": "Read on WAVMerlaud"
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Media Contact",
+    "body": "For press inquiries, interview requests, editorial fact-checking, or partnership coverage, reach our team directly. We respond to all media inquiries within 48 hours.",
+    "email": "inquire@wav.global",
+    "ctaSecondary": "Contact Form",
+    "links": [
+      {
+        "id": "l1",
+        "label": "Website",
+        "href": "https://wavhub.global"
+      },
+      {
+        "id": "l2",
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/company/13203858/"
+      },
+      {
+        "id": "l3",
+        "label": "Facebook",
+        "href": "https://www.facebook.com/150185871789719"
+      }
+    ]
+  }
+}

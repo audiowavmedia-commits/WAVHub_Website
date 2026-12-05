@@ -1,0 +1,39 @@
+{
+  "overrides": {
+    "792b0a": {
+      "marks": {
+        "bold": false,
+        "color": null,
+        "fontSize": "1rem",
+        "italic": false
+      },
+      "target": {
+        "contentKey": "home.hero.eyebrow",
+        "contentKeyTemplate": null,
+        "expressionHash": null,
+        "file": "src/pages/index.tsx",
+        "sourceKind": "content-key",
+        "tagName": "span"
+      },
+      "updatedAt": "2026-09-05T07:16:08.737Z"
+    },
+    "d52c28": {
+      "marks": {
+        "bold": false,
+        "color": null,
+        "fontSize": "1rem",
+        "italic": false
+      },
+      "target": {
+        "contentKey": "home.hero.subhead",
+        "contentKeyTemplate": null,
+        "expressionHash": null,
+        "file": "src/pages/index.tsx",
+        "sourceKind": "content-key",
+        "tagName": "p"
+      },
+      "updatedAt": "2026-10-16T09:56:07.240Z"
+    }
+  },
+  "version": 1
+}
