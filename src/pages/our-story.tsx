@@ -1,12 +1,10 @@
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
 import { Link } from 'react-router';
 import { motion, useInView } from 'motion/react';
 import { useRef } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { our_story } from 'virtual:content';
 
-const site = 'https://wavhub.global';
-const pageUrl = `${site}/our-story`;
 
 // ─── Fade-in wrapper ──────────────────────────────────────────────────────────
 function FadeIn({
@@ -36,40 +34,7 @@ function FadeIn({
 export default function OurStoryPage() {
   return (
     <>
-      <Helmet>
-        <title>Our Story — The Mission Behind WAVHub | Programmatic Audio Network</title>
-        <meta
-          name="description"
-          content="WAVHub was built to close the gap in programmatic audio advertising — bringing precision in-location audio campaigns to pharmacies, transit hubs, and retail networks."
-        />
-        <link rel="canonical" href={pageUrl} />
-        <meta property="og:title" content="Our Story — The Mission Behind WAVHub | Programmatic Audio Network" />
-        <meta
-          property="og:description"
-          content="From a belief that in-location audio deserved better infrastructure — to a full-stack programmatic audio platform serving transit and retail networks. This is the WAVHub story."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={pageUrl} />
-        <meta property="og:image" content={`${site}/og-image.png`} />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Our Story — The Mission Behind WAVHub | Programmatic Audio Network" />
-        <meta name="twitter:description" content="From a belief that in-location audio deserved better — to a full-stack programmatic audio platform for transit and retail networks." />
-        <meta name="twitter:image" content={`${site}/og-image.png`} />
-        <meta name="keywords" content="WAVHub story, programmatic audio network Philippines, audio advertising startup, in-location audio history, WAVHub founders" />
-        <script type="application/ld+json">
-          {JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'AboutPage',
-            '@id': `${pageUrl}#webpage`,
-            url: pageUrl,
-            name: 'Our Story — How WAVHub Was Built | WAVHub',
-            description: 'WAVHub was founded to close the gap in programmatic audio for physical environments — pharmacies, transit hubs, and retail floors. This is how it started.',
-            isPartOf: { '@id': `${site}/#website` },
-            about: { '@id': `${site}/#organization` },
-            dateModified: '2026-08-06',
-          }).replace(/</g, '\\u003c')}
-        </script>
-      </Helmet>
+      <SeoHead path="/our-story" />
 
       <main style={{ background: 'var(--surface-pit)' }}>
 

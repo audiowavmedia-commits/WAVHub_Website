@@ -1,5 +1,5 @@
 import { partners } from 'virtual:content';
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
 import { Link } from 'react-router';
 import { motion, useInView } from 'motion/react';
 import { useRef } from 'react';
@@ -17,7 +17,6 @@ import {
 'lucide-react';
 
 const site = 'https://wavhub.global';
-const pageUrl = `${site}/partners`;
 
 function FadeIn({
   children,
@@ -65,68 +64,10 @@ const partnerTypesMeta = [
 
 
 export default function PartnersPage() {
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@graph': [
-    {
-      '@type': 'WebPage',
-      '@id': `${pageUrl}#webpage`,
-      url: pageUrl,
-      name: 'Partner with WAVHub — Programmatic Audio Network Philippines',
-      description:
-      "Partner with WAVHub — the Philippines' programmatic audio network for media agencies, trading desks, retail networks, and AdTech platforms.",
-      isPartOf: { '@id': `${site}/#website` },
-      about: { '@id': `${site}/#organization` },
-      dateModified: '2026-09-28'
-    },
-    {
-      '@type': 'Service',
-      '@id': `${pageUrl}#partnership-service`,
-      name: 'WAVHub Partner Programme',
-      description:
-      "WAVHub's partner programme connects media agencies, trading desks, retail networks, OOH operators, AdTech platforms, and creative studios to the Philippines' programmatic audio advertising ecosystem.",
-      provider: { '@id': `${site}/#organization` },
-      areaServed: [
-      { '@type': 'Country', name: 'Philippines' },
-      { '@type': 'Place', name: 'Philippines' }],
-
-      url: pageUrl
-    }]
-
-  };
 
   return (
     <>
-      <Helmet>
-        <title>Partner with WAVHub — Programmatic Audio Network Philippines</title>
-        <meta
-          name="description"
-          content="Partner with WAVHub — the Philippines' only programmatic audio network. Media agencies, trading desks, retail networks, OOH operators, and AdTech platforms welcome." />
-        
-        <link rel="canonical" href={pageUrl} />
-        <meta property="og:title" content="Partner with WAVHub — Programmatic Audio Network Philippines" />
-        <meta
-          property="og:description"
-          content="Join the WAVHub partner ecosystem — media agencies, trading desks, retail networks, and AdTech platforms building the programmatic audio channel in the Philippines." />
-        
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={pageUrl} />
-        <meta property="og:image" content={`${site}/og-image.png`} />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Partner with WAVHub — Programmatic Audio Network Philippines" />
-        <meta
-          name="twitter:description"
-          content="Join the WAVHub partner ecosystem — media agencies, trading desks, retail networks, and AdTech platforms." />
-        
-        <meta name="twitter:image" content={`${site}/og-image.png`} />
-        <meta
-          name="keywords"
-          content="WAVHub partner, programmatic audio partner Philippines, AdTech partner Philippines, media agency audio network partner, in-location audio partner, trading desk audio Philippines" />
-        
-        <script type="application/ld+json">
-          {JSON.stringify(jsonLd).replace(/</g, '\\u003c')}
-        </script>
-      </Helmet>
+      <SeoHead path="/partners" />
       <main style={{ background: 'var(--surface-pit)' }}>
         <h1 className="sr-only">Partner with WAVHub — Programmatic Audio Network Philippines</h1>
 

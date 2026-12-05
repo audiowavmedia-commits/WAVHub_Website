@@ -1,11 +1,9 @@
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
 import { motion, useInView } from 'motion/react';
 import { useRef, useState } from 'react';
 import { ArrowRight, Mail, MapPin, Clock } from 'lucide-react';
 import { contact } from 'virtual:content';
 
-const site = 'https://wavhub.global';
-const pageUrl = `${site}/contact-us`;
 
 // ─── Fade-in wrapper ──────────────────────────────────────────────────────────
 function FadeIn({
@@ -303,47 +301,10 @@ export default function ContactUsPage() {
     }
   };
 
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'ContactPage',
-    '@id': `${pageUrl}#webpage`,
-    name: 'Contact WAVHub — Programmatic Audio Network',
-    description:
-      'Get in touch with WAVHub. Request a media kit, submit a campaign brief, or reach out for partnerships and general inquiries.',
-    url: pageUrl,
-    isPartOf: { '@id': `${site}/#website` },
-    about: { '@id': `${site}/#organization` },
-    dateModified: '2026-10-14',
-  };
 
   return (
     <>
-      <Helmet>
-        <title>Contact WAVHub — Programmatic Audio Network</title>
-        <meta
-          name="description"
-          content="Get in touch with WAVHub. Request a media kit, submit a campaign brief, or reach out for partnerships and general inquiries."
-        />
-        <link rel="canonical" href={pageUrl} />
-        <meta property="og:title" content="Contact WAVHub — Programmatic Audio Network" />
-        <meta
-          property="og:description"
-          content="Submit a campaign brief or request a media kit from WAVHub. We respond within 48 hours."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={pageUrl} />
-        <meta property="og:image" content={`${site}/og-image.png`} />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Contact WAVHub — Programmatic Audio Network" />
-        <meta
-          name="twitter:description"
-          content="Submit a campaign brief or request a media kit from WAVHub."
-        />
-        <meta name="twitter:image" content={`${site}/og-image.png`} />
-        <script type="application/ld+json">
-          {JSON.stringify(jsonLd).replace(/</g, '\\u003c')}
-        </script>
-      </Helmet>
+      <SeoHead path="/contact-us" />
 
       <main style={{ background: 'var(--surface-pit)' }}>
         {/* ── Hero ─────────────────────────────────────────────────────────── */}

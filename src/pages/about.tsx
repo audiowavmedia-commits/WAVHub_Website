@@ -1,4 +1,4 @@
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
 import { Link } from 'react-router';
 import { motion, useInView } from 'motion/react';
 import { useRef } from 'react';
@@ -17,7 +17,6 @@ import {
 import { about } from 'virtual:content';
 
 const site = 'https://wavhub.global';
-const pageUrl = `${site}/about`;
 
 function FadeIn({
   children,
@@ -44,80 +43,6 @@ function FadeIn({
 }
 
 export default function AboutPage() {
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'AboutPage',
-        '@id': `${pageUrl}#webpage`,
-        url: pageUrl,
-        name: 'About WAVHub — Programmatic Audio Network Philippines',
-        description:
-          "About WAVHub — the Philippines' only programmatic audio advertising network built for media agencies and trading desks.",
-        isPartOf: { '@id': `${site}/#website` },
-        about: { '@id': `${site}/#organization` },
-        dateModified: '2026-10-15',
-      },
-      {
-        '@type': ['Organization', 'LocalBusiness', 'AdvertisingAgency'],
-        '@id': `${site}/#organization`,
-        name: 'WAVHub',
-        alternateName: ['WAVHub Global', 'WAV Hub Philippines', 'WAVHub™'],
-        url: `${site}/`,
-        logo: `${site}/assets/June 2025 WAV.jpg`,
-        email: about.business.email,
-        foundingDate: about.business.founded,
-        description: about.hero.description,
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: about.business.addressStreet,
-          addressLocality: about.business.addressCity,
-          addressRegion: about.business.addressRegion,
-          postalCode: about.business.addressPostal,
-          addressCountry: 'PH',
-        },
-        areaServed: [
-          { '@type': 'Country', name: 'Philippines' },
-          { '@type': 'Place', name: 'Southeast Asia' },
-        ],
-        openingHoursSpecification: [
-          {
-            '@type': 'OpeningHoursSpecification',
-            dayOfWeek: 'Monday',
-            opens: '10:00',
-            closes: '24:00',
-          },
-          {
-            '@type': 'OpeningHoursSpecification',
-            dayOfWeek: ['Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-            opens: '10:00',
-            closes: '17:00',
-          },
-        ],
-        knowsAbout: about.categories.map((c) => c.label),
-        contactPoint: {
-          '@type': 'ContactPoint',
-          contactType: 'Business Inquiries',
-          email: about.business.email,
-          url: `${site}/contact-us`,
-          areaServed: 'PH',
-          availableLanguage: 'English',
-        },
-        sameAs: [
-          'https://www.facebook.com/150185871789719',
-          'https://www.instagram.com/wavhub.global/',
-          'https://www.linkedin.com/company/13203858/',
-          'https://www.x.com/WAVCarlos',
-          'https://www.crunchbase.com/organization/wavhub',
-          'https://www.g2.com/products/wavhub',
-          'https://wavflow.co',
-          'https://wavmerlaud.com',
-          `${site}/press`,
-          `${site}/partners`,
-        ],
-      },
-    ],
-  };
 
   const socialProfiles = [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/company/13203858/', note: 'Preferred for directory listings' },
@@ -135,36 +60,7 @@ export default function AboutPage() {
 
   return (
     <>
-      <Helmet>
-        <title>About WAVHub — Programmatic Audio Network Philippines | AdTech Directory Profile</title>
-        <meta
-          name="description"
-          content="About WAVHub — the Philippines' only programmatic audio advertising network for media agencies and trading desks. NAP, categories, products, and directory profile."
-        />
-        <link rel="canonical" href={pageUrl} />
-        <meta property="og:title" content="About WAVHub — Programmatic Audio Network Philippines" />
-        <meta
-          property="og:description"
-          content="WAVHub is the Philippines' programmatic audio network for media agencies — 500+ verified locations across pharmacy, transit, and retail."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={pageUrl} />
-        <meta property="og:image" content={`${site}/og-image.png`} />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="About WAVHub — Programmatic Audio Network Philippines" />
-        <meta
-          name="twitter:description"
-          content="WAVHub is the Philippines' programmatic audio network for media agencies — 500+ verified locations."
-        />
-        <meta name="twitter:image" content={`${site}/og-image.png`} />
-        <meta
-          name="keywords"
-          content="WAVHub about, programmatic audio network Philippines, AdTech Philippines, in-location audio advertising, WAVHub directory listing, audio advertising agency Philippines"
-        />
-        <script type="application/ld+json">
-          {JSON.stringify(jsonLd).replace(/</g, '\\u003c')}
-        </script>
-      </Helmet>
+      <SeoHead path="/about" />
 
       <main style={{ background: 'var(--surface-pit)' }}>
         <h1 className="sr-only">About WAVHub — Programmatic Audio Network Philippines</h1>

@@ -1,12 +1,10 @@
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
 import { Link } from 'react-router';
 import { motion, useInView } from 'motion/react';
 import { useRef } from 'react';
 import { ArrowRight, Music2 } from 'lucide-react';
 import { wavhub_records } from 'virtual:content';
 
-const site = 'https://wavhub.global';
-const pageUrl = `${site}/wavhub-records`;
 
 // ─── Fade-in wrapper ──────────────────────────────────────────────────────────
 function FadeIn({
@@ -36,43 +34,7 @@ function FadeIn({
 export default function WAVHubRecordsPage() {
   return (
     <>
-      <Helmet>
-        <title>WAVHub™ Records — Music Publishing & Artist Development | WAVHub</title>
-        <meta
-          name="description"
-          content="WAVHub™ Records is the music publishing and artist development arm of WAVHub — placing original music and emerging talent directly into 500+ physical network locations."
-        />
-        <link rel="canonical" href={pageUrl} />
-        <meta property="og:title" content="WAVHub™ Records — Where the Network Meets the Artist" />
-        <meta
-          property="og:description"
-          content="A record label built inside a media network. Original music, artist development, and licensing for in-location audio environments."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={pageUrl} />
-        <meta property="og:image" content={`${site}/og-image.png`} />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="WAVHub™ Records — Where the Network Meets the Artist" />
-        <meta
-          name="twitter:description"
-          content="A record label built inside a media network. Original music, artist development, and licensing for in-location audio."
-        />
-        <meta name="twitter:image" content={`${site}/og-image.png`} />
-        <meta name="keywords" content="WAVHub Records, music publishing Philippines, artist development audio network, in-location music licensing, original music advertising" />
-        <script type="application/ld+json">
-          {JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'WebPage',
-            '@id': `${pageUrl}#webpage`,
-            url: pageUrl,
-            name: 'WAVHub™ Records — Music Publishing & Artist Development | WAVHub',
-            description: 'WAVHub™ Records is the music publishing and artist development arm of WAVHub — placing original music and emerging talent directly into 500+ physical network locations.',
-            isPartOf: { '@id': `${site}/#website` },
-            about: { '@id': `${site}/#organization` },
-            dateModified: '2026-07-25',
-          }).replace(/</g, '\\u003c')}
-        </script>
-      </Helmet>
+      <SeoHead path="/wavhub-records" />
 
       <main style={{ background: '#0a0a0a' }}>
 

@@ -1,15 +1,12 @@
 import { press } from 'virtual:content';
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
+import { ORG_ID, SITE_URL } from '@/lib/site-facts';
 import { Link } from 'react-router';
 import { motion, useInView } from 'motion/react';
 import { useRef } from 'react';
 import { ArrowRight, Mail, Globe, Radio, ExternalLink, MapPin, Quote } from 'lucide-react';
 
-const site = 'https://wavhub.global';
-const pageUrl = `${site}/press`;
 
-const orgDescription =
-  "WAVHub™ is the Philippines' only programmatic audio advertising network built for media agencies and trading desks. The platform delivers data-driven, location-specific audio campaigns across 500+ verified retail pharmacies, transit hubs, and in-store networks.";
 
 function FadeIn({
   children,
@@ -35,85 +32,26 @@ function FadeIn({
 }
 
 export default function PressPage() {
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'WebPage',
-        '@id': `${pageUrl}#webpage`,
-        url: pageUrl,
-        name: 'Press & Media Kit — WAVHub Programmatic Audio Network',
-        description:
-          "Official press kit for WAVHub — the Philippines' programmatic audio advertising network. Contact our media team.",
-        isPartOf: { '@id': `${site}/#website` },
-        about: { '@id': `${site}/#organization` },
-        dateModified: '2026-10-21',
-      },
-      {
-        '@type': 'Organization',
-        '@id': `${site}/#organization`,
-        name: 'WAVHub',
-        url: `${site}/`,
-        logo: `${site}/assets/June 2025 WAV.jpg`,
-        foundingDate: '2024',
-        description: orgDescription,
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: '118 Brgy. Ulat, Silang, Cavite 4118, Philippines',
-          addressLocality: 'Silang',
-          addressRegion: 'Cavite',
-          postalCode: '4118',
-          addressCountry: 'PH',
-        },
-        contactPoint: {
-          '@type': 'ContactPoint',
-          contactType: 'Press',
-          email: 'inquire@wav.global',
-          url: `${site}/contact-us`,
-        },
-        sameAs: [
-          'https://www.facebook.com/150185871789719',
-          'https://www.instagram.com/wavhub.global/',
-          'https://www.linkedin.com/company/13203858/',
-          'https://www.x.com/WAVCarlos',
-          'https://www.crunchbase.com/organization/wavhub',
-          'https://www.g2.com/products/wavhub',
-          'https://wavflow.co',
-          'https://wavmerlaud.com',
-        ],
-      },
-    ],
-  };
 
   return (
     <>
-      <Helmet>
-        <title>Press &amp; Media Kit — WAVHub | Programmatic Audio Network Philippines</title>
-        <meta
-          name="description"
-          content="Official press kit for WAVHub — the Philippines' only programmatic audio network for media agencies. Latest press releases and media contact."
-        />
-        <link rel="canonical" href={pageUrl} />
-        <meta property="og:title" content="Press &amp; Media Kit — WAVHub | Programmatic Audio Network Philippines" />
-        <meta
-          property="og:description"
-          content="Official press kit for WAVHub — the Philippines' programmatic audio network. Latest press releases and media contact."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={pageUrl} />
-        <meta property="og:image" content={`${site}/og-image.png`} />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Press &amp; Media Kit — WAVHub" />
-        <meta name="twitter:description" content="Official press kit for WAVHub — the Philippines' programmatic audio network for media agencies." />
-        <meta name="twitter:image" content={`${site}/og-image.png`} />
-        <meta
-          name="keywords"
-          content="WAVHub press kit, programmatic audio Philippines press, AdTech Philippines media kit, WAVHub media contact, audio advertising Philippines"
-        />
-        <script type="application/ld+json">
-          {JSON.stringify(jsonLd).replace(/</g, '\\u003c')}
-        </script>
-      </Helmet>
+      <SeoHead
+        path="/press"
+        extraNodes={[
+          {
+            '@type': 'NewsArticle',
+            '@id': `${SITE_URL}/press#wavmerlaud-partnership-2026`,
+            headline: 'WAVHub and Merlaud partner on every WAVMerlaud installation',
+            datePublished: '2026-10-21',
+            dateModified: '2026-10-21',
+            url: `${SITE_URL}/press`,
+            image: `${SITE_URL}/og-image.png`,
+            mainEntityOfPage: { '@id': `${SITE_URL}/press#webpage` },
+            author: { '@id': ORG_ID },
+            publisher: { '@id': ORG_ID },
+          },
+        ]}
+      />
 
       <main style={{ background: 'var(--surface-pit)' }}>
         <h1 className="sr-only">WAVHub Press &amp; Media Kit — Programmatic Audio Network Philippines</h1>

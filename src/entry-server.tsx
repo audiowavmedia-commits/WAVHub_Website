@@ -111,6 +111,10 @@ export async function render(url: string, siteOrigin?: string): Promise<RenderRe
 
   // The catch-all route renders the 404 page; send a real 404 status with it.
   const lastMatch = context.matches[context.matches.length - 1];
-  const isNotFound = lastMatch?.route.path === '*';
+  // A blog URL whose post does not exist renders the 404 page too.
+  const loaderData = (context.loaderData ?? {}) as Record<string, { post?: unknown } | undefined>;
+  const isMissingPost =
+    lastMatch?.route.path === '/blog/:slug' && loaderData[lastMatch.route.id]?.post === null;
+  const isNotFound = lastMatch?.route.path === '*' || isMissingPost;
   return { html, head, status: isNotFound ? 404 : (context.statusCode ?? 200) };
 }

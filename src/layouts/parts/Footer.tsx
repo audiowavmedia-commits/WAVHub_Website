@@ -8,7 +8,7 @@ const platformLinks: { label: string; href: string; external: boolean; logoSrc: 
   //   WAVMerlaud   1200×1200 → 1.00:1 — 36h × 36w  (square badge — needs more height to read at same weight)
   { label: 'WAVDesk',      href: '/advertisers',            external: false, logoSrc: '/airo-assets/images/pages/nav/wavdesk-logo',      logoAlt: 'WAVDesk — Programmatic Audio Advertising', logoHeight: 28, logoMaxWidth: 38  },
   { label: 'WAVFlow6 NXT', href: 'https://wavflow.co/',     external: true,  logoSrc: '/airo-assets/images/pages/nav/wavflow6-nxt-logo', logoAlt: 'WAVFlow6 NXT — Play the Room',              logoHeight: 28, logoMaxWidth: 84  },
-  { label: 'WAVMerlaud',   href: 'https://wavmerlaud.com/', external: true,  logoSrc: '/airo-assets/images/pages/wavmerlaud/logo',       logoAlt: 'WAVMerlaud — Compliance Technology',       logoHeight: 38, logoMaxWidth: 38  },
+  { label: 'WAVMerlaud',   href: 'https://wavmerlaud.com/', external: true,  logoSrc: '/airo-assets/images/pages/wavmerlaud/logo',       logoAlt: 'WAVMerlaud — IP Public Address',       logoHeight: 38, logoMaxWidth: 38  },
 ];
 
 const companyLinks = [

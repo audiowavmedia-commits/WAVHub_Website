@@ -1,40 +1,14 @@
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
 import { Link } from 'react-router';
 import { privacy } from 'virtual:content';
 
 
-const site = 'https://wavhub.global';
-const pageUrl = `${site}/privacy`;
 const lastUpdated = 'July 27, 2026';
 
 export default function PrivacyPolicyPage() {
   return (
     <>
-      <Helmet>
-        <title>Privacy Policy | WAVHub</title>
-        <meta name="description" content="WAVHub's Privacy Policy — how we collect, use, and protect your personal information." />
-        <link rel="canonical" href={pageUrl} />
-        <meta name="robots" content="noindex,nofollow" />
-        <meta property="og:title" content="Privacy Policy | WAVHub" />
-        <meta property="og:description" content="WAVHub's Privacy Policy — how we collect, use, and protect your personal information." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={pageUrl} />
-        <meta property="og:image" content={`${site}/og-image.png`} />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Privacy Policy | WAVHub" />
-        <meta name="twitter:description" content="WAVHub's Privacy Policy — how we collect, use, and protect your personal information." />
-        <meta name="twitter:image" content={`${site}/og-image.png`} />
-        <script type="application/ld+json">{JSON.stringify({
-          '@context': 'https://schema.org',
-          '@type': 'WebPage',
-          '@id': `${pageUrl}#webpage`,
-          url: pageUrl,
-          name: 'Privacy Policy | WAVHub',
-          description: "WAVHub's Privacy Policy — how we collect, use, and protect your personal information.",
-          isPartOf: { '@id': `${site}/#website` },
-          about: { '@id': `${site}/#organization` },
-        }).replace(/</g, '\\u003c')}</script>
-      </Helmet>
+      <SeoHead path="/privacy" />
 
       <main style={{ background: '#111111', minHeight: '100vh' }}>
 

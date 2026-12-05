@@ -1,46 +1,15 @@
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
 import { Link } from 'react-router';
 import { motion } from 'motion/react';
 import { ArrowRight } from 'lucide-react';
 import { wavmerlaud } from 'virtual:content';
 
-const site = 'https://wavhub.global';
-const pageUrl = `${site}/wavmerlaud`;
 
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'WebPage',
-  '@id': `${pageUrl}#webpage`,
-  name: 'WAVMerlaud — WAVHub',
-  description: 'WAVMerlaud by WAVHub. IP Public Address capability coming soon.',
-  url: pageUrl,
-  isPartOf: { '@id': `${site}/#website` },
-  about: { '@id': `${site}/#organization` },
-  dateModified: '2026-08-07',
-};
 
 export default function WAVMerlaudPage() {
   return (
     <>
-      <Helmet>
-        <title>WAVMerlaud — WAVHub</title>
-        <meta
-          name="description"
-          content="WAVMerlaud by WAVHub. IP Public Address capability landing soon."
-        />
-        <link rel="canonical" href={pageUrl} />
-        <meta property="og:title" content="WAVMerlaud — WAVHub" />
-        <meta property="og:description" content="WAVMerlaud by WAVHub. IP Public Address capability landing soon." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={pageUrl} />
-        <meta property="og:image" content={`${site}/og-image.png`} />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="WAVMerlaud — WAVHub" />
-        <meta name="twitter:description" content="WAVMerlaud by WAVHub. IP Public Address capability landing soon." />
-        <meta name="twitter:image" content={`${site}/og-image.png`} />
-        <meta name="keywords" content="WAVMerlaud, IP public address audio, WAVHub network, programmatic audio IP PA system" />
-        <script type="application/ld+json">{JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>
-      </Helmet>
+      <SeoHead path="/wavmerlaud" />
 
       <main className="min-h-screen bg-background flex flex-col">
 
@@ -67,7 +36,7 @@ export default function WAVMerlaudPage() {
           <div className="relative z-10 max-w-2xl mx-auto px-6 text-center flex flex-col items-center gap-8">
 
             {/* Visually hidden H1 for SEO */}
-            <h1 className="sr-only">WAVMerlaud — Programmatic Audio Network IP Public Address</h1>
+            <h1 className="sr-only">WAVMerlaud — IP Public Address and Voice Alarm</h1>
 
             {/* Logo */}
             <motion.div
@@ -98,7 +67,7 @@ export default function WAVMerlaudPage() {
                 </span>
               </div>
 
-              <p className="text-base leading-relaxed text-muted-foreground max-w-md">
+              <p className="text-base leading-relaxed text-muted-foreground max-w-xl">
                 {wavmerlaud.hero.body}
               </p>
             </motion.div>
@@ -110,13 +79,13 @@ export default function WAVMerlaudPage() {
               transition={{ duration: 0.6, delay: 0.4, ease: 'easeOut' }}
               className="flex flex-wrap items-center justify-center gap-4 pt-2"
             >
-              <Link
-                to="/contact-us"
+              <a
+                href="https://wavmerlaud.com/"
                 className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-sm font-bold bg-primary text-primary-foreground transition-opacity duration-150 hover:opacity-90"
               >
                 {wavmerlaud.hero.cta_primary}
                 <ArrowRight size={14} />
-              </Link>
+              </a>
               <Link
                 to="/"
                 className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-sm font-semibold bg-muted text-muted-foreground border border-border transition-colors duration-150 hover:text-foreground"

@@ -2,9 +2,9 @@
   "hero": {
     "eyebrow": "WAVHub Product",
     "headline": "WAVMerlaud",
-    "coming_soon_label": "IP Public Address — Landing soon",
-    "body": "A new capability is on its way to this page. WAVMerlaud's IP Public Address feature will be live here shortly.",
-    "cta_primary": "Get notified",
+    "coming_soon_label": "IP Public Address and Voice Alarm",
+    "body": "WAVMerlaud is WAVHub's IP public address and voice alarm line for commercial and industrial buildings: background music, paging and emergency voice on one supervised network. It is built with Merlaud, the French public address manufacturer founded in 1923. WAVHub Inc. is the exclusive partner and authorized distributor and integrator of Merlaud in the Philippines.",
+    "cta_primary": "Visit wavmerlaud.com",
     "cta_secondary": "Back to home"
   }
 }

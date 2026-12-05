@@ -1,12 +1,10 @@
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
 import { Link } from 'react-router';
 import { motion, useInView } from 'motion/react';
 import { useRef } from 'react';
 import { ArrowRight, FileText, BarChart2, Download, BookOpen, CheckSquare, DollarSign } from 'lucide-react';
 import { resources } from 'virtual:content';
 
-const site = 'https://wavhub.global';
-const pageUrl = `${site}/resources`;
 
 function FadeIn({
   children,
@@ -41,43 +39,11 @@ const RESOURCE_ICONS: Record<string, React.ElementType> = {
   Checklist: CheckSquare,
 };
 
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'CollectionPage',
-  '@id': `${pageUrl}#webpage`,
-  name: 'Resources & Case Studies — WAVHub Programmatic Audio',
-  description: 'Case studies, format guides, and planning tools for media agencies and trading desks working programmatic audio into the plan.',
-  url: pageUrl,
-  isPartOf: { '@id': `${site}/#website` },
-  about: { '@id': `${site}/#organization` },
-  dateModified: '2026-08-06',
-};
 
 export default function ResourcesPage() {
   return (
     <>
-      <Helmet>
-        <title>Resources & Case Studies — WAVHub | Programmatic Audio Network</title>
-        <meta
-          name="description"
-          content="Case studies, format guides, rate cards, and planning tools for media agencies and trading desks working programmatic audio into the plan."
-        />
-        <link rel="canonical" href={pageUrl} />
-        <meta property="og:title" content="Resources & Case Studies — WAVHub Programmatic Audio" />
-        <meta
-          property="og:description"
-          content="Agency-ready case studies, format specs, rate cards, and planning tools from WAVHub's programmatic audio network."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={pageUrl} />
-        <meta property="og:image" content={`${site}/og-image.png`} />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Resources & Case Studies — WAVHub Programmatic Audio" />
-        <meta name="twitter:description" content="Agency-ready case studies, format specs, and planning tools from WAVHub." />
-        <meta name="twitter:image" content={`${site}/og-image.png`} />
-        <meta name="keywords" content="programmatic audio resources, audio advertising case studies Philippines, media agency audio planning tools, WAVHub rate card, audio format guide" />
-        <script type="application/ld+json">{JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>
-      </Helmet>
+      <SeoHead path="/resources" />
 
       <main className="bg-background">
 

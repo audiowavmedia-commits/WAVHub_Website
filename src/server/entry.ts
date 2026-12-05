@@ -54,8 +54,7 @@ import { isSystemHost } from "./seo-host";
 import { createMediaAssetsMiddleware } from "../../export-plugins/media-assets-plugin";
 import { BLOG_IMAGES_DIR, BLOG_IMAGES_PUBLIC_PREFIX } from "./data-dir";
 import { ensureDatabaseSchema } from "./db/ensure-schema";
-import { llmsTxtHandler } from "./llms-txt";
-import { llmsFullTxtHandler } from "./llms-full-txt";
+import { llmsTxtHandler, llmsFullTxtHandler, publishedPosts } from "./llms";
 import { startWelcomeSequence, stopWelcomeSequence } from "./welcome-sequence-runner";
 
 export interface SsrRenderResult {
@@ -122,6 +121,68 @@ const app = express();
 // existing trust-proxy config; direct header reads would let a client spoof
 // the sitemap origin in robots.txt.
 app.set("trust proxy", true);
+
+// One address per page: www.wavhub.global forwards to wavhub.global so search
+// engines never see two copies of the site.
+app.use((req, res, next) => {
+	if (req.hostname === "www.wavhub.global" && req.path !== "/api/health") {
+		res.redirect(301, `https://wavhub.global${req.originalUrl}`);
+		return;
+	}
+	next();
+});
+
+// Permanent redirects for addresses Google still knows from earlier versions
+// of the site (the old GoDaddy blog, retired product pages, alias routes).
+const REDIRECTS: Record<string, string> = {
+	"/home": "/",
+	"/our-story-1": "/our-story",
+	"/blogpostpage": "/blog",
+	"/wav-blogs-and-insights": "/blog",
+	"/wavnetwork-aos": "/advertisers",
+	"/wavnetwork": "/advertisers",
+	"/wavcom": "/advertisers",
+	"/wavtpas": "/advertisers",
+	"/schedule": "/contact-us",
+	"/wavmerlaud-ip-fire-alarm": "/wavmerlaud",
+};
+app.use((req, res, next) => {
+	if (req.method !== "GET" && req.method !== "HEAD") return next();
+	const path = req.path.replace(/\/+$/, "") || "/";
+	let target: string | undefined = REDIRECTS[path];
+	if (!target && path.startsWith("/wav-blogs-and-insights/")) target = "/blog";
+	if (!target && path.startsWith("/wavnetwork-aos")) target = "/advertisers";
+	if (target) {
+		res.redirect(301, target);
+		return;
+	}
+	next();
+});
+
+// IndexNow: tells Bing (and the engines that share its feed) which pages to
+// re-read after each production deploy. The key is also served as a file at
+// /<key>.txt (public/), which is how the engines confirm we own the site.
+const INDEXNOW_KEY = "b8e2ee386e339d3db10b423a41fbb568";
+async function notifyIndexNow(): Promise<void> {
+	if (process.env.RAILWAY_ENVIRONMENT_NAME !== "production") return;
+	const host = "wavhub.global";
+	try {
+		const posts = await publishedPosts();
+		const urlList = [
+			...seoRoutes.map((r) => `https://${host}${r.path}`),
+			...posts.map((p) => `https://${host}/blog/${p.slug}`),
+		];
+		const res = await fetch("https://api.indexnow.org/indexnow", {
+			method: "POST",
+			headers: { "Content-Type": "application/json; charset=utf-8" },
+			body: JSON.stringify({ host, key: INDEXNOW_KEY, keyLocation: `https://${host}/${INDEXNOW_KEY}.txt`, urlList }),
+			signal: AbortSignal.timeout(10_000),
+		});
+		console.log("indexnow.notified", { status: res.status, urls: urlList.length });
+	} catch (err) {
+		console.error("indexnow.failed", { error: err instanceof Error ? err.message : String(err) });
+	}
+}
 
 // Gzip/deflate all responses — reduces HTML, JSON, and text payloads by ~70%
 app.use(compression());
@@ -437,37 +498,31 @@ app.get("/robots.txt", (req, res) => {
 	res.type("text/plain").set("Cache-Control", "public, max-age=60, must-revalidate").set("Vary", "Host").send(body);
 });
 
-app.get("/sitemap.xml", (req, res) => {
+app.get("/sitemap.xml", async (req, res) => {
 	if (isSystemHost(req)) {
 		const empty = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"/>\n`;
 		res.type("application/xml").set("Cache-Control", "public, max-age=60, must-revalidate").set("Vary", "Host").send(empty);
 		return;
 	}
-	// Paths that must never appear in the sitemap:
-	// - redirect/alias routes (non-canonical duplicates)
-	// - admin and utility pages
-	const SITEMAP_EXCLUDE = new Set([
-		"/home",
-		"/our-story-1",
-		"/wavnetwork-aos%E2%84%A2",
-		"/wavnetwork-aos™",
-		"/blogpostpage",
-		"/unsubscribe",
-		"/admin",
-		"/admin/login",
-		"/admin/forgot-password",
-		"/admin/reset-password",
-	]);
 	const base = baseUrl(req);
-	const urls = seoRoutes
-		.filter((r) => typeof r.path === "string" && r.path.startsWith("/") && !SITEMAP_EXCLUDE.has(r.path))
+	// Static pages come from the page registry; blog posts are read at request
+	// time so a post published in the admin appears without a rebuild.
+	const posts = await publishedPosts().catch(() => []);
+	const entries = [
+		...seoRoutes,
+		...posts.map((p) => ({
+			path: `/blog/${p.slug}`,
+			lastmod: (p.updatedAt || p.publishedAt || "").slice(0, 10) || undefined,
+			changefreq: "monthly" as const,
+			priority: 0.7,
+		})),
+	];
+	const urls = entries
 		.map((r) => {
-			const loc = `${base}${r.path}`;
-			const parts = [`    <loc>${escapeXml(loc)}</loc>`];
+			const parts = [`    <loc>${escapeXml(`${base}${r.path}`)}</loc>`];
 			if (r.lastmod) parts.push(`    <lastmod>${escapeXml(r.lastmod)}</lastmod>`);
 			if (r.changefreq) parts.push(`    <changefreq>${r.changefreq}</changefreq>`);
-			if (r.priority !== undefined)
-				parts.push(`    <priority>${r.priority.toFixed(1)}</priority>`);
+			if (r.priority !== undefined) parts.push(`    <priority>${r.priority.toFixed(1)}</priority>`);
 			return `  <url>\n${parts.join("\n")}\n  </url>`;
 		})
 		.join("\n");
@@ -798,6 +853,7 @@ if (import.meta.env.PROD) {
 	}
 	const host = process.env.HOST || "0.0.0.0";
 	const server = app.listen(port, host, () => {
+		void notifyIndexNow();
 		console.log(`Server listening on http://${host}:${port}`);
 	});
 	server.on("error", (err: NodeJS.ErrnoException) => {

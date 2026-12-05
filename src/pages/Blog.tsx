@@ -1,5 +1,6 @@
-import { Helmet } from '@dr.pogodin/react-helmet';
-import { useSearchParams } from 'react-router';
+import SeoHead from '@/components/SeoHead';
+import { ORG_ID, SITE_URL } from '@/lib/site-facts';
+import { useSearchParams, useLoaderData } from 'react-router';
 import { useState, useEffect } from 'react';
 import { motion } from 'motion/react';
 import { pages } from 'virtual:content';
@@ -22,8 +23,11 @@ const POSTS_PER_PAGE = 9;
 
 export default function BlogPage() {
   const [searchParams, setSearchParams] = useSearchParams();
-  const [allPosts, setAllPosts] = useState<BlogPost[]>([]);
-  const [loading, setLoading] = useState(true);
+  // The route loader provides the posts during server rendering, so the list
+  // is in the HTML that search engines and AI crawlers read.
+  const loaderData = useLoaderData() as { posts?: BlogPost[] } | undefined;
+  const [allPosts, setAllPosts] = useState<BlogPost[]>(loaderData?.posts ?? []);
+  const [loading, setLoading] = useState(!loaderData?.posts);
 
   const categoryFilter = searchParams.get('category');
   const tagFilter = searchParams.get('tag');
@@ -66,36 +70,22 @@ export default function BlogPage() {
     setSearchParams(params);
   };
 
-  const site = 'https://wavhub.global';
-  const pageUrl = `${site}/blog`;
 
   return (
     <div style={{ background: 'var(--surface-base)', minHeight: '100vh' }}>
-      <Helmet>
-        <title>WAV Insights — Programmatic Audio Advertising Philippines Blog | WAVHub</title>
-        <meta name="description" content="Expert perspectives on programmatic audio advertising in the Philippines — in-location audio, transit media, retail audio networks, and platform updates from the WAVHub team." />
-        <link rel="canonical" href={pageUrl} />
-        <meta property="og:title" content="WAV Insights — Programmatic Audio Philippines Blog | WAVHub" />
-        <meta property="og:description" content="Platform updates, case studies, and audio advertising intelligence from the WAVHub team. Covering programmatic audio advertising across the Philippines — transit, retail, and in-location media." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={pageUrl} />
-        <meta property="og:image" content={`${site}/og-image.png`} />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="WAV Insights — Programmatic Audio Philippines Blog | WAVHub" />
-        <meta name="twitter:description" content="Platform updates, case studies, and audio advertising intelligence from WAVHub — programmatic audio advertising across the Philippines." />
-        <meta name="twitter:image" content={`${site}/og-image.png`} />
-        <meta name="keywords" content="programmatic audio advertising Philippines, audio advertising blog, in-location audio Philippines, transit audio media, retail audio network Philippines" />
-        <script type="application/ld+json">{JSON.stringify({
-          '@context': 'https://schema.org',
-          '@type': 'Blog',
-          '@id': `${pageUrl}#blog`,
-          name: 'WAV Insights',
-          description: 'Industry perspectives, platform updates, and programmatic audio intelligence from the WAVHub team.',
-          url: pageUrl,
-          publisher: { '@id': `${site}/#organization` },
-          isPartOf: { '@id': `${site}/#website` },
-        }).replace(/</g, '\\u003c')}</script>
-      </Helmet>
+      <SeoHead
+        path="/blog"
+        extraNodes={[
+          {
+            '@type': 'Blog',
+            '@id': `${SITE_URL}/blog#blog`,
+            name: 'WAV Insights',
+            url: `${SITE_URL}/blog`,
+            publisher: { '@id': ORG_ID },
+            mainEntityOfPage: { '@id': `${SITE_URL}/blog#webpage` },
+          },
+        ]}
+      />
 
       {/* ── Page header ─────────────────────────────────────────────────────── */}
       <div style={{ borderBottom: '1px solid rgba(255,255,255,0.08)' }}>

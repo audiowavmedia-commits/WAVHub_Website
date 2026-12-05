@@ -14,7 +14,6 @@ export default function NotFoundPage() {
         <title>Page Not Found — WAVHub</title>
         <meta name="description" content="The page you are looking for could not be found." />
         <meta name="robots" content="noindex, nofollow" />
-        <link rel="canonical" href="https://wavhub.global/404" />
       </Helmet>
       <main
         className="flex items-center justify-center"

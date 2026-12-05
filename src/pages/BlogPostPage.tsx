@@ -1,5 +1,7 @@
-import { Helmet } from '@dr.pogodin/react-helmet';
-import { useParams, Link, Navigate, useLoaderData } from 'react-router';
+import SeoHead from '@/components/SeoHead';
+import { ORG_ID, SITE_URL } from '@/lib/site-facts';
+import NotFoundPage from './_404';
+import { useParams, Link, useLoaderData } from 'react-router';
 import { useState, useEffect, useRef } from 'react';
 import { motion } from 'motion/react';
 import ReactMarkdown from 'react-markdown';
@@ -59,78 +61,68 @@ export default function BlogPostPage() {
 
   if (post === undefined) {
     // Derive a slug-based URL for the loading state so crawlers get a real canonical
-    const loadingSlugUrl = slug ? `${site}/blog/${slug}` : `${site}/blog`;
     const loadingTitle = 'WAVHub Insights — Programmatic Audio Advertising Philippines';
-    const loadingDesc = 'Expert perspectives on programmatic audio advertising in the Philippines — transit audio, retail audio networks, and in-store media from the WAVHub team.';
     return (
       <main className="min-h-screen flex items-center justify-center" style={{ background: 'var(--surface-base)' }}>
-        <Helmet>
-          <title>{loadingTitle}</title>
-          <meta name="description" content={loadingDesc} />
-          <link rel="canonical" href={loadingSlugUrl} />
-          <meta property="og:title" content={loadingTitle} />
-          <meta property="og:description" content={loadingDesc} />
-          <meta property="og:type" content="article" />
-          <meta property="og:url" content={loadingSlugUrl} />
-          <meta property="og:image" content={`${site}/og-image.png`} />
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={loadingTitle} />
-          <meta name="twitter:description" content={loadingDesc} />
-          <meta name="twitter:image" content={`${site}/og-image.png`} />
-          <script type="application/ld+json">{JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'BlogPosting',
-            '@id': `${loadingSlugUrl}#webpage`,
-            name: loadingTitle,
-            url: loadingSlugUrl,
-            isPartOf: { '@id': `${site}/#website` },
-            about: { '@id': `${site}/#organization` },
-            publisher: { '@id': `${site}/#organization` },
-          })}</script>
-        </Helmet>
+
         <h1 className="sr-only">{loadingTitle}</h1>        <div className="w-7 h-7 border-2 border-t-transparent rounded-full animate-spin" style={{ borderColor: '#f5c518', borderTopColor: 'transparent' }} />
       </main>
     );
   }
 
-  if (!post) return <Navigate to="/blog" replace />;
+  if (!post) return <NotFoundPage />;
 
   const pageUrl = `${site}/blog/${post.slug}`;
   const readingTime = calculateReadingTime(post.content);
   const formattedDate = formatPostDate(post.publishedAt, 'full');
-  const ogImage = post.featuredImage ?? `${site}/og-image.png`;
+  const ogImage = post.featuredImage
+    ? post.featuredImage.startsWith('http') ? post.featuredImage : `${site}${post.featuredImage}`
+    : `${site}/og-image.png`;
+  const seoTitle: string = (post as any).seoTitle || `${post.title} | WAVHub`;
+  // Fall back to the excerpt, then the opening of the article, so no post ships without a description.
+  const plainStart = post.content.replace(/[#*_>`\[\]()!-]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 155);
+  // Search engines show about 160 characters: strip Markdown and trim at a word.
+  const clamp = (text: string): string => {
+    const plain = text.replace(/[*_`#>]/g, '').replace(/\s+/g, ' ').trim();
+    if (plain.length <= 160) return plain;
+    return `${plain.slice(0, 157).replace(/\s+\S*$/, '')}…`;
+  };
+  const seoDescription: string = clamp((post as any).seoDescription || post.excerpt || plainStart);
 
   return (
     <main style={{ background: 'var(--surface-base)', minHeight: '100vh' }}>
-      <Helmet>
-        <title>{(post as any).seoTitle ?? `${post.title} | WAVHub Insights`}</title>
-        <meta name="description" content={(post as any).seoDescription ?? post.excerpt ?? `Read ${post.title} on WAVHub Insights.`} />
-        <link rel="canonical" href={pageUrl} />
-        <meta property="og:title" content={(post as any).seoTitle ?? post.title} />
-        <meta property="og:description" content={(post as any).seoDescription ?? post.excerpt ?? ''} />
-        <meta property="og:type" content="article" />
-        <meta property="og:url" content={pageUrl} />
-        <meta property="og:image" content={ogImage} />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={(post as any).seoTitle ?? post.title} />
-        <meta name="twitter:description" content={(post as any).seoDescription ?? post.excerpt ?? ''} />
-        <meta name="twitter:image" content={ogImage} />
-        <script type="application/ld+json">{JSON.stringify({
-          '@context': 'https://schema.org',
-          '@type': 'BlogPosting',
-          '@id': `${pageUrl}#blogposting`,
-          headline: post.title,
-          description: (post as any).seoDescription ?? post.excerpt,
-          url: pageUrl,
+      <SeoHead
+        path={`/blog/${post.slug}`}
+        page={{
+          name: post.title,
+          title: seoTitle,
+          description: seoDescription,
+          indexable: true,
+          ogType: 'article',
           datePublished: post.publishedAt,
           dateModified: (post as any).updatedAt ?? post.publishedAt,
-          author: post.author ? { '@type': 'Person', name: post.author } : undefined,
-          image: post.featuredImage ?? `${site}/og-image.png`,
-          publisher: { '@id': `${site}/#organization` },
-          isPartOf: { '@id': `${site}/#website` },
-          keywords: Array.isArray(post.tags) ? post.tags.join(', ') : undefined,
-        })}</script>
-      </Helmet>
+        }}
+        parents={[{ name: 'Blog', path: '/blog' }]}
+        image={ogImage}
+        extraNodes={[
+          {
+            '@type': 'BlogPosting',
+            '@id': `${pageUrl}#article`,
+            headline: post.title,
+            description: seoDescription,
+            url: pageUrl,
+            datePublished: post.publishedAt,
+            dateModified: (post as any).updatedAt ?? post.publishedAt,
+            author: post.author ? { '@type': 'Person', name: post.author } : { '@id': ORG_ID },
+            image: ogImage,
+            publisher: { '@id': ORG_ID },
+            mainEntityOfPage: { '@id': `${pageUrl}#webpage` },
+            isPartOf: { '@id': `${SITE_URL}/blog#blog` },
+            ...(post.category ? { articleSection: post.category } : {}),
+            ...(Array.isArray(post.tags) && post.tags.length > 0 ? { keywords: post.tags.join(', ') } : {}),
+          },
+        ]}
+      />
 
       {/* Reading progress bar */}
       <div className="fixed top-0 left-0 right-0 z-50 h-0.5" style={{ background: 'var(--surface-card)' }}>

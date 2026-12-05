@@ -1,4 +1,5 @@
-import { Helmet } from '@dr.pogodin/react-helmet';
+import SeoHead from '@/components/SeoHead';
+import FaqSection from '@/components/FaqSection';
 import { Link, useLoaderData } from 'react-router';
 import { motion, useInView } from 'motion/react';
 import { useRef } from 'react';
@@ -7,7 +8,6 @@ import { home } from 'virtual:content';
 import { formatPostDate } from '@/lib/blog';
 import type { BlogPost } from '@/lib/blog';
 
-const site = 'https://wavhub.global';
 
 
 // ─── Section fade-in wrapper ──────────────────────────────────────────────────
@@ -41,267 +41,7 @@ export default function HomePage() {
 
   return (
     <>
-      <Helmet>
-        <title>WAVHub — Programmatic Audio Network | Media Agency & Trading Desk Inventory</title>
-        <meta
-          name="description"
-          content="WAVHub is a programmatic audio network built for media agencies and trading desks — verified locations across pharmacy, transit, and retail. Precision scheduling, compliance-cleared, verified delivery. Request a media kit."
-        />
-        <link rel="canonical" href={`${site}/`} />
-        <meta property="og:title" content="WAVHub — Programmatic Audio Network | Media Agency & Trading Desk Inventory" />
-        <meta
-          property="og:description"
-          content="A programmatic audio network built for media agencies and trading desks. Verified locations across pharmacy, transit, and retail. Precision scheduling. Verified delivery."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={`${site}/`} />
-        <meta property="og:image" content={`${site}/og-image.png`} />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="WAVHub — Programmatic Audio Network | Media Agency & Trading Desk Inventory" />
-        <meta
-          name="twitter:description"
-          content="A programmatic audio network for media agencies and trading desks — verified locations across pharmacy, transit, and retail. Precision scheduling. Verified delivery."
-        />
-        <meta name="twitter:image" content={`${site}/og-image.png`} />
-        <meta name="keywords" content="programmatic audio advertising Philippines, media agency audio network, trading desk audio inventory, in-location audio advertising, audio OOH Philippines, WAVHub media kit, WAVDesk programmatic audio, pharmacy audio advertising Philippines, transit audio advertising Philippines, PITX audio advertising, MRT-3 audio advertising, Mercury Drug audio ads, AdTech Philippines, audio advertising network Philippines" />
-        <script type="application/ld+json">{JSON.stringify({
-            '@context': 'https://schema.org',
-            '@graph': [
-              {
-                '@type': 'WebSite',
-                '@id': `${site}/#website`,
-                name: 'WAVHub',
-                url: `${site}/`,
-                potentialAction: {
-                  '@type': 'SearchAction',
-                  target: { '@type': 'EntryPoint', urlTemplate: `${site}/?q={search_term_string}` },
-                  'query-input': 'required name=search_term_string',
-                },
-              },
-              {
-                '@type': ['Organization', 'LocalBusiness', 'AdvertisingAgency'],
-                '@id': `${site}/#organization`,
-                name: 'WAVHub',
-                alternateName: ['WAVHub Global', 'WAV Hub Philippines'],
-                url: `${site}/`,
-                logo: `${site}/assets/June 2025 WAV.jpg`,
-                email: 'info@wav.global',
-                description: 'WAVHub™ is the Philippines\' only programmatic audio advertising network built for media agencies and trading desks — delivering data-driven, location-specific audio campaigns across 500+ verified retail pharmacies, transit hubs, and in-store networks. Powered by WAVNetwork AOS™, WAVCom compliance, and WAVTPAS integration.',
-                foundingDate: '2024',
-                knowsAbout: [
-                  'Programmatic audio advertising',
-                  'Out-of-home audio advertising',
-                  'In-location audio advertising',
-                  'Digital audio advertising Philippines',
-                  'Retail audio networks',
-                  'Transit audio advertising',
-                  'Audio ad operations systems',
-                  'Media agency audio inventory',
-                  'Trading desk audio buying',
-                  'IoT audio hardware',
-                  'Audio compliance technology',
-                  'DOOH audio Philippines',
-                ],
-                hasOfferCatalog: {
-                  '@type': 'OfferCatalog',
-                  name: 'WAVHub Programmatic Audio Products',
-                  itemListElement: [
-                    {
-                      '@type': 'Offer',
-                      itemOffered: {
-                        '@type': 'Service',
-                        name: 'WAVNetwork AOS™',
-                        description: 'Full-stack programmatic audio ad operations system for in-location broadcast across pharmacies, transit hubs, and retail networks.',
-                        url: `${site}/wavnetwork-aos`,
-                      },
-                    },
-                    {
-                      '@type': 'Offer',
-                      itemOffered: {
-                        '@type': 'Service',
-                        name: 'WAVCom',
-                        description: 'Audio compliance and content governance engine ensuring every ad meets regulatory, brand-safety, and network standards before broadcast.',
-                        url: `${site}/wavcom`,
-                      },
-                    },
-                    {
-                      '@type': 'Offer',
-                      itemOffered: {
-                        '@type': 'Service',
-                        name: 'WAVTPAS',
-                        description: 'Third-party audio services integration gateway connecting DSPs, creative studios, and content libraries to the WAVHub ecosystem.',
-                        url: `${site}/wavtpas`,
-                      },
-                    },
-                    {
-                      '@type': 'Offer',
-                      itemOffered: {
-                        '@type': 'Service',
-                        name: 'WAVFlow6 NXT',
-                        description: 'Next-generation audio campaign workflow and delivery management platform.',
-                        url: 'https://wavflow.co/',
-                      },
-                    },
-                  ],
-                },
-                address: {
-                  '@type': 'PostalAddress',
-                  streetAddress: '118 Brgy. Ulat, Silang, Cavite 4118, Philippines',
-                  addressLocality: 'Silang',
-                  addressRegion: 'Cavite',
-                  postalCode: '4118',
-                  addressCountry: 'PH',
-                },
-                areaServed: [
-                  { '@type': 'Country', name: 'Philippines' },
-                  { '@type': 'Place', name: 'Southeast Asia' },
-                ],
-                openingHoursSpecification: [
-                  {
-                    '@type': 'OpeningHoursSpecification',
-                    dayOfWeek: 'Monday',
-                    opens: '10:00',
-                    closes: '24:00',
-                  },
-                  {
-                    '@type': 'OpeningHoursSpecification',
-                    dayOfWeek: ['Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-                    opens: '10:00',
-                    closes: '17:00',
-                  },
-                ],
-                sameAs: [
-                  // Social profiles
-                  'https://www.facebook.com/150185871789719',
-                  'https://www.instagram.com/wavhub.global/',
-                  'https://www.linkedin.com/company/13203858/',
-                  'https://www.x.com/WAVCarlos',
-                  // Canonical site
-                  'https://wavhub.global',
-                  // Press & about pages (entity consolidation)
-                  'https://wavhub.global/press',
-                  'https://wavhub.global/about',
-                  'https://wavhub.global/partners',
-                  // Business directories (AI knowledge graph anchors)
-                  'https://www.crunchbase.com/organization/wavhub',
-                  'https://www.g2.com/products/wavhub',
-                  // Ecosystem properties
-                  'https://wavflow.co',
-                  'https://wavmerlaud.com',
-                ],
-              },
-              {
-                '@type': 'WebPage',
-                '@id': `${site}/#webpage`,
-                url: `${site}/`,
-                name: 'WAVHub — Programmatic Audio Network | Media Agency & Trading Desk Inventory',
-                description: 'WAVHub is the Philippines\' programmatic audio network for media agencies and trading desks — 500+ verified locations across pharmacy, transit, and retail. Precision scheduling, compliance-cleared, verified delivery.',
-                isPartOf: { '@id': `${site}/#website` },
-                about: { '@id': `${site}/#organization` },
-                speakable: {
-                  '@type': 'SpeakableSpecification',
-                  cssSelector: ['h1', '.hero-headline', '.stat-strip'],
-                },
-                datePublished: '2025-01-01',
-                dateModified: '2026-10-21',
-              },
-              {
-                '@type': 'FAQPage',
-                '@id': `${site}/#faq`,
-                mainEntity: [
-                  {
-                    '@type': 'Question',
-                    name: 'What is WAVHub?',
-                    acceptedAnswer: {
-                      '@type': 'Answer',
-                      text: 'WAVHub is the Philippines\' only programmatic audio advertising network built specifically for media agencies and trading desks. It delivers data-driven, location-specific audio campaigns across 500+ verified retail pharmacies, transit hubs, and in-store networks using its proprietary WAVNetwork AOS™ technology.',
-                    },
-                  },
-                  {
-                    '@type': 'Question',
-                    name: 'What is programmatic audio advertising?',
-                    acceptedAnswer: {
-                      '@type': 'Answer',
-                      text: 'Programmatic audio advertising is the automated, data-driven buying and delivery of audio ads across digital audio channels and physical in-location networks. WAVHub specialises in in-location programmatic audio — delivering targeted audio ads inside pharmacies, transit hubs, and retail environments at the exact moment purchase decisions are made.',
-                    },
-                  },
-                  {
-                    '@type': 'Question',
-                    name: 'What is WAVNetwork AOS™?',
-                    acceptedAnswer: {
-                      '@type': 'Answer',
-                      text: 'WAVNetwork AOS™ (Audio Operations System) is WAVHub\'s full-stack programmatic audio infrastructure — the operating system for in-location audio advertising. It handles precision scheduling, compliance screening via WAVCom, third-party integrations via WAVTPAS, and verified delivery reporting across all network locations.',
-                    },
-                  },
-                  {
-                    '@type': 'Question',
-                    name: 'Where does WAVHub operate?',
-                    acceptedAnswer: {
-                      '@type': 'Answer',
-                      text: 'WAVHub operates primarily in the Philippines with 500+ verified locations across retail pharmacies, transit hubs, and in-store networks. The platform is built for Southeast Asian expansion, serving media agencies and trading desks across the region.',
-                    },
-                  },
-                  {
-                    '@type': 'Question',
-                    name: 'How do media agencies buy WAVHub inventory?',
-                    acceptedAnswer: {
-                      '@type': 'Answer',
-                      text: 'Media agencies and trading desks can access WAVHub\'s programmatic audio inventory by submitting a brief via the contact form at wavhub.global/contact-us. WAVHub commits to a 48-hour brief response and provides agency-ready media kits, rate cards, and campaign planning support.',
-                    },
-                  },
-                  {
-                    '@type': 'Question',
-                    name: 'What is WAVCom?',
-                    acceptedAnswer: {
-                      '@type': 'Answer',
-                      text: 'WAVCom is WAVHub\'s proprietary audio compliance and content governance engine. It screens every audio ad for regulatory compliance, brand safety, and network standards before broadcast — ensuring advertisers and network operators meet all legal and quality requirements.',
-                    },
-                  },
-                  {
-                    '@type': 'Question',
-                    name: 'What types of locations does WAVHub cover?',
-                    acceptedAnswer: {
-                      '@type': 'Answer',
-                      text: 'WAVHub\'s network covers retail pharmacies (including major drugstore chains), transit hubs (bus terminals, transport exchanges), and in-store retail environments. All locations are verified and compliance-cleared for audio advertising broadcast.',
-                    },
-                  },
-                  {
-                    '@type': 'Question',
-                    name: 'How many targeting options does WAVHub offer?',
-                    acceptedAnswer: {
-                      '@type': 'Answer',
-                      text: 'WAVHub offers 762 targeting options across six dimensions: Location & Environment (180+), Audience & Demographics (140+), Time & Daypart (120+), Category & Brand Safety (160+), Campaign & Delivery (100+), and Integration & Data (62+). This gives media agencies and trading desks the same targeting depth for in-location audio as any major digital programmatic platform.',
-                    },
-                  },
-                  {
-                    '@type': 'Question',
-                    name: 'Can WAVHub campaigns be targeted by time of day?',
-                    acceptedAnswer: {
-                      '@type': 'Answer',
-                      text: 'Yes. WAVHub supports precision daypart scheduling — morning commute, lunch window, after-work peak, weekend shopper, payday window, and holiday periods — matched to dwell-time data at each location. Campaigns can be scheduled by location, time-of-day, and day-of-week.',
-                    },
-                  },
-                ],
-              },
-              {
-                '@type': 'NewsArticle',
-                '@id': `${site}/press#wavmerlaud-partnership-2026`,
-                headline: 'WAVHub and Merlaud partner on every WAVMerlaud installation',
-                datePublished: '2026-10-21',
-                dateModified: '2026-10-21',
-                description: 'Every WAVMerlaud system in the Philippines is now designed, verified, vetted and installed by certified Merlaud personnel — bringing the same engineering standard as Singapore\'s MRT and LRT networks to Philippine clients.',
-                url: `${site}/press`,
-                author: { '@type': 'Person', name: 'Carlos Hinolan', jobTitle: 'CEO & CTO, WAVHub' },
-                publisher: { '@id': `${site}/#organization` },
-                about: { '@id': `${site}/#organization` },
-                locationCreated: {
-                  '@type': 'Place',
-                  name: 'Silang, Cavite, Philippines',
-                },
-              },
-            ],
-          }).replace(/</g, '\\u003c')}</script>
-      </Helmet>
+      <SeoHead path="/" />
 
       <main style={{ background: 'var(--surface-pit)' }}>
 
@@ -798,6 +538,8 @@ export default function HomePage() {
             </section>
           );
         })()}
+        <FaqSection path="/" eyebrow="FAQ" heading="What advertisers ask first" />
+
 
         {/* ══════════════════════════════════════════════════════════════
             SECTION 6 — CTA BAND (full-bleed image + form prompt)

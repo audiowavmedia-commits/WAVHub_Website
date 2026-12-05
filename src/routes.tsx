@@ -147,6 +147,19 @@ export const routes: RouteObject[] = [
   {
     path: '/blog',
     element: <BlogPage />,
+    loader: async ({ request }) => {
+      try {
+        const origin = typeof window !== 'undefined'
+          ? window.location.origin
+          : (process.env.PORT ? `http://127.0.0.1:${process.env.PORT}` : new URL(request.url).origin);
+        const res = await fetch(`${origin}/api/blog-posts`);
+        if (!res.ok) return {};
+        const data = await res.json() as { posts: import('./lib/blog').BlogPost[] };
+        return { posts: data.posts ?? [] };
+      } catch {
+        return {};
+      }
+    },
   },
   {
     path: '/blog/:slug',

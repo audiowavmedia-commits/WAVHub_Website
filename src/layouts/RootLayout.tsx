@@ -4,7 +4,6 @@ import { ScrollRestoration } from 'react-router';
 
 import Footer from '@/layouts/parts/Footer';
 import Header from '@/layouts/parts/Header';
-import HomepageSameAsJsonLd from '@/components/HomepageSameAsJsonLd';
 import Website from '@/layouts/Website';
 import ChristmasSparkle from '@/components/ChristmasSparkle';
 
@@ -25,8 +24,8 @@ export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <Website>
       <Helmet>
-        <title>WAVHub — Programmatic Audio Network for Media Agencies | Philippines</title>
-        <meta name="description" content="WAVHub is the Philippines' programmatic audio network for media agencies and trading desks — 500+ verified locations across pharmacy, transit, and retail. Agency-ready inventory. Verified delivery." />
+        <title>WAVHub | Programmatic Audio Advertising in the Philippines</title>
+        <meta name="description" content="WAVHub runs WAVDesk, a programmatic platform for transit, mobile and in-store audio advertising in the Philippines." />
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
         <meta name="theme-color" content="#1a1a1a" />
         <meta name="color-scheme" content="dark" />
@@ -51,7 +50,6 @@ export default function RootLayout({ children }: RootLayoutProps) {
         {/* ── RSS feed autodiscovery ── */}
         <link rel="alternate" type="application/rss+xml" title="WAVHub Blog" href="/feed.xml" />
       </Helmet>
-      <HomepageSameAsJsonLd />
       <ScrollRestoration />
       <ChristmasSparkle />
       <Header />
