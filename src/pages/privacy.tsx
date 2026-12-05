@@ -79,7 +79,7 @@ export default function PrivacyPolicyPage() {
             },
             {
               title: '4. Cookies and Tracking Technologies',
-              body: `We use cookies and similar tracking technologies to enhance your experience on our site. You may control cookie settings through your browser preferences. Disabling cookies may affect certain features of our website. We obtain your consent before loading any non-essential analytics or tracking scripts.`,
+              body: `We measure site traffic with self-hosted analytics that do not use cookies and do not collect personal information. The admin sign-in area uses a session cookie that is required for it to work. You may control cookie settings through your browser preferences.`,
             },
             {
               title: '5. Data Sharing and Disclosure',

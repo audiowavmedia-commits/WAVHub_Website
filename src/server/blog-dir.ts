@@ -31,7 +31,9 @@ import { fileURLToPath } from 'node:url';
 const IS_PRODUCTION = process.env.NODE_ENV === 'production';
 
 /** Persistent runtime directory — survives deploys */
-const PRIVATE_BLOG_DIR = '/private/blog-posts';
+import { BLOG_IMAGES_DIR, BLOG_POSTS_DIR } from './data-dir';
+
+const PRIVATE_BLOG_DIR = BLOG_POSTS_DIR;
 
 /**
  * Returns the bundled snapshot directory.
@@ -96,5 +98,30 @@ export async function seedBlogDir(): Promise<void> {
 
   if (seeded > 0) {
     console.log(`blog-dir.seed: seeded ${seeded} post(s) into ${targetDir}`);
+  }
+}
+
+/**
+ * On server startup: copy the bundled blog images (uploaded in the admin
+ * before the move from Airo) into the uploads folder. Existing files are
+ * never overwritten.
+ */
+export async function seedBlogImages(): Promise<void> {
+  const sourceDir = join(getBundledBlogDir(), '..', 'blog-images');
+  let files: string[] = [];
+  try {
+    files = await readdir(sourceDir);
+  } catch {
+    return; // nothing bundled
+  }
+  await mkdir(BLOG_IMAGES_DIR, { recursive: true }).catch(() => {});
+  for (const file of files) {
+    const dest = join(BLOG_IMAGES_DIR, file);
+    const exists = await access(dest).then(() => true).catch(() => false);
+    if (!exists) {
+      await copyFile(join(sourceDir, file), dest).catch((err) => {
+        console.warn('blog-dir.seed-images: failed to copy', file, err);
+      });
+    }
   }
 }

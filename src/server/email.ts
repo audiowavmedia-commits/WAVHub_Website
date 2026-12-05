@@ -1,25 +1,16 @@
-/** TREAT AS IMMUTABLE - This file is protected by the file-edit tool
+/**
+ * Send email (contact form, subscriber welcome sequence, newsletters,
+ * password resets) through an SMTP server.
  *
- * Send transactional email through the Airo email gateway.
+ * Settings come from environment variables (set them in Railway):
+ *   SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS  - outgoing mail server login
+ *   MAIL_FROM       - sender address (defaults to SMTP_USER)
+ *   MAIL_FROM_NAME  - default sender display name
  *
- * Posts a JSON message to the loopback gateway provided by the Airo
- * runtime. The gateway authors the outbound RFC-5322 message, applies
- * the platform sender-identity policy, and forwards to the configured
- * SMTP destination. Customer code never touches SMTP directly.
- *
- * The gateway listens on 127.0.0.1:2525 inside both the preview and
- * publish containers; this module assumes that contract and does not
- * accept an override.
+ * Until these are set, sendEmail throws "email not configured" and callers
+ * report the failure instead of pretending the message was sent.
  */
-
-// Loopback only — the email gateway runs on 127.0.0.1 inside the same
-// container as customer code. TLS adds nothing for traffic that never
-// leaves the kernel and would require cert provisioning for 127.0.0.1
-// in every preview/publish container; the SMTP path uses plain
-// localhost:25 + secure:false for the same reason.
-// nosemgrep: typescript.react.security.react-insecure-request.react-insecure-request
-const EMAIL_GATEWAY_URL = "http://127.0.0.1:2525/api/email/send";
-const REQUEST_TIMEOUT_MS = 30_000;
+import nodemailer, { type Transporter } from "nodemailer";
 
 export type EmailAttachment = {
 	/** File name presented to the recipient. Must not contain CR, LF, quote, or backslash. */
@@ -91,45 +82,54 @@ type GatewayPayload = {
 	attachments?: { filename: string; content: string; contentType?: string }[];
 };
 
-type GatewayResponse = {
-	success: boolean;
-	messageId?: string;
-	error?: string;
-};
-
 export async function sendEmail(input: SendEmailInput): Promise<SendEmailResult> {
+	const mailer = getTransporter();
+	if (!mailer) {
+		throw new Error("email not configured: set SMTP_HOST, SMTP_PORT, SMTP_USER and SMTP_PASS");
+	}
 	const payload = buildPayload(input);
-
-	// AbortSignal.timeout() binds to the response so the same deadline
-	// covers connect, headers, AND body reads. A manual
-	// `setTimeout(controller.abort, ...)` cleared in `finally` after
-	// `fetch()` resolves headers leaves body reads unprotected — the
-	// caller hangs indefinitely on a stalled mid-body response.
-	let response: Response;
-	let body: GatewayResponse;
+	const address = payload.from || process.env.MAIL_FROM || process.env.SMTP_USER || "";
+	const name = payload.fromName || process.env.MAIL_FROM_NAME || "";
 	try {
-		response = await fetch(EMAIL_GATEWAY_URL, {
-			method: "POST",
-			headers: { "content-type": "application/json" },
-			body: JSON.stringify(payload),
-			signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+		const info = await mailer.sendMail({
+			from: name ? { name, address } : address,
+			to: payload.to,
+			cc: payload.cc,
+			bcc: payload.bcc,
+			subject: payload.subject,
+			text: payload.text,
+			html: payload.html,
+			replyTo: payload.replyTo,
+			attachments: input.attachments?.map((a) => ({
+				filename: a.filename,
+				content: Buffer.from(a.content),
+				contentType: a.contentType,
+			})),
 		});
-		body = await parseBody(response);
+		return { messageId: info.messageId };
 	} catch (err) {
-		throw new Error(`email gateway unreachable: ${describeError(err)}`);
+		throw new Error(`email send failed: ${describeError(err)}`);
 	}
+}
 
-	if (!response.ok || !body.success) {
-		const detail = body.error ?? `HTTP ${response.status}`;
-		const idSuffix = body.messageId ? ` (messageId=${body.messageId})` : "";
-		throw new Error(`email send failed: ${detail}${idSuffix}`);
-	}
+/** True when outgoing mail settings are present. */
+export function isEmailConfigured(): boolean {
+	return Boolean(process.env.SMTP_HOST && process.env.SMTP_USER && process.env.SMTP_PASS);
+}
 
-	if (!body.messageId) {
-		throw new Error("email send succeeded but gateway returned no messageId");
-	}
+let transporter: Transporter | null = null;
 
-	return { messageId: body.messageId };
+function getTransporter(): Transporter | null {
+	if (transporter) return transporter;
+	if (!isEmailConfigured()) return null;
+	const port = Number(process.env.SMTP_PORT || 465);
+	transporter = nodemailer.createTransport({
+		host: process.env.SMTP_HOST,
+		port,
+		secure: port === 465,
+		auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASS },
+	});
+	return transporter;
 }
 
 function buildPayload(input: SendEmailInput): GatewayPayload {
@@ -147,9 +147,6 @@ function buildPayload(input: SendEmailInput): GatewayPayload {
 	if (input.from) payload.from = input.from;
 	if (input.fromName) payload.fromName = input.fromName;
 	if (input.sameDomainFallback) payload.sameDomainFallback = true;
-	if (input.attachments && input.attachments.length > 0) {
-		payload.attachments = input.attachments.map(encodeAttachment);
-	}
 	return payload;
 }
 
@@ -158,35 +155,6 @@ function toArray(value: string | string[] | undefined): string[] {
 	return Array.isArray(value) ? value : [value];
 }
 
-function encodeAttachment(att: EmailAttachment): { filename: string; content: string; contentType?: string } {
-	const out: { filename: string; content: string; contentType?: string } = {
-		filename: att.filename,
-		content: Buffer.from(att.content).toString("base64"),
-	};
-	if (att.contentType) out.contentType = att.contentType;
-	return out;
-}
-
-async function parseBody(response: Response): Promise<GatewayResponse> {
-	try {
-		return (await response.json()) as GatewayResponse;
-	} catch (err) {
-		// Don't swallow aborts — re-raise so the outer catch reports the
-		// timeout. JSON parse errors fall through to a sanitized "non-JSON
-		// response" payload that lets sendEmail produce a useful error.
-		if (isAbortLike(err)) throw err;
-		return { success: false, error: `non-JSON response (HTTP ${response.status})` };
-	}
-}
-
-function isAbortLike(err: unknown): boolean {
-	return err instanceof Error && (err.name === "AbortError" || err.name === "TimeoutError");
-}
-
 function describeError(err: unknown): string {
-	if (err instanceof Error) {
-		if (isAbortLike(err)) return `timed out after ${REQUEST_TIMEOUT_MS}ms`;
-		return err.message;
-	}
-	return String(err);
+	return err instanceof Error ? err.message : String(err);
 }

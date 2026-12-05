@@ -21,11 +21,34 @@ import TermsOfUsePage  from './pages/terms';
 import BlogPage from './pages/Blog';
 import BlogPostPage from './pages/BlogPostPage';
 // Non-indexed utility pages: safe to lazy-load (no SEO impact)
-const UnsubscribePage = lazy(() => import('./pages/unsubscribe'));
-const AdminDashboard = lazy(() => import('./pages/admin/index'));
-const AdminLoginPage = lazy(() => import('./pages/admin/login'));
-const AdminForgotPasswordPage = lazy(() => import('./pages/admin/forgot-password'));
-const AdminResetPasswordPage = lazy(() => import('./pages/admin/reset-password'));
+// After a new version of the site is deployed, a visitor who still has the old
+// version open asks for page files that no longer exist. Instead of showing an
+// error, reload once so they get the current version of the page they wanted.
+const RELOAD_FLAG = 'wavhub:reloaded-for-update';
+function loadPage<T>(importPage: () => Promise<T>): Promise<T> {
+  return importPage().then(
+    (mod) => {
+      if (typeof window !== 'undefined') {
+        window.sessionStorage?.removeItem(RELOAD_FLAG);
+        window.sessionStorage?.removeItem('wavhub:stale-reload');
+      }
+      return mod;
+    },
+    (error) => {
+      if (typeof window !== 'undefined' && !window.sessionStorage?.getItem(RELOAD_FLAG)) {
+        window.sessionStorage?.setItem(RELOAD_FLAG, '1');
+        window.location.reload();
+        return new Promise<T>(() => {}); // keep the spinner until the reload lands
+      }
+      throw error;
+    },
+  );
+}
+const UnsubscribePage = lazy(() => loadPage(() => import('./pages/unsubscribe')));
+const AdminDashboard = lazy(() => loadPage(() => import('./pages/admin/index')));
+const AdminLoginPage = lazy(() => loadPage(() => import('./pages/admin/login')));
+const AdminForgotPasswordPage = lazy(() => loadPage(() => import('./pages/admin/forgot-password')));
+const AdminResetPasswordPage = lazy(() => loadPage(() => import('./pages/admin/reset-password')));
 // Eager import so renderToString doesn't hit a Suspense boundary on 404 routes
 // and abort to client rendering. The prod 404 page is tiny; the dev-tools
 // variant stays lazy because it pulls in dev-only code we don't want in
@@ -42,7 +65,7 @@ export const routes: RouteObject[] = [
       try {
         const origin = typeof window !== 'undefined'
           ? window.location.origin
-          : new URL(request.url).origin;
+          : (process.env.PORT ? `http://127.0.0.1:${process.env.PORT}` : new URL(request.url).origin);
         const res = await fetch(`${origin}/api/blog-posts`);
         if (!res.ok) return { latestPosts: [] };
         const data = await res.json() as { posts: import('./lib/blog').BlogPost[] };
@@ -134,7 +157,7 @@ export const routes: RouteObject[] = [
         // We derive the origin from the incoming request URL so it works on any host.
         const origin = typeof window !== 'undefined'
           ? window.location.origin
-          : new URL(request.url).origin;
+          : (process.env.PORT ? `http://127.0.0.1:${process.env.PORT}` : new URL(request.url).origin);
         const res = await fetch(`${origin}/api/blog-posts/${params.slug}`);
         if (!res.ok) return { post: null };
         const data = await res.json() as { post: import('./lib/blog').BlogPost | null };

@@ -1,7 +1,4 @@
-// This project was exported from Airo. These plugins only exist inside Airo and were
-// removed, but this file still references them: sourceMapperPlugin, devToolsPlugin, fullStoryPlugin, errorInterceptorPlugin, mediaVersionsPlugin, hmrGatePlugin.
-// Delete those references before running or building this project.
-import { defineConfig, type Plugin, type ViteDevServer, mergeConfig as mergeViteConfig } from "vite";
+import { defineConfig, type Plugin, type ViteDevServer } from "vite";
 import react from "@vitejs/plugin-react";
 import path from "path";
 import { URL } from "node:url";
@@ -71,9 +68,9 @@ export default defineConfig(({
   envPrefix: ["VITE_", "SITE_"],
   plugins: [react({
     babel: {
-      plugins: [sourceMapperPlugin]
+      plugins: []
     }
-  }), apiDevPlugin(), formatOverridesPlugin(__dirname), contentPlugin(), ...(mode === "development" ? [devToolsPlugin() as Plugin, fullStoryPlugin(), errorInterceptorPlugin(), mediaVersionsPlugin() as Plugin] : [])],
+  }), apiDevPlugin(), formatOverridesPlugin(__dirname), contentPlugin()],
   resolve: {
     dedupe: ["react", "react-dom", "react-router"],
     alias: {
@@ -175,6 +172,4 @@ export default defineConfig(({
       }
     }
   }
-}, (resolvedConfig) => mergeViteConfig(resolvedConfig, {
-  plugins: [hmrGatePlugin()]
-})));
+}, (resolvedConfig) => resolvedConfig));

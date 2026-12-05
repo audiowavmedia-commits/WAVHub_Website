@@ -15,7 +15,7 @@
 import { db } from '@/server/db/client';
 import { subscribers } from '@/server/db/schema';
 import { and, eq, lte } from 'drizzle-orm';
-import { sendEmail } from '@/server/email';
+import { isEmailConfigured, sendEmail } from '@/server/email';
 import {
   buildDay3Html,
   buildDay3Subject,
@@ -40,6 +40,8 @@ function unsubUrl(token: string | null): string {
 
 // ── Core runner ──────────────────────────────────────────────────────────────
 async function runSequenceStep(): Promise<void> {
+  // No outgoing mail settings yet: leave every subscriber's progress untouched.
+  if (!isEmailConfigured()) return;
   const now = new Date();
 
   // ── Step 0 → 1: Day-3 email ─────────────────────────────────────────────

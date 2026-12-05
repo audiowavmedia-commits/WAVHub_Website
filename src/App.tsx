@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react';
+import { Suspense } from 'react';
 import {
   Outlet,
   RouterProvider,
@@ -7,17 +7,10 @@ import {
 } from 'react-router';
 
 import AiroErrorBoundary from '../export-plugins/AiroErrorBoundary';
-import CookieBannerErrorBoundary from '@/components/CookieBannerErrorBoundary';
 import RootLayout from './layouts/RootLayout';
 import Spinner from './components/Spinner';
 import { routes } from './routes';
 
-const CookieBanner = lazy(() =>
-  import('@/components/CookieBanner').catch((error) => {
-    console.warn('Failed to load CookieBanner:', error);
-    return { default: () => null };
-  })
-);
 
 const SpinnerFallback = () => (
   <div className="flex justify-center py-8 h-screen items-center">
@@ -58,19 +51,5 @@ const routeTree: RouteObject[] = [
 const router = createBrowserRouter(routeTree);
 
 export default function App() {
-  return (
-    <>
-      <RouterProvider router={router} />
-      {/*
-        CookieBanner reads document.cookie and subscribes to browser events.
-        App.tsx is client-only (entry-server.tsx renders the route tree
-        directly without importing App), so no SSR gate is needed here.
-      */}
-      <CookieBannerErrorBoundary>
-        <Suspense fallback={null}>
-          <CookieBanner />
-        </Suspense>
-      </CookieBannerErrorBoundary>
-    </>
-  );
+  return <RouterProvider router={router} />;
 }

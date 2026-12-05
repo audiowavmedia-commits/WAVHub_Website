@@ -5,13 +5,14 @@
  * Admin-only.
  */
 import type { Request, Response } from 'express';
+import { BLOG_IMAGES_DIR, BLOG_IMAGES_PUBLIC_PREFIX } from '@/server/data-dir';
 import { requireAdmin } from '@/server/auth-middleware';
 import fs from 'fs/promises';
 import path from 'path';
 import { randomBytes } from 'crypto';
 
-const UPLOAD_DIR = '/shared-storage/public/assets/blog-images';
-const PUBLIC_PREFIX = '/airo-assets/uploads/blog-images';
+const UPLOAD_DIR = BLOG_IMAGES_DIR;
+const PUBLIC_PREFIX = BLOG_IMAGES_PUBLIC_PREFIX;
 
 const ALLOWED_MIME: Record<string, string> = {
   'image/jpeg': '.jpg',

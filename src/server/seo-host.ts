@@ -7,6 +7,7 @@ export const SYSTEM_HOST_SUFFIXES = [
 	".test-airoapp.ai",
 	".dev-airoapp.ai",
 	".dev-godaddy.com",
+	".up.railway.app",
 ];
 
 export function isSystemHost(req: { hostname?: string | null }): boolean {

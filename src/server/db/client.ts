@@ -5,7 +5,7 @@
 
 import { drizzle } from 'drizzle-orm/mysql2';
 import mysql from 'mysql2/promise';
-import { getDatabaseCredentials } from './config';
+import { databaseUsesSsl, getDatabaseCredentials } from './config';
 import * as schema from './schema';
 
 // Get database configuration
@@ -18,9 +18,7 @@ const poolConnection = mysql.createPool({
   user: dbConfig.user,
   password: dbConfig.password,
   database: dbConfig.database,
-  ssl: {
-    rejectUnauthorized: false,
-  },
+  ...(databaseUsesSsl() ? { ssl: { rejectUnauthorized: false } } : {}),
   waitForConnections: true,
   connectionLimit: 10,
   queueLimit: 0,

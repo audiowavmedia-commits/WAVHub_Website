@@ -206,7 +206,11 @@ export default function ContactUsPage() {
       });
       if (!res.ok) {
         const data = await res.json().catch(() => ({}));
-        throw new Error((data as { error?: string }).error ?? 'Something went wrong.');
+        throw new Error(
+          res.status === 400 || res.status === 429
+            ? ((data as { error?: string }).error ?? 'Something went wrong.')
+            : 'Sorry, your message could not be sent right now. Please email us at inquire@wav.global.',
+        );
       }
       setSubmitted(true);
     } catch (err) {
@@ -283,7 +287,11 @@ export default function ContactUsPage() {
       });
       if (!res.ok) {
         const data = await res.json().catch(() => ({}));
-        throw new Error((data as { error?: string }).error ?? 'Something went wrong.');
+        throw new Error(
+          res.status === 400 || res.status === 429
+            ? ((data as { error?: string }).error ?? 'Something went wrong.')
+            : 'Sorry, your message could not be sent right now. Please email us at inquire@wav.global.',
+        );
       }
       setBriefSubmitted(true);
     } catch (err) {

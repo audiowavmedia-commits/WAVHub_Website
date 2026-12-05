@@ -43,7 +43,7 @@ import track__click__get from "./api/track/click/GET";
 import track__open__get from "./api/track/open/GET";
 // </api-imports>
 import { seoRoutes } from "../lib/seo-routes";
-import { seedBlogDir } from "./blog-dir";
+import { seedBlogDir, seedBlogImages } from "./blog-dir";
 import {
 	loadAdSenseRuntimeConfig,
 	resolveAdSenseTextFile,
@@ -51,6 +51,9 @@ import {
 } from "./adsense-manifest";
 import { loadIndexNowKey } from "./indexnow-key";
 import { isSystemHost } from "./seo-host";
+import { createMediaAssetsMiddleware } from "../../export-plugins/media-assets-plugin";
+import { BLOG_IMAGES_DIR, BLOG_IMAGES_PUBLIC_PREFIX } from "./data-dir";
+import { ensureDatabaseSchema } from "./db/ensure-schema";
 import { llmsTxtHandler } from "./llms-txt";
 import { llmsFullTxtHandler } from "./llms-full-txt";
 import { startWelcomeSequence, stopWelcomeSequence } from "./welcome-sequence-runner";
@@ -187,6 +190,20 @@ function escapeXml(s: string): string {
 		({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;" })[c]!,
 	);
 }
+
+// Images uploaded in the blog editor, kept on the persistent data volume.
+app.use(
+	BLOG_IMAGES_PUBLIC_PREFIX,
+	express.static(BLOG_IMAGES_DIR, { index: false, maxAge: "7d", fallthrough: true }),
+);
+
+// Serve /airo-assets/* images and videos (previously served by GoDaddy Airo)
+// from airo-media.json and public/assets in the deployed app folder.
+app.use("/airo-assets", (_req, res, next) => {
+	res.set("Cache-Control", "public, max-age=86400");
+	next();
+});
+app.use(createMediaAssetsMiddleware(() => process.cwd()));
 
 app.get("/robots.txt", (req, res) => {
 	if (isSystemHost(req)) {
@@ -466,8 +483,17 @@ if (import.meta.env.PROD) {
 	// Seed /private/blog-posts/ with pre-authored posts from the source tree.
 	// This runs once at startup and only copies files that don't already exist,
 	// so admin-created or admin-edited posts are never overwritten.
+	// Create database tables on a fresh database (no effect when they exist).
+	ensureDatabaseSchema().catch((err) => {
+		console.error('db.schema.failed', err instanceof Error ? err.message : String(err));
+	});
+
 	seedBlogDir().catch((err) => {
 		console.error('blog-dir.seed.failed', err instanceof Error ? err.message : String(err));
+	});
+
+	seedBlogImages().catch((err) => {
+		console.error('blog-dir.seed-images.failed', err instanceof Error ? err.message : String(err));
 	});
 
 	// Start the welcome email drip sequence poller (Day 3 + Day 7 follow-ups).
@@ -499,6 +525,19 @@ if (import.meta.env.PROD) {
 			},
 		}),
 	);
+
+	// A page file that no longer exists means the visitor's open tab is from an
+	// older version of the site. Answer with a tiny script that reloads the tab
+	// (once) so they land on the current version instead of seeing an error.
+	app.get(/^\/assets\/.+\.js$/, (_req, res) => {
+		res
+			.status(200)
+			.type("application/javascript")
+			.set("Cache-Control", "no-store")
+			.send(
+				"try{if(!sessionStorage.getItem('wavhub:stale-reload')){sessionStorage.setItem('wavhub:stale-reload','1');location.reload();}}catch(e){location.reload();}\nexport default function StaleVersion(){return null}\n",
+			);
+	});
 
 	app.use((_req, res, next) => {
 		res.set("Cache-Control", "no-cache");
@@ -624,7 +663,7 @@ if (import.meta.env.PROD) {
 				if (cached) {
 					const seoHead = isSystemHost(req)
 						? `<meta name="robots" content="noindex,nofollow">`
-						: `<link rel="canonical" href="${escapeXml(`${req.protocol}://${req.hostname}${req.path}`)}">`;
+						: ""; // each page sets its own canonical link
 					const out = renderSsrDocument(
 						template,
 						{ ...cached, head: seoHead + cached.head },
@@ -675,7 +714,7 @@ if (import.meta.env.PROD) {
 			// as authoritative for the rendered content.
 			const seoHead = isSystemHost(req)
 				? `<meta name="robots" content="noindex,nofollow">`
-				: `<link rel="canonical" href="${escapeXml(`${req.protocol}://${req.hostname}${req.path}`)}">`;
+				: ""; // each page sets its own canonical link
 			// Function replacements disable String.replace's $-special sequences
 			// ($&, $', $`, $$) so user-authored titles / JSON-LD like
 			// "Save $& today" insert literally instead of being interpolated.
