@@ -102,27 +102,11 @@
   ],
   "products": [
     {
-      "id": "p1",
-      "name": "WAVNetwork AOS™",
-      "category": "Audio Operations System",
-      "description": "Full-stack programmatic audio ad operations system for in-location broadcast across pharmacies, transit hubs, and retail networks.",
-      "url": "/wavnetwork-aos",
-      "external": false
-    },
-    {
-      "id": "p2",
-      "name": "WAVCom",
-      "category": "Compliance Engine",
-      "description": "Audio compliance and content governance engine ensuring every ad meets regulatory, brand-safety, and network standards before broadcast.",
-      "url": "/wavcom",
-      "external": false
-    },
-    {
-      "id": "p3",
-      "name": "WAVTPAS",
-      "category": "Integration Gateway",
-      "description": "Third-party audio services integration gateway connecting DSPs, creative studios, and content libraries to the WAVHub ecosystem.",
-      "url": "/wavtpas",
+      "id": "p0",
+      "name": "WAVDesk",
+      "category": "Programmatic Advertising Platform",
+      "description": "Links exclusive transit audio, Philippine mobile, web and social placements, and in-store retail audio into one programmatic plan, with one brief, one report and one invoice.",
+      "url": "/advertisers",
       "external": false
     },
     {

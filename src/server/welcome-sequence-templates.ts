@@ -227,34 +227,34 @@ function bullet(items: string[]): string {
   return `<ul style="margin:0 0 18px;padding:0 0 0 20px;list-style:disc;">${lis}</ul>`;
 }
 
-// ── Day 3: Explore WAVNetwork AOS™ ───────────────────────────────────────────
+// ── Day 3: Explore WAVDesk ────────────────────────────────────────────────────
 export function buildDay3Html(data: BaseData): string {
   const site      = data.siteUrl.replace(/\/$/, '');
   const firstName = data.name.split(' ')[0] || 'there';
 
   const body = [
     p(`Hi ${escHtml(firstName)},`),
-    p(`A few days ago you joined WAVHub Insights &mdash; welcome again. We wanted to share a quick look at the technology that powers everything we do.`),
-    h3('WAVNetwork AOS™ — Audio Operating System'),
-    p(`WAVNetwork AOS&trade; is our proprietary programmatic audio platform. It&rsquo;s what lets brands reach commuters and shoppers at the exact moment they&rsquo;re in a physical space &mdash; transit terminals, retail aisles, waiting areas &mdash; with precision-targeted audio.`),
+    p(`A few days ago you joined WAVHub Insights &mdash; welcome again. Here is a quick look at the platform behind our campaigns.`),
+    h3('WAVDesk — Commute. Scroll. Buy.'),
+    p(`WAVDesk is our programmatic advertising platform. It puts your brand in front of the same audience three times in a day: on the commute, on their phone, and at the store counter.`),
     bullet([
-      '<strong style="font-weight:700;">Real-time targeting</strong> — serve audio ads based on time, location, and audience context',
-      '<strong style="font-weight:700;">Programmatic buying</strong> — automated campaign management with live performance data',
-      '<strong style="font-weight:700;">Compliance-ready</strong> — built-in content moderation and broadcast standards via WAVMerlaud',
-      '<strong style="font-weight:700;">Measurable reach</strong> — impression tracking across every venue in the network',
+      '<strong style="font-weight:700;">Commute</strong> — audio at the landport terminal and inside the trains',
+      '<strong style="font-weight:700;">Scroll</strong> — Philippine news sites, apps and social platforms',
+      '<strong style="font-weight:700;">Buy</strong> — in-store audio at the pharmacy counter',
+      '<strong style="font-weight:700;">Proof</strong> — every play logged with the location, date and time',
     ]),
-    p(`Whether you&rsquo;re a brand looking to reach Filipino commuters or a venue operator wanting to monetise your audio environment, WAVNetwork AOS&trade; is the infrastructure behind it all.`),
-    p(`Explore the platform and see how it fits your goals.`),
+    p(`You can buy one environment or the whole day, with one brief, one report and one invoice.`),
+    p(`See the formats and how a campaign runs.`),
   ].join('\n');
 
   return shell({
-    previewText: `Discover WAVNetwork AOS™ — the programmatic audio platform powering WAVHub's transit network.`,
+    previewText: `Meet WAVDesk: transit, mobile and in-store audio in one programmatic plan.`,
     kicker: 'Platform Deep Dive',
-    title: 'Meet the technology behind WAVHub.',
+    title: 'Meet the platform behind WAVHub.',
     titleFontSize: 26,
     body,
-    ctaHref: `${site}/wavnetwork-aos`,
-    ctaLabel: 'Explore WAVNetwork AOS™',
+    ctaHref: `${site}/advertisers`,
+    ctaLabel: 'Explore WAVDesk',
     unsubscribeUrl: data.unsubscribeUrl,
     siteUrl: data.siteUrl,
   });

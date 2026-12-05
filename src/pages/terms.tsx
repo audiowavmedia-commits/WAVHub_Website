@@ -45,7 +45,7 @@ export default function TermsOfUsePage() {
             },
             {
               title: '2. Description of Service',
-              body: `WAVHub provides a programmatic audio advertising platform for transit and in-location environments, including WAVNetwork AOS™, WAVCom, and WAVTPAS. The Service is intended for business users including advertisers, brands, transit operators, and media partners. Access to certain features may require registration or a commercial agreement with WAVHub.`,
+              body: `WAVHub provides a programmatic audio advertising platform for transit and in-location environments, including WAVDesk. The Service is intended for business users including advertisers, brands, transit operators, and media partners. Access to certain features may require registration or a commercial agreement with WAVHub.`,
             },
             {
               title: '3. Permitted Use',

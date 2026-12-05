@@ -53,7 +53,7 @@ function buildWelcomeHtml(name: string, unsubscribeUrl: string): string {
             <!-- Feature list -->
             <table width="100%" cellpadding="0" cellspacing="0">
               ${[
-                ['Platform updates', 'First to know about new WAVNetwork AOS™ features and capabilities.'],
+                ['Platform updates', 'First to know about new WAVDesk features and capabilities.'],
                 ['Industry intelligence', 'Data-driven perspectives on programmatic audio and transit media.'],
                 ['Case studies', 'Real results from campaigns running across the transit network.'],
               ].map(([title, desc]) => `

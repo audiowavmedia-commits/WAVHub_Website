@@ -41,7 +41,7 @@ export default function PrivacyPolicyPage() {
           {[
             {
               title: '1. Introduction',
-              body: `WAVHub ("we", "our", or "us") operates the WAVHub platform, including WAVNetwork AOS™, WAVCom, and WAVTPAS. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services. Please read this policy carefully. If you disagree with its terms, please discontinue use of our site.`,
+              body: `WAVHub ("we", "our", or "us") operates the WAVHub platform, including WAVDesk. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services. Please read this policy carefully. If you disagree with its terms, please discontinue use of our site.`,
             },
             {
               title: '2. Information We Collect',
