@@ -24,7 +24,7 @@
  * to the source file, so we fall back to process.cwd() + src/content/data/blog.
  */
 
-import { readdir, mkdir, copyFile, access } from 'node:fs/promises';
+import { readdir, mkdir, copyFile, access, readFile } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -63,6 +63,17 @@ export function getBlogDir(): string {
  * On server startup: ensure /private/blog-posts/ exists and contains all
  * bundled posts.  Posts already in /private/ are NOT overwritten.
  */
+async function isNewerWavpressCopy(bundled: string, onVolume: string): Promise<boolean> {
+  try {
+    const repo = JSON.parse(await readFile(bundled, 'utf-8')) as { source?: string; updatedAt?: string };
+    if (repo.source !== 'wavpress' || !repo.updatedAt) return false;
+    const live = JSON.parse(await readFile(onVolume, 'utf-8')) as { updatedAt?: string };
+    return !live.updatedAt || new Date(repo.updatedAt).getTime() > new Date(live.updatedAt).getTime();
+  } catch {
+    return false;
+  }
+}
+
 export async function seedBlogDir(): Promise<void> {
   const targetDir = PRIVATE_BLOG_DIR;
   const sourceDir = getBundledBlogDir();
@@ -86,6 +97,19 @@ export async function seedBlogDir(): Promise<void> {
   for (const file of sourceFiles) {
     const dest = join(targetDir, file);
     const alreadyExists = await access(dest).then(() => true).catch(() => false);
+    // Posts published from WAVPress (source: "wavpress") are kept in the repo
+    // as the source of truth: when the repo copy is newer than the copy on
+    // the volume, it replaces it, so edits and unpublishing made in WAVPress
+    // reach the live site on the next deploy.
+    if (alreadyExists && (await isNewerWavpressCopy(join(sourceDir, file), dest))) {
+      try {
+        await copyFile(join(sourceDir, file), dest);
+        seeded++;
+      } catch (err) {
+        console.warn('blog-dir.seed: failed to update', file, err);
+      }
+      continue;
+    }
     if (!alreadyExists) {
       try {
         await copyFile(join(sourceDir, file), dest);
