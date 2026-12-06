@@ -56,6 +56,7 @@ import { BLOG_IMAGES_DIR, BLOG_IMAGES_PUBLIC_PREFIX } from "./data-dir";
 import { ensureDatabaseSchema } from "./db/ensure-schema";
 import { llmsTxtHandler, llmsFullTxtHandler, publishedPosts } from "./llms";
 import { startWelcomeSequence, stopWelcomeSequence } from "./welcome-sequence-runner";
+import { crawlerLog } from "./crawler-log";
 
 export interface SsrRenderResult {
 	html: string;
@@ -115,6 +116,7 @@ function normalizeCommerceApiBaseUrlEnv() {
 normalizeCommerceApiBaseUrlEnv();
 
 const app = express();
+app.use(crawlerLog);
 
 // Honour x-forwarded-* from the load balancer so req.protocol/req.hostname
 // reflect the public-facing values. Express-maintained parsing respects the
